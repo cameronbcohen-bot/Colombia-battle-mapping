@@ -1,0 +1,52 @@
+# Colombia Conflict Map
+
+An interactive map of battles and armed confrontations in Colombia from 1960 to today:
+state forces vs. FARC-EP, FARC dissidents (EMC, EMBF / Frente 33, Segunda Marquetalia),
+ELN, AUC and other paramilitaries, Clan del Golfo, M-19 and EPL, plus fighting *between*
+those groups.
+
+## Run it
+
+It is a static site with no build step. Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+To publish it, enable **GitHub Pages** for the branch (Settings → Pages → deploy from branch, root folder).
+
+## Features
+
+- Map markers coloured by the sides involved and sized by estimated deaths. A dashed outline means
+  the location is approximate or the event is a prolonged war.
+- Year range sliders, period presets and a **Play** button that animates the war over time.
+- Actor filter, with modes "involves any selected" and "only fights between selected actors".
+- **Match-up** selector, such as ELN vs. FARC dissidents or State vs. Clan del Golfo.
+- Event-type filter and full-text search (place, commander, unit such as "Frente 33").
+- A timeline histogram with key milestones (peace processes, group foundings). Click a year to focus on it.
+- **Import** extra data as JSON in this app's format, or as a CSV from the
+  [UCDP Georeferenced Event Dataset](https://ucdp.uu.se/downloads/). Actor names are mapped
+  automatically, and one-sided violence against civilians is skipped.
+- **Export** the filtered events as JSON or CSV.
+
+## Data
+
+`data/events.js` holds a curated set of notable, well-documented events. It is a starting
+point, not a complete record. Coordinates are approximate (each event has a `precision` field),
+and casualty figures vary between sources. For systematic coverage, import UCDP GED data or
+consult the CNMH *Observatorio de Memoria y Conflicto* and ACLED.
+
+Event shape:
+
+```js
+{
+  id: "elbillar-1998", date: "1998-03-03", title: "Battle of El Billar",
+  place: "El Billar, Cartagena del Chairá", department: "Caquetá",
+  lat: 1.20, lng: -74.70, precision: "area",        // exact | town | area
+  sides: ["farc", "state"],                         // keys from ACTORS
+  type: "battle",                                   // battle | assault | ambush | operation | bombing | campaign
+  killed: 62, casualties: "…", description: "…"
+}
+```
+
+Map tiles: © OpenStreetMap contributors © CARTO. Leaflet 1.9.4 (BSD-2) is included in `vendor/`.

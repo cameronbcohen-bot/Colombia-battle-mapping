@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colombia Conflict Map · Battles &amp; Confrontations 1960–today</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Colombia Conflict Map</h1>
+      <span class="sub">Battles &amp; confrontations · 1960 – today</span>
+    </div>
+    <div class="counts" id="counts"></div>
+    <button class="icon-btn" id="toggle-panel" aria-label="Toggle filters">☰ Filters</button>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="panel">
+      <section>
+        <h2>Period</h2>
+        <div class="year-readout"><span id="year-from">1960</span> – <span id="year-to">2026</span></div>
+        <div class="dual-range">
+          <input type="range" id="range-from" min="1960" max="2026" value="1960" aria-label="From year">
+          <input type="range" id="range-to" min="1960" max="2026" value="2026" aria-label="To year">
+        </div>
+        <div class="row">
+          <button id="play" class="btn">▶ Play timeline</button>
+          <button id="reset" class="btn ghost">Reset all</button>
+        </div>
+        <div class="presets" id="presets"></div>
+      </section>
+
+      <section>
+        <h2>Armed actors</h2>
+        <div id="actor-chips" class="chips"></div>
+        <div class="row small">
+          <button class="link" id="actors-all">All</button>
+          <button class="link" id="actors-none">None</button>
+        </div>
+        <label class="radio"><input type="radio" name="mode" value="any" checked> Involves any selected actor</label>
+        <label class="radio"><input type="radio" name="mode" value="between"> Only fights <em>between</em> selected actors</label>
+      </section>
+
+      <section>
+        <h2>Match-up</h2>
+        <div class="matchup">
+          <select id="side-a" aria-label="Side A"></select>
+          <span>vs</span>
+          <select id="side-b" aria-label="Side B"></select>
+        </div>
+      </section>
+
+      <section>
+        <h2>Event type</h2>
+        <div id="type-boxes"></div>
+      </section>
+
+      <section>
+        <h2>Search</h2>
+        <input type="search" id="search" placeholder="Place, commander, unit (e.g. Frente 33)…">
+      </section>
+
+      <section>
+        <h2>Data</h2>
+        <label class="btn ghost file">Import JSON / UCDP-GED CSV
+          <input type="file" id="import" accept=".json,.csv,application/json,text/csv">
+        </label>
+        <div class="row">
+          <button class="btn ghost" id="export-json">Export JSON</button>
+          <button class="btn ghost" id="export-csv">Export CSV</button>
+        </div>
+        <p class="note" id="import-status"></p>
+      </section>
+
+      <section class="about">
+        <h2>About the data</h2>
+        <p>A curated set of notable, well-documented confrontations compiled from the public historical record
+          (CNMH reports, press archives, academic histories). Coordinates are approximate — markers with a dashed
+          outline mark a region or a prolonged war, not a single site. Casualty figures vary widely between sources.</p>
+        <p>For systematic, event-level coverage import a CSV from the
+          <a href="https://ucdp.uu.se/downloads/" target="_blank" rel="noopener">UCDP Georeferenced Event Dataset</a>
+          (1989–present), or consult the CNMH <em>Observatorio de Memoria y Conflicto</em> and ACLED.</p>
+      </section>
+    </aside>
+
+    <div class="map-wrap">
+      <div id="map"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+
+    <aside class="list" id="list-panel">
+      <div class="list-head">
+        <h2>Events</h2>
+        <select id="sort" aria-label="Sort events">
+          <option value="date">Oldest first</option>
+          <option value="date-desc">Newest first</option>
+          <option value="killed">Deadliest first</option>
+        </select>
+      </div>
+      <ol id="event-list"></ol>
+    </aside>
+  </main>
+
+  <footer class="timeline">
+    <svg id="histogram" preserveAspectRatio="none"></svg>
+    <div class="tooltip" id="tl-tip"></div>
+  </footer>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data/events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
