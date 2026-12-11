@@ -75,7 +75,7 @@ select, input[type=search] { background: var(--panel-2); border: 1px solid var(-
 .about p { font-size: 12px; color: var(--muted); line-height: 1.5; }
 
 .map-wrap { position: relative; min-height: 0; }
-#map { position: absolute; inset: 0; background: #0b0f14; }
+#map { position: absolute; inset: 0; background: #0d1620; }
 .legend { position: absolute; left: 10px; bottom: 10px; z-index: 500; background: rgba(22,28,35,.92); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 11px; color: var(--muted); max-width: 260px; }
 .legend .item { display: flex; align-items: center; gap: 6px; margin: 2px 0; }
 .legend .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; }
@@ -136,3 +136,6 @@ select, input[type=search] { background: var(--panel-2); border: 1px solid var(-
 .srcs li { margin: 2px 0; }
 #event-list .rep { font-size: 10px; font-weight: 500; color: #fbbf24; border: 1px solid #fbbf2466; border-radius: 3px; padding: 0 4px; vertical-align: middle; }
 .leaflet-container .pop a { color: #7cc4ff; }
+.dep-tip { background: #000c; color: #e6edf3; border: 1px solid #2a3440; font-size: 12px; box-shadow: none; }
+.dep-tip::before { display: none; }
+.leaflet-control-layers { background: rgba(22,28,35,.92) !important; color: #c9d4de; border: 1px solid #2a3440 !important; font-size: 12px; }

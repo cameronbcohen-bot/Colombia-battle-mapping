@@ -47,11 +47,27 @@
   // ───────── map ─────────
   const map = L.map("map", { zoomControl: true, preferCanvas: false, worldCopyJump: false })
     .setView([4.6, -74.1], 6);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+  // Built-in vector basemap (works offline and where remote images are blocked).
+  const outline = L.layerGroup();
+  if (window.BASEMAP) {
+    L.geoJSON(window.BASEMAP.neighbours, {
+      interactive: false,
+      style: { color: "#3a4552", weight: 1, fillColor: "#1b232c", fillOpacity: 1 }
+    }).addTo(outline);
+    L.geoJSON(window.BASEMAP.departments, {
+      style: { color: "#56657a", weight: 1, fillColor: "#26313d", fillOpacity: 1 },
+      onEachFeature: (f, l) => l.bindTooltip(esc(f.properties.n), { sticky: true, direction: "top", className: "dep-tip" })
+    }).addTo(outline);
+  }
+  outline.addTo(map);
+  const street = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
     maxZoom: 18,
     subdomains: "abcd",
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-  }).addTo(map);
+  });
+  map.attributionControl.addAttribution("Boundaries: Natural Earth");
+  L.control.layers({ "Department outlines": outline, "Street map (online)": street }, null,
+    { collapsed: false, position: "topright" }).addTo(map);
   map.setMaxBounds([[-12, -90], [20, -58]]);
   const layer = L.layerGroup().addTo(map);
   const markers = new Map();
@@ -382,9 +398,9 @@
     $("toggle-panel").onclick = () => $("panel").classList.toggle("open");
 
     $("import").addEventListener("change", onImport);
-    $("export-json").onclick = () => download("colombia-conflict-events.json",
+    $("export-json").onclick = () => exportText("colombia-conflict-events.json",
       JSON.stringify(events.filter(matches).map(strip), null, 2), "application/json");
-    $("export-csv").onclick = () => download("colombia-conflict-events.csv", toCsv(events.filter(matches)), "text/csv");
+    $("export-csv").onclick = () => exportText("colombia-conflict-events.csv", toCsv(events.filter(matches)), "text/csv");
 
     // legend
     $("legend").innerHTML =
@@ -446,6 +462,18 @@
     const q = (v) => (v == null ? "" : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
     return [cols.join(",")].concat(list.map((e) => cols.map((c) =>
       q(c === "side_a" ? e.sides[0] : c === "side_b" ? e.sides.slice(1).join("|") : e[c])).join(","))).join("\n");
+  }
+
+  // Copy to the clipboard (works inside sandboxed viewers) and also try a file download.
+  async function exportText(name, text, mime) {
+    const status = $("import-status");
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = `Copied ${name.split(".").pop().toUpperCase()} of the shown events to the clipboard.`;
+    } catch (e) {
+      status.textContent = "Clipboard unavailable; trying a file download.";
+    }
+    try { download(name, text, mime); } catch (e) { /* downloads may be blocked */ }
   }
 
   function download(name, text, mime) {

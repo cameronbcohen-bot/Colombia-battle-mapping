@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Colombia Conflict Map · Battles &amp; Confrontations 1960–today</title>
+  <meta name="claude:search" content="Interactive map of battles, ambushes, assaults, bombings and air strikes in Colombia's armed conflict from 1960 to 2026. Filter by armed actor (state forces, FARC, FARC dissidents, ELN, AUC paramilitaries, Clan del Golfo, M-19, EPL), match-up, year range and event type, and play the timeline. Dark map with split-colour markers sized by deaths, an event list and a per-year histogram. A conflict atlas or war timeline map with source links for press-reported events.">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -75,8 +76,8 @@
           <input type="file" id="import" accept=".json,.csv,application/json,text/csv">
         </label>
         <div class="row">
-          <button class="btn ghost" id="export-json">Export JSON</button>
-          <button class="btn ghost" id="export-csv">Export CSV</button>
+          <button class="btn ghost" id="export-json">Copy / export JSON</button>
+          <button class="btn ghost" id="export-csv">Copy / export CSV</button>
         </div>
         <p class="note" id="import-status"></p>
       </section>
@@ -116,6 +117,7 @@
   </footer>
 
   <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data/basemap.js"></script>
   <script src="data/events.js"></script>
   <script src="data/reported-events.js"></script>
   <script src="app.js"></script>
