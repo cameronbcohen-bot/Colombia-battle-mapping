@@ -7,7 +7,9 @@
   const MAX_YEAR = new Date().getFullYear();
 
   // ───────── state ─────────
-  let events = window.CONFLICT_EVENTS.map(normalise);
+  let events = window.CONFLICT_EVENTS
+    .concat((window.REPORTED_EVENTS || []).map((e) => ({ verification: "reported", ...e })))
+    .map(normalise);
   const state = {
     from: MIN_YEAR,
     to: MAX_YEAR,
@@ -17,6 +19,8 @@
     sideB: "",
     types: new Set(Object.keys(TYPES)),
     q: "",
+    showDocumented: true,
+    showReported: true,
     sort: "date",
     activeId: null
   };
@@ -34,7 +38,9 @@
       sides: (e.sides && e.sides.length ? e.sides : ["other"]).map((s) => (ACTORS[s] ? s : "other")),
       type: TYPES[e.type] ? e.type : "battle",
       killed: e.killed == null || e.killed === "" ? null : Number(e.killed),
-      precision: e.precision || "area"
+      precision: e.precision || "area",
+      verification: e.verification === "reported" ? "reported" : "documented",
+      sources: Array.isArray(e.sources) ? e.sources : []
     };
   }
 
@@ -91,6 +97,9 @@
       <div class="vs">${sidesHtml(e.sides)}</div>
       ${e.casualties ? `<div class="cas">${esc(e.casualties)}</div>` : ""}
       ${e.description ? `<div>${esc(e.description)}</div>` : ""}
+      ${e.verification === "reported" ? `<div class="badge-rep">Press report: figures preliminary or disputed</div>` : ""}
+      ${e.sources.length ? `<div class="srcs"><b>Sources:</b><ul>${e.sources.map((s) =>
+        `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label || s.url)}</a></li>`).join("")}</ul></div>` : ""}
       <div class="prec">${PRECISION[e.precision] || ""}${e.source ? " Source: " + esc(e.source) : ""}</div>
     </div>`;
   }
@@ -99,6 +108,7 @@
   function matches(e) {
     if (!(e.year >= state.from && e.year <= state.to)) return false;
     if (!state.types.has(e.type)) return false;
+    if (e.verification === "reported" ? !state.showReported : !state.showDocumented) return false;
     const sides = e.sides;
     if (state.mode === "between") {
       if (!sides.every((s) => state.actors.has(s))) return false;
@@ -112,7 +122,7 @@
       } else if (!sides.includes(a || b)) return false;
     }
     if (state.q) {
-      const hay = [e.title, e.place, e.department, e.description, e.casualties, ...e.sides.map((s) => ACTORS[s].name)]
+      const hay = [e.title, e.place, e.department, e.description, e.casualties, e.verification === "reported" ? "reported press" : "", ...e.sides.map((s) => ACTORS[s].name)]
         .join(" ").toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
@@ -169,7 +179,7 @@
     ol.innerHTML = sortList(shown).map((e) => `
       <li data-id="${esc(e.id)}" class="${e.id === state.activeId ? "active" : ""}">
         <div class="d">${fmtDate(e.date)} · ${esc(TYPES[e.type])}</div>
-        <div class="t">${esc(e.title)}</div>
+        <div class="t">${esc(e.title)}${e.verification === "reported" ? ' <span class="rep" title="Press report">reported</span>' : ""}</div>
         <div class="p">${esc(e.place || "")}${e.department ? ", " + esc(e.department) : ""}</div>
         <div class="vs">${sidesHtml(e.sides)}</div>
       </li>`).join("");
@@ -346,6 +356,9 @@
       render();
     });
 
+    $("show-documented").onchange = (e) => { state.showDocumented = e.target.checked; render(); };
+    $("show-reported").onchange = (e) => { state.showReported = e.target.checked; render(); };
+
     let qTimer;
     $("search").addEventListener("input", (e) => {
       clearTimeout(qTimer);
@@ -410,7 +423,8 @@
 
   function resetAll() {
     stopPlay();
-    Object.assign(state, { mode: "any", sideA: "", sideB: "", q: "" });
+    Object.assign(state, { mode: "any", sideA: "", sideB: "", q: "", showDocumented: true, showReported: true });
+    $("show-documented").checked = true; $("show-reported").checked = true;
     state.actors = new Set(Object.keys(ACTORS));
     state.types = new Set(Object.keys(TYPES));
     document.querySelector('input[name="mode"][value="any"]').checked = true;
@@ -537,6 +551,10 @@
       ev.target.value = "";
     };
     reader.readAsText(file);
+  }
+
+  function safeUrl(u) {
+    return /^https?:\/\//i.test(String(u || "")) ? esc(u) : "#";
   }
 
   function esc(s) {

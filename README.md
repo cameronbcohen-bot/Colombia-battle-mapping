@@ -31,6 +31,13 @@ To publish it, enable **GitHub Pages** for the branch (Settings → Pages → de
 
 ## Data
 
+There are two layers, and you can toggle each one under **Verification** in the app:
+
+- `data/events.js` holds well-documented historical events.
+- `data/reported-events.js` holds **press-reported** events gathered from news articles,
+  NGO reports and Wikipedia chronologies (2000–Dec 2026). Each one lists its source links,
+  shown in the popup. Figures are as reported and are often preliminary, disputed or official-only.
+
 `data/events.js` holds a curated set of notable, well-documented events. It is a starting
 point, not a complete record. Coordinates are approximate (each event has a `precision` field),
 and casualty figures vary between sources. For systematic coverage, import UCDP GED data or

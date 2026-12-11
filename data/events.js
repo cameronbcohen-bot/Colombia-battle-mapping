@@ -55,7 +55,8 @@ window.MILESTONES = [
   { year: 2019, label: "Segunda Marquetalia announced" },
   { year: 2022, label: "'Total Peace' policy" },
   { year: 2024, label: "EMC splits (Mordisco vs. Calarcá)" },
-  { year: 2025, label: "Catatumbo crisis; ELN talks suspended" }
+  { year: 2025, label: "Catatumbo crisis; ELN talks suspended" },
+  { year: 2026, label: "De la Espriella takes office (Aug); air strikes escalate" }
 ];
 
 window.CONFLICT_EVENTS = [
