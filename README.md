@@ -17,6 +17,11 @@ To publish it, enable **GitHub Pages** for the branch (Settings → Pages → de
 
 ## Features
 
+- **Three views** (tabs at the top, also reachable at `#brief` and `#timeline`):
+  - **Map**: the interactive map described below.
+  - **Brief**: a situation summary of the latest fighting. It has key figures for the last 7, 30 or 90 days or 12 months, events by department and by actor, and cards for each new battle or attack (marked NEW if within 14 days of the data update). Edit `SITUATION_BRIEF` and `DATA_UPDATED` in `data/reported-events.js` when you add events.
+  - **Timeline**: a vertical, scrollable chronology grouped by year with milestones, decade jump buttons and an oldest/newest toggle. It follows the sidebar filters. Click any event to jump to it on the map.
+
 - Map markers coloured by the sides involved and sized by estimated deaths. A dashed outline means
   the location is approximate or the event is a prolonged war.
 - Year range sliders, period presets and a **Play** button that animates the war over time.

@@ -22,6 +22,8 @@
     showDocumented: true,
     showReported: true,
     sort: "date",
+    view: "map",
+    tlNewest: false,
     activeId: null
   };
   let playTimer = null;
@@ -149,6 +151,7 @@
     const shown = events.filter(matches);
     renderMap(shown);
     renderList(shown);
+    if (state.view === "timeline") renderTimeline(shown);
     renderCounts(shown);
     renderHistogram();
     renderChipCounts();
@@ -195,7 +198,7 @@
     ol.innerHTML = sortList(shown).map((e) => `
       <li data-id="${esc(e.id)}" class="${e.id === state.activeId ? "active" : ""}">
         <div class="d">${fmtDate(e.date)} · ${esc(TYPES[e.type])}</div>
-        <div class="t">${esc(e.title)}${e.verification === "reported" ? ' <span class="rep" title="Press report">reported</span>' : ""}</div>
+        <div class="t">${esc(e.title)}${isNew(e) ? ' <span class="new-tag">NEW</span>' : ""}${e.verification === "reported" ? ' <span class="rep" title="Press report">reported</span>' : ""}</div>
         <div class="p">${esc(e.place || "")}${e.department ? ", " + esc(e.department) : ""}</div>
         <div class="vs">${sidesHtml(e.sides)}</div>
       </li>`).join("");
@@ -589,9 +592,162 @@
     return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
 
+  // ───────── views: brief + timeline ─────────
+  const UPDATED = window.DATA_UPDATED || new Date().toISOString().slice(0, 10);
+  const NEW_DAYS = 14;
+  const DAY = 86400000;
+
+  function toTime(d) {
+    const [y, m = 1, dd = 1] = String(d).split("-").map(Number);
+    return Date.UTC(y, (m || 1) - 1, dd || 1);
+  }
+  const refTime = toTime(UPDATED);
+  function isNew(e) { return refTime - toTime(e.date) <= NEW_DAYS * DAY && toTime(e.date) <= refTime; }
+  function mainColor(e) {
+    const k = e.sides.find((s) => s !== "state") || e.sides[0];
+    return ACTORS[k].color;
+  }
+
+  function cardHtml(e) {
+    return `<li data-id="${esc(e.id)}" tabindex="0" style="--c:${mainColor(e)}">
+      <div class="d">${fmtDate(e.date)} · ${esc(TYPES[e.type])}${isNew(e) ? '<span class="new-tag">NEW</span>' : ""}${e.verification === "reported" ? ' <span class="rep">reported</span>' : ""}</div>
+      <div class="t">${esc(e.title)}</div>
+      <div class="p">${esc(e.place || "")}${e.department ? ", " + esc(e.department) : ""}</div>
+      <div class="vs">${sidesHtml(e.sides)}</div>
+      ${e.casualties ? `<p class="cas">${esc(e.casualties)}</p>` : ""}
+      ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ""}
+      <div class="go">Show on map →</div>
+    </li>`;
+  }
+
+  function bars(title, rows, colorOf) {
+    const max = Math.max(1, ...rows.map((r) => r[1]));
+    return `<div class="note" style="margin:10px 0 4px">${esc(title)}</div>` + rows.map(([k, v]) =>
+      `<div class="bar-row"><span class="k" title="${esc(k)}">${esc(k)}</span>
+        <span class="track"><span class="fill" style="display:block;width:${(v / max) * 100}%;background:${colorOf(k)}"></span></span>
+        <span class="v">${v}</span></div>`).join("");
+  }
+
+  function renderBrief() {
+    const days = +$("brief-days").value;
+    const from = refTime - days * DAY;
+    const recent = events.filter((e) => { const t = toTime(e.date); return t > from && t <= refTime; })
+      .sort((a, b) => toTime(b.date) - toTime(a.date));
+    const sb = window.SITUATION_BRIEF;
+    $("brief-asof").textContent = `Brief · reports up to ${fmtDate(UPDATED)}`;
+    $("brief-headline").textContent = sb ? sb.headline : "Recent battles and attacks";
+    const deaths = recent.reduce((s, e) => s + (e.killed || 0), 0);
+    const drones = recent.filter((e) => /drone/i.test(e.title + " " + e.description)).length;
+    const strikes = recent.filter((e) => e.type === "operation").length;
+    const label = $("brief-days").selectedOptions[0].textContent.toLowerCase();
+    $("brief-kpis").innerHTML = [
+      [recent.length, `events, ${label}`],
+      [deaths, "deaths reported in them"],
+      [drones, "drone attacks"],
+      [strikes, "military operations / air strikes"]
+    ].map(([n, l]) => `<div class="kpi"><b>${n.toLocaleString()}</b><span>${esc(l)}</span></div>`).join("");
+
+    $("brief-points").innerHTML = sb ? sb.points.map((p) => `<li>${esc(p)}</li>`).join("") : "";
+    $("brief-sources").innerHTML = sb && sb.sources ? "Sources: " + sb.sources.map((s) =>
+      `<a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(" · ") : "";
+
+    const count = (keyFn) => {
+      const m = new Map();
+      recent.forEach((e) => [].concat(keyFn(e)).forEach((k) => k && m.set(k, (m.get(k) || 0) + 1)));
+      return [...m].sort((a, b) => b[1] - a[1]).slice(0, 6);
+    };
+    const byDept = count((e) => (e.department || "").split("/")[0].trim());
+    const nameToKey = Object.fromEntries(Object.entries(ACTORS).map(([k, a]) => [a.name, k]));
+    const byActor = count((e) => [...new Set(e.sides)].map((s) => ACTORS[s].name));
+    $("brief-bars").innerHTML = recent.length
+      ? bars("Events by department", byDept, () => "#f5c518") + bars("Events by actor involved", byActor, (n) => ACTORS[nameToKey[n]].color)
+      : `<p class="note">No events in this window.</p>`;
+
+    $("brief-list-title").textContent = `New battles and attacks (${recent.length})`;
+    $("brief-list").innerHTML = recent.length ? recent.map(cardHtml).join("")
+      : `<li class="empty">No events in this window. Try a longer one.</li>`;
+  }
+
+  function renderTimeline(shown) {
+    const list = [...shown].sort((a, b) => toTime(a.date) - toTime(b.date) || a.date.localeCompare(b.date));
+    if (state.tlNewest) list.reverse();
+    const years = [...new Set(list.map((e) => e.year))];
+    const msByYear = {};
+    window.MILESTONES.forEach((m) => (msByYear[m.year] = (msByYear[m.year] || []).concat(m.label)));
+    $("tl-note").textContent = `${list.length} events match the current filters (actors, type, period and search apply here too). Click any event to see it on the map.`;
+    $("tl").innerHTML = years.length ? years.map((y) => {
+      const ev = list.filter((e) => e.year === y);
+      return `<div class="tl-year" id="tl-y${y}"><h4>${y}<small>${ev.length} event${ev.length === 1 ? "" : "s"}</small></h4></div>
+        ${(msByYear[y] || []).map((l) => `<div class="tl-ms">${esc(l)}</div>`).join("")}
+        <ol class="cards">${ev.map(cardHtml).join("")}</ol>`;
+    }).join("") : `<p class="empty">No events match these filters.</p>`;
+
+    const decades = [...new Set(years.map((y) => Math.floor(y / 10) * 10))];
+    if (state.tlNewest) decades.sort((a, b) => b - a);
+    $("tl-jump").innerHTML = decades.map((d) => {
+      const first = years.find((y) => Math.floor(y / 10) * 10 === d);
+      return `<button data-y="${first}">${d}s</button>`;
+    }).join("");
+    $("tl-order").textContent = state.tlNewest ? "Oldest first" : "Newest first";
+  }
+
+  function setView(v, push = true) {
+    if (!["map", "brief", "timeline"].includes(v)) v = "map";
+    state.view = v;
+    document.querySelectorAll(".tabs [data-view]").forEach((b) => b.setAttribute("aria-selected", b.dataset.view === v));
+    $("view-brief").hidden = v !== "brief";
+    $("view-timeline").hidden = v !== "timeline";
+    if (v === "brief") renderBrief();
+    if (v === "timeline") renderTimeline(events.filter(matches));
+    if (v === "map") setTimeout(() => map.invalidateSize(), 0);
+    if (push && location.hash.slice(1) !== v) {
+      try { history.replaceState(null, "", v === "map" ? location.pathname + location.search : "#" + v); } catch (e) { location.hash = v; }
+    }
+  }
+
+  function showOnMap(id) {
+    const e = events.find((x) => x.id === id);
+    if (!e) return;
+    // make sure the event is visible under the current filters
+    if (!matches(e)) {
+      resetAll();
+    }
+    setView("map");
+    setTimeout(() => setActive(id), 50);
+  }
+
+  function setupViews() {
+    $("new-count").textContent = events.filter(isNew).length || "";
+    document.querySelectorAll(".tabs [data-view]").forEach((b) => (b.onclick = () => setView(b.dataset.view)));
+    $("brief-days").onchange = renderBrief;
+    $("tl-order").onclick = () => { state.tlNewest = !state.tlNewest; renderTimeline(events.filter(matches)); $("view-timeline").scrollTop = 0; };
+    $("tl-jump").addEventListener("click", (ev) => {
+      const y = ev.target.dataset.y;
+      if (!y) return;
+      document.querySelectorAll("#tl-jump button").forEach((b) => b.classList.toggle("on", b === ev.target));
+      const el = $("tl-y" + y);
+      const box = $("view-timeline");
+      if (el) box.scrollTo({ top: el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 60, behavior: "smooth" });
+    });
+    const onCard = (ev) => {
+      const li = ev.target.closest(".cards li[data-id]");
+      if (!li || ev.target.closest("a")) return;
+      if (ev.type === "keydown" && ev.key !== "Enter" && ev.key !== " ") return;
+      ev.preventDefault();
+      showOnMap(li.dataset.id);
+    };
+    ["view-brief", "view-timeline"].forEach((id) => {
+      $(id).addEventListener("click", onCard);
+      $(id).addEventListener("keydown", onCard);
+    });
+    window.addEventListener("hashchange", () => setView(location.hash.slice(1), false));
+  }
+
   // ───────── boot ─────────
   buildControls();
   syncChips();
   setupHistogramEvents();
+  setupViews();
   render();
+  setView(location.hash.slice(1) || "map", false);
 })();

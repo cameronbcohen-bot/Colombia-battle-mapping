@@ -14,8 +14,13 @@
       <h1>Colombia Conflict Map</h1>
       <span class="sub">Battles &amp; confrontations · 1960 – today</span>
     </div>
+    <nav class="tabs" role="tablist" aria-label="View">
+      <button role="tab" data-view="map" aria-selected="true">Map</button>
+      <button role="tab" data-view="brief" aria-selected="false">Brief <span class="new-dot" id="new-count"></span></button>
+      <button role="tab" data-view="timeline" aria-selected="false">Timeline</button>
+    </nav>
     <div class="counts" id="counts"></div>
-    <button class="icon-btn" id="toggle-panel" aria-label="Toggle filters">☰ Filters</button>
+    <button class="icon-btn" id="toggle-panel" aria-label="Toggle filters">☰<span class="lbl"> Filters</span></button>
   </header>
 
   <main class="layout">
@@ -97,6 +102,50 @@
       <div id="map"></div>
       <div class="legend" id="legend"></div>
     </div>
+
+    <section class="view" id="view-brief" role="tabpanel" aria-label="Brief" hidden>
+      <div class="view-inner">
+        <div class="brief-head">
+          <div>
+            <p class="eyebrow" id="brief-asof"></p>
+            <h2 class="brief-title" id="brief-headline"></h2>
+          </div>
+          <label class="brief-range">Window
+            <select id="brief-days">
+              <option value="7">Last 7 days</option>
+              <option value="30" selected>Last 30 days</option>
+              <option value="90">Last 90 days</option>
+              <option value="365">Last 12 months</option>
+            </select>
+          </label>
+        </div>
+        <div class="kpis" id="brief-kpis"></div>
+        <div class="brief-cols">
+          <div>
+            <h3>Situation summary</h3>
+            <ul class="brief-points" id="brief-points"></ul>
+            <p class="note" id="brief-sources"></p>
+          </div>
+          <div>
+            <h3>Where and who</h3>
+            <div id="brief-bars"></div>
+          </div>
+        </div>
+        <h3 id="brief-list-title">New battles and attacks</h3>
+        <ol class="cards" id="brief-list"></ol>
+      </div>
+    </section>
+
+    <section class="view" id="view-timeline" role="tabpanel" aria-label="Timeline" hidden>
+      <div class="tl-bar">
+        <div class="tl-jump" id="tl-jump"></div>
+        <button class="btn ghost" id="tl-order">Newest first</button>
+      </div>
+      <div class="view-inner tl-scroll" id="tl-scroll">
+        <p class="note" id="tl-note"></p>
+        <div class="tl" id="tl"></div>
+      </div>
+    </section>
 
     <aside class="list" id="list-panel">
       <div class="list-head">

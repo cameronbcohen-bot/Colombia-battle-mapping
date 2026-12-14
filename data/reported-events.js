@@ -554,5 +554,64 @@ window.REPORTED_EVENTS = [
       { label: "Vanguardia, 10 Dec 2026", url: "https://www.vanguardia.com/colombia/2026/12/10/suben-a-20-los-muertos-en-un-bombardeo-del-ejercito-a-disidentes-de-las-farc-en-antioquia/" },
       { label: "The Defense Post", url: "https://thedefensepost.com/2026/12/10/colombia-airstrike-clan-members/" }
     ]
+  },
+  {
+    id: "r-padilla-2026", date: "2026-11-25", title: "Police patrol ambushed in Padilla",
+    place: "Padilla", department: "Cauca", lat: 3.22, lng: -76.31, precision: "town",
+    sides: ["dissidents", "state"], type: "ambush", killed: 2,
+    casualties: "Reported: 2 police patrolmen killed, 2–4 wounded.",
+    description: "Ambush on a police patrol in northern Cauca. Attributed to FARC dissident structures of the Estado Mayor Central (EMC).",
+    sources: [
+      { label: "El Nuevo Siglo", url: "https://www.elnuevosiglo.com.co/nacion/emboscada-armada-deja-dos-policias-muertos-y-dos-heridos-en-el-cauca" },
+      { label: "El Colombiano", url: "https://www.elcolombiano.com/colombia/video-emboscada-armada-policia-cauca-deja-al-menos-dos-uniformados-muertos-cuatro-heridos-AG44063542" }
+    ]
+  },
+  {
+    id: "r-pasto-2026", date: "2026-12-09", title: "Drone attack near presidential helicopter in Pasto",
+    place: "El Bosque, Pasto", department: "Nariño", lat: 1.21, lng: -77.28, precision: "town",
+    sides: ["dissidents", "state"], type: "bombing", killed: 2,
+    casualties: "Reported: 2 civilians killed (a woman and her 87-year-old father), about 15 wounded.",
+    description: "A drone exploded a few blocks from the helipad as President De la Espriella arrived for a security council. Authorities blamed the EMC's Jacobo Arenas Western Bloc (Mordisco's faction), and four people were arrested. Former president Petro disputed that the president was the target.",
+    sources: [
+      { label: "elDiario.es", url: "https://www.eldiario.es/internacional/personas-mueren-colombia-ataque-dron-espriella-denuncia_1_13725894.html" },
+      { label: "Diario Libre, 10 Dec 2026", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/10/ataque-con-dron-en-colombia-deja-dos-muertos/3745370" },
+      { label: "Pulzo – Petro questions official version", url: "https://pulzo.com/nacion/ataque-con-dron-en-pasto-gustavo-petro-cuestiona-version-sobre-objetivo-de-abelardo-de-la-espriella-PP5378820A" }
+    ]
+  },
+  {
+    id: "r-abrego-2026", date: "2026-12-13", title: "Drone attack kills six soldiers in Ábrego",
+    place: "Ábrego", department: "Norte de Santander", lat: 8.08, lng: -73.22, precision: "area",
+    sides: ["dissidents", "state"], type: "bombing", killed: 6,
+    casualties: "Reported: 6 soldiers killed and 4–9 wounded (AP counts two separate drone attacks that day).",
+    description: "Explosive-laden drones struck an Army platoon in Catatumbo near the Venezuelan border. Attribution is disputed: Al Jazeera says authorities blamed a FARC dissident group, while AFP says no group was named, and the ELN also operates here. AFP reports drone attacks are up 140% since August.",
+    sources: [
+      { label: "Al Jazeera, 13 Dec 2026", url: "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border" },
+      { label: "France 24 (AFP)", url: "https://www.france24.com/en/live-news/20261213-six-soldiers-killed-in-drone-attack-in-colombia-army" },
+      { label: "ABC News (AP)", url: "https://abcnews.com/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804" }
+    ]
   }
 ];
+
+/*
+ * Situation brief shown in the "Brief" view. Written from the press reports above;
+ * update `asOf` and the points whenever new events are added.
+ */
+window.DATA_UPDATED = "2026-12-14";
+window.SITUATION_BRIEF = {
+  asOf: "2026-12-14",
+  headline: "Drone attacks and government air strikes drive a sharp escalation",
+  points: [
+    "Since President Abelardo de la Espriella took office on 7 August 2026, the armed forces have carried out at least 12 air strikes on armed groups. The deadliest, Operation Dunkerque in Valdivia/Yarumal (Antioquia) on 9 December, killed 20 members of Calarcá's EMBF dissidents and their Clan del Golfo allies, according to official figures.",
+    "Armed groups are answering with explosive drones. AFP reports drone attacks are up 140% since August. In the past week drones killed 6 soldiers in Ábrego (13 Dec), 3 people in El Tarra (9 Dec), and 2 civilians in Pasto near the president's helicopter (9 Dec).",
+    "Catatumbo (Norte de Santander) is still the most active front: the ELN and the FARC dissident Frente 33 have fought there since January 2025, and both now attack troops with drones.",
+    "In Cauca and southern Valle, Mordisco's EMC fronts (Jaime Martínez, Carlos Patiño, Dagoberto Ramos) keep ambushing police and soldiers. A 420 kg truck bomb was stopped in Jamundí on 8 December.",
+    "The dissident split is now open war: Mordisco's EMC and Calarcá's EMBF have fought repeatedly in Guaviare, including La Siberia in May 2026, where 51 deaths were reported.",
+    "ACLED data cited in the press call August 2026 the deadliest month for clashes between security forces and armed groups since its Colombia coverage began in 2018."
+  ],
+  sources: [
+    { label: "France 24 (AFP) – Ábrego drone attack", url: "https://www.france24.com/en/live-news/20261213-six-soldiers-killed-in-drone-attack-in-colombia-army" },
+    { label: "El Heraldo – Operation Dunkerque", url: "https://www.elheraldo.co/colombia/2026/12/11/bombardeo-aereo-al-norte-de-antioquia-deja-20-muertos-de-disidencias-de-las-farc-aliadas-al-clan-del-golfo/" },
+    { label: "Colombia One – attacks escalating", url: "https://colombiaone.com/2026/12/02/colombia-attacks-military-and-media-escalating/" },
+    { label: "The Defense Post", url: "https://thedefensepost.com/2026/12/10/colombia-airstrike-clan-members/" }
+  ]
+};
