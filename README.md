@@ -1,5 +1,7 @@
 # Colombia Conflict Map
 
+**Live site:** https://cameronbcohen-bot.github.io/Colombia-battle-mapping/ (after GitHub Pages is enabled, see below)
+
 An interactive map of battles and armed confrontations in Colombia from 1960 to today:
 state forces vs. FARC-EP, FARC dissidents (EMC, EMBF / Frente 33, Segunda Marquetalia),
 ELN, AUC and other paramilitaries, Clan del Golfo, M-19 and EPL, plus fighting *between*
