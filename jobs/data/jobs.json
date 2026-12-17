@@ -1,0 +1,83 @@
+{
+ "updated": null,
+ "timezone": "Europe/London",
+ "count": 0,
+ "new_today": 0,
+ "categories": {
+  "risk": "Political risk & intelligence",
+  "thinktank": "Think tanks & research",
+  "policy": "Policy, government & public affairs",
+  "intl": "International orgs & NGOs",
+  "other": "Other good fits"
+ },
+ "manual_boards": [
+  {
+   "name": "LSE CareerHub",
+   "url": "https://careers.lse.ac.uk/",
+   "note": "Needs your LSE login. Set up job alerts there for political risk and think tank roles."
+  },
+  {
+   "name": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/search/?keywords={q}&location=United%20Kingdom"
+  },
+  {
+   "name": "Indeed UK",
+   "url": "https://uk.indeed.com/jobs?q={q}"
+  },
+  {
+   "name": "Glassdoor",
+   "url": "https://www.glassdoor.co.uk/Job/jobs.htm?sc.keyword={q}"
+  },
+  {
+   "name": "Civil Service Jobs (FCDO",
+   "MOD": null,
+   "Cabinet Office)": null,
+   "url": "https://www.civilservicejobs.service.gov.uk/csr/index.cgi"
+  },
+  {
+   "name": "W4MP (Parliament)",
+   "url": "https://www.w4mpjobs.org/SearchJobs.aspx?search=alljobs"
+  },
+  {
+   "name": "Impactpool",
+   "url": "https://www.impactpool.org/search?q={q}"
+  },
+  {
+   "name": "UN Careers",
+   "url": "https://careers.un.org/jobopening?language=en"
+  },
+  {
+   "name": "EU Careers (EPSO)",
+   "url": "https://eu-careers.europa.eu/en/job-opportunities/open-for-application"
+  },
+  {
+   "name": "EuroBrussels",
+   "url": "https://www.eurobrussels.com/job_search?keywords={q}"
+  },
+  {
+   "name": "Devex",
+   "url": "https://www.devex.com/jobs/search?query={q}"
+  },
+  {
+   "name": "Idealist",
+   "url": "https://www.idealist.org/en/jobs?q={q}"
+  },
+  {
+   "name": "CharityJob",
+   "url": "https://www.charityjob.co.uk/jobs?keywords={q}"
+  },
+  {
+   "name": "Escape the City",
+   "url": "https://www.escapethecity.org/search/jobs?q={q}"
+  },
+  {
+   "name": "On Think Tanks jobs",
+   "url": "https://onthinktanks.org/jobs/"
+  },
+  {
+   "name": "ReliefWeb",
+   "url": "https://reliefweb.int/jobs?search={q}"
+  }
+ ],
+ "jobs": []
+}

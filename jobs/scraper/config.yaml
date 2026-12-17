@@ -1,0 +1,219 @@
+# Job scanner configuration.
+# Edit this file to change what counts as a good fit and which sources are scanned.
+# The daily GitHub Action (.github/workflows/daily-job-scan.yml) reads it on every run.
+
+timezone: Europe/London        # the site refreshes at 09:00 in this time zone
+keep_days_if_source_fails: 7   # keep yesterday's jobs from a source that fails today, up to this many days
+min_score: 4                   # jobs scoring below this are not shown
+
+# ---------------------------------------------------------------- fit profile
+# Points are added when a phrase appears in the job title (title) or in the
+# description (body). Matching is case-insensitive and on whole words.
+profile:
+  title:
+    10: [political risk, geopolitical, geopolitics, country risk, sovereign risk, political analyst,
+         intelligence analyst, strategic intelligence, risk analyst, security analyst, conflict analyst,
+         latin america, latam, colombia, andean, americas analyst, think tank]
+    7:  [policy analyst, research analyst, research associate, research assistant, research fellow,
+         junior fellow, fellow, foreign policy, international affairs, global affairs, international relations,
+         sanctions, osint, open source intelligence, crisis, peace, peacebuilding, conflict, security,
+         public affairs, government affairs, political affairs, programme assistant, program assistant,
+         programme officer, program officer, programme coordinator, program coordinator, country analyst,
+         regional analyst, economist, intelligence, due diligence, investigations analyst, governance]
+    4:  [analyst, researcher, research, policy, associate, consultant, advisor, adviser, editor, writer,
+         coordinator, officer, project assistant, events assistant, communications]
+  body:
+    3:  [political risk, geopolitical, latin america, colombia, spanish, español, think tank, foreign policy,
+         international relations, conflict, armed groups, security, political economy, emerging markets,
+         country risk, intelligence, sanctions, elections, peace process, organised crime, organized crime,
+         narcotics, drug policy, human rights, governance]
+    1:  [research, policy, analysis, writing, briefings, master's, masters, lse, international]
+  # early-career boosts and seniority penalties (title only)
+  seniority:
+    3:  [graduate, junior, entry level, entry-level, assistant, associate, intern, internship, trainee,
+         early career, fellowship, placement, apprentice]
+    -4: [senior]
+    -8: [director, head of, vice president, vp, chief, principal, partner, managing, lead, president]
+  # titles containing any of these are dropped, however well they score
+  exclude_title: [software, engineer, developer, devops, accountant, accounts payable, payroll, bookkeeper,
+                  human resources, hr business partner, hr manager, recruiter, talent acquisition, facilities,
+                  receptionist, office manager, account executive, sales, business development representative,
+                  marketing manager, it support, it manager, helpdesk, nurse, driver, chef, cleaner, security guard,
+                  close protection, legal counsel, solicitor, paralegal, actuary, underwriter assistant, data engineer,
+                  machine learning, product manager, designer, front end, backend, full stack, sysadmin, cyber security engineer]
+  # small bonus by location (substring match on the job's location)
+  location:
+    2: [london, united kingdom, uk, remote, hybrid, bogot, colombia, washington, brussels, latin america, mexico city]
+
+# ---------------------------------------------------------------- categories
+categories:
+  risk: Political risk & intelligence
+  thinktank: Think tanks & research
+  policy: Policy, government & public affairs
+  intl: International orgs & NGOs
+  other: Other good fits
+
+# ---------------------------------------------------------------- aggregator searches
+# Each query is sent to every search source below.
+queries:
+  - political risk
+  - geopolitical
+  - country risk
+  - think tank
+  - policy analyst
+  - research analyst
+  - intelligence analyst
+  - foreign policy
+  - conflict analyst
+  - latin america
+  - research assistant international
+
+feeds:
+  # Madgex job boards publish RSS at /jobsrss/?keywords=...  ({q} is replaced by each query)
+  - name: Guardian Jobs
+    url: https://jobs.theguardian.com/jobsrss/?keywords={q}
+    category: policy
+  - name: Economist Jobs
+    url: https://jobs.economist.com/jobsrss/?keywords={q}
+    category: risk
+  - name: Politico Jobs
+    url: https://jobs.politico.com/jobsrss/?keywords={q}
+    category: policy
+  - name: Foreign Policy Jobs
+    url: https://jobs.foreignpolicy.com/jobsrss/?keywords={q}
+    category: thinktank
+  - name: New Statesman Jobs
+    url: https://jobs.newstatesman.com/jobsrss/?keywords={q}
+    category: policy
+  - name: jobs.ac.uk
+    url: https://www.jobs.ac.uk/search/?keywords={q}&format=rss
+    category: thinktank
+  - name: UNjobs (political affairs)
+    url: https://unjobs.org/themes/political-affairs/rss
+    category: intl
+    once: true
+  - name: W4MP Jobs
+    url: https://www.w4mpjobs.org/rss.aspx
+    category: policy
+    once: true
+
+apis:
+  reliefweb: true        # UN/NGO jobs via the ReliefWeb API. Set the RELIEFWEB_APPNAME secret if the default appname is refused.
+  adzuna: true           # needs ADZUNA_APP_ID and ADZUNA_APP_KEY secrets (free at developer.adzuna.com); skipped otherwise
+  adzuna_countries: [gb, us]
+  reed: true             # needs REED_API_KEY secret (free at reed.co.uk/developers); skipped otherwise
+
+# ---------------------------------------------------------------- employers
+# Each employer's careers page is read and the jobs system it uses (Greenhouse, Lever,
+# Workable, Ashby, SmartRecruiters, Pinpoint, Recruitee, BambooHR, Personio, Workday) is
+# detected automatically. Where no system is found, job-like links on the careers page are used.
+# Optional keys: careers (careers page URL, if not linked from the home page),
+#                ats (a known board, e.g. "greenhouse:eurasiagroup", tried first).
+employers:
+  risk:
+    - {name: Control Risks, domain: controlrisks.com}
+    - {name: Eurasia Group, domain: eurasiagroup.net, ats: "greenhouse:eurasiagroup"}
+    - {name: S-RM, domain: s-rminform.com}
+    - {name: Verisk Maplecroft, domain: maplecroft.com}
+    - {name: Oxford Analytica, domain: oxan.com}
+    - {name: Dragonfly, domain: dragonflyintelligence.com}
+    - {name: Sibylline, domain: sibylline.co.uk}
+    - {name: Crisis24, domain: crisis24.com}
+    - {name: RANE, domain: ranenetwork.com}
+    - {name: Teneo, domain: teneo.com}
+    - {name: Global Counsel, domain: global-counsel.com}
+    - {name: Hakluyt, domain: hakluyt.com}
+    - {name: DGA Group, domain: dgagroup.com}
+    - {name: Kroll, domain: kroll.com}
+    - {name: Janes, domain: janes.com}
+    - {name: Economist Intelligence (EIU), domain: eiu.com}
+    - {name: Oxford Economics, domain: oxfordeconomics.com}
+    - {name: Flint Global, domain: flint-global.com}
+    - {name: Brunswick Group, domain: brunswickgroup.com}
+    - {name: FGS Global, domain: fgsglobal.com}
+    - {name: Strider, domain: striderintel.com}
+    - {name: Dataminr, domain: dataminr.com, ats: "greenhouse:dataminr"}
+    - {name: Seerist, domain: seerist.com}
+    - {name: ACLED, domain: acleddata.com}
+    - {name: Americas Market Intelligence, domain: americasmi.com}
+    - {name: Pangea-Risk, domain: pangea-risk.com}
+    - {name: Global Guardian, domain: globalguardian.com}
+    - {name: International SOS, domain: internationalsos.com}
+    - {name: Prescient, domain: prescient.com}
+    - {name: Signum Global Advisors, domain: signumglobal.com}
+    - {name: FrontierView, domain: frontierview.com}
+    - {name: Beacon Global Strategies, domain: bgsdc.com}
+    - {name: Rasmussen Global, domain: rasmussenglobal.com}
+    - {name: Fitch Solutions (BMI), domain: fitchsolutions.com}
+    - {name: Recorded Future, domain: recordedfuture.com}
+    - {name: Babel Street, domain: babelstreet.com}
+    - {name: Exiger, domain: exiger.com}
+  thinktank:
+    - {name: Chatham House, domain: chathamhouse.org}
+    - {name: IISS, domain: iiss.org}
+    - {name: RUSI, domain: rusi.org}
+    - {name: ECFR, domain: ecfr.eu}
+    - {name: ODI Global, domain: odi.org}
+    - {name: Centre for European Reform, domain: cer.eu}
+    - {name: Institute for Government, domain: instituteforgovernment.org.uk}
+    - {name: Policy Exchange, domain: policyexchange.org.uk}
+    - {name: Tony Blair Institute, domain: institute.global}
+    - {name: British Foreign Policy Group, domain: bfpg.co.uk}
+    - {name: Bruegel, domain: bruegel.org}
+    - {name: European Policy Centre, domain: epc.eu}
+    - {name: SIPRI, domain: sipri.org}
+    - {name: Clingendael, domain: clingendael.org}
+    - {name: IFRI, domain: ifri.org}
+    - {name: LSE IDEAS & LSE research centres, domain: lse.ac.uk, careers: "https://jobs.lse.ac.uk/"}
+    - {name: Inter-American Dialogue, domain: thedialogue.org}
+    - {name: Americas Society / Council of the Americas, domain: as-coa.org}
+    - {name: WOLA, domain: wola.org}
+    - {name: InSight Crime, domain: insightcrime.org}
+    - {name: Global Initiative Against Transnational Organized Crime, domain: globalinitiative.net}
+    - {name: Fundación Ideas para la Paz, domain: ideaspaz.org}
+    - {name: International Crisis Group, domain: crisisgroup.org}
+    - {name: Wilson Center, domain: wilsoncenter.org}
+    - {name: Brookings, domain: brookings.edu}
+    - {name: CSIS, domain: csis.org}
+    - {name: Atlantic Council, domain: atlanticcouncil.org}
+    - {name: Council on Foreign Relations, domain: cfr.org}
+    - {name: RAND, domain: rand.org}
+    - {name: CNAS, domain: cnas.org}
+    - {name: Stimson Center, domain: stimson.org}
+    - {name: Carnegie Endowment, domain: carnegieendowment.org}
+    - {name: USIP, domain: usip.org}
+    - {name: Hudson Institute, domain: hudson.org}
+    - {name: New America, domain: newamerica.org}
+    - {name: German Marshall Fund, domain: gmfus.org}
+    - {name: Institute for the Study of War, domain: understandingwar.org}
+    - {name: Center for Global Development, domain: cgdev.org}
+    - {name: Quincy Institute, domain: quincyinst.org}
+    - {name: Soufan Center, domain: thesoufancenter.org}
+  intl:
+    - {name: Inter-American Development Bank, domain: iadb.org}
+    - {name: Saferworld, domain: saferworld-global.org}
+    - {name: Conciliation Resources, domain: c-r.org}
+    - {name: International Alert, domain: international-alert.org}
+    - {name: Global Witness, domain: globalwitness.org}
+    - {name: Transparency International, domain: transparency.org}
+    - {name: Oxford Research Group, domain: oxfordresearchgroup.org}
+
+# ---------------------------------------------------------------- boards that cannot be scanned
+# Shown on the site as one-click searches. {q} is replaced by the search text you type on the site.
+manual_boards:
+  - {name: LSE CareerHub, url: "https://careers.lse.ac.uk/", note: "Needs your LSE login. Set up job alerts there for political risk and think tank roles."}
+  - {name: LinkedIn, url: "https://www.linkedin.com/jobs/search/?keywords={q}&location=United%20Kingdom"}
+  - {name: Indeed UK, url: "https://uk.indeed.com/jobs?q={q}"}
+  - {name: Glassdoor, url: "https://www.glassdoor.co.uk/Job/jobs.htm?sc.keyword={q}"}
+  - {name: Civil Service Jobs (FCDO, MOD, Cabinet Office), url: "https://www.civilservicejobs.service.gov.uk/csr/index.cgi"}
+  - {name: W4MP (Parliament), url: "https://www.w4mpjobs.org/SearchJobs.aspx?search=alljobs"}
+  - {name: Impactpool, url: "https://www.impactpool.org/search?q={q}"}
+  - {name: UN Careers, url: "https://careers.un.org/jobopening?language=en"}
+  - {name: EU Careers (EPSO), url: "https://eu-careers.europa.eu/en/job-opportunities/open-for-application"}
+  - {name: EuroBrussels, url: "https://www.eurobrussels.com/job_search?keywords={q}"}
+  - {name: Devex, url: "https://www.devex.com/jobs/search?query={q}"}
+  - {name: Idealist, url: "https://www.idealist.org/en/jobs?q={q}"}
+  - {name: CharityJob, url: "https://www.charityjob.co.uk/jobs?keywords={q}"}
+  - {name: Escape the City, url: "https://www.escapethecity.org/search/jobs?q={q}"}
+  - {name: On Think Tanks jobs, url: "https://onthinktanks.org/jobs/"}
+  - {name: ReliefWeb, url: "https://reliefweb.int/jobs?search={q}"}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar: political risk, think tanks &amp; policy</title>
+<meta name="description" content="Daily scan of job boards and employer careers pages for political risk, think tank and policy roles.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Job Radar</h1>
+      <p class="sub">Political risk, think tanks, policy and international affairs: scanned every morning at 9:00 (London).</p>
+    </div>
+    <div class="status" id="status" aria-live="polite">Loading…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filters">
+    <div class="row">
+      <input id="q" type="search" placeholder="Search title, organisation, location…" aria-label="Search jobs">
+      <select id="sort" aria-label="Sort">
+        <option value="fit">Best fit</option>
+        <option value="new">Newest first</option>
+        <option value="deadline">Closing soonest</option>
+      </select>
+    </div>
+    <div class="row chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="row toggles">
+      <div class="seg" role="tablist" aria-label="List">
+        <button role="tab" data-view="all" class="on">All</button>
+        <button role="tab" data-view="saved">Saved <span id="nSaved"></span></button>
+        <button role="tab" data-view="applied">Applied <span id="nApplied"></span></button>
+        <button role="tab" data-view="hidden">Hidden <span id="nHidden"></span></button>
+      </div>
+      <label><input type="checkbox" id="onlyNew"> New today</label>
+      <label><input type="checkbox" id="onlyStrong"> Strong fits only</label>
+      <label><input type="checkbox" id="ukOnly"> UK / remote</label>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <ol class="jobs" id="jobs"></ol>
+  <div class="empty" id="empty" hidden></div>
+
+  <section class="boards" aria-labelledby="boardsH">
+    <h2 id="boardsH">Also search these boards</h2>
+    <p class="hint">These can't be scanned automatically (they need a login or block automated access). Each link opens a search for <b id="boardQ">political risk</b>. Type in the search box above to change it.</p>
+    <ul id="boards"></ul>
+  </section>
+
+  <details class="sources">
+    <summary>Sources scanned on the last run</summary>
+    <p class="hint" id="srcSummary"></p>
+    <table><thead><tr><th>Source</th><th>Status</th><th>Found</th><th>Matched</th><th>How</th></tr></thead>
+    <tbody id="srcRows"></tbody></table>
+  </details>
+</main>
+
+<footer class="wrap foot">
+  Listings come from employer careers pages, job-board feeds and job APIs. Always check the details on the employer's page before applying.
+  Fit scores come from <code>jobs/scraper/config.yaml</code>.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
