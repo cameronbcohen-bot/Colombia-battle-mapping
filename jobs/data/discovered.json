@@ -6,6 +6,13 @@
    "https://www.acleddata.com/"
   ]
  },
+ "Airwars": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://airwars.org/"
+  ]
+ },
  "Atlantic Council": {
   "ats": [],
   "checked": "2026-12-21",
@@ -28,6 +35,14 @@
   "pages": [
    "https://bgsdc.com/",
    "https://bgsdc.com/careers/"
+  ]
+ },
+ "Bellingcat": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.bellingcat.com/",
+   "https://www.bellingcat.com/about/careers"
   ]
  },
  "British Foreign Policy Group": {
@@ -54,6 +69,22 @@
    ]
   ],
   "checked": "2026-12-21"
+ },
+ "CIDOB": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.cidob.org/"
+  ]
+ },
+ "CNA": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.cna.org/",
+   "https://www.cna.org/careers/community",
+   "https://www.cna.org/careers/working-at-cna"
+  ]
  },
  "CNAS": {
   "ats": [
@@ -87,6 +118,14 @@
    "https://www.cer.eu/"
   ]
  },
+ "Centre for Information Resilience": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.info-res.org/",
+   "https://www.info-res.org/afghan-witness/reports/?category_tag=unemployment"
+  ]
+ },
  "Chatham House": {
   "ats": [],
   "checked": "2026-12-21",
@@ -102,6 +141,14 @@
   "pages": [
    "https://www.c-r.org/",
    "https://www.c-r.org/jobs"
+  ]
+ },
+ "Conflict Armament Research": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.conflictarm.com/",
+   "https://www.conflictarm.com/vacancies/"
   ]
  },
  "Control Risks": {
@@ -221,6 +268,22 @@
    "https://ideaspaz.org/"
   ]
  },
+ "Fundación Paz y Reconciliación (Pares)": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.pares.com.co/"
+  ]
+ },
+ "Geneva Call": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.genevacall.org/",
+   "https://www.genevacall.org/work-with-us/",
+   "https://www.genevacall.org/careers/"
+  ]
+ },
  "German Marshall Fund": {
   "ats": [],
   "checked": "2026-12-21",
@@ -254,6 +317,13 @@
    "https://globalinitiative.net/about-us/careers/"
   ]
  },
+ "Global Network on Extremism and Technology": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://gnet-research.org/"
+  ]
+ },
  "Global Witness": {
   "ats": [],
   "checked": "2026-12-21",
@@ -278,12 +348,50 @@
    "https://www.hudson.org/events/americas-opportunity-middle-east-conversation-senator-tim-sheehy"
   ]
  },
+ "Human Rights Watch": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.hrw.org/",
+   "https://www.hrw.org/join-us/human-rights-watch-council",
+   "https://www.hrw.org/careers"
+  ]
+ },
+ "ICRC": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.icrc.org/en"
+  ]
+ },
+ "Igarapé Institute": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://igarape.org.br/"
+  ]
+ },
  "InSight Crime": {
   "ats": [],
   "checked": "2026-12-21",
   "pages": [
    "https://insightcrime.org/",
    "https://insightcrime.org/work-with-us/"
+  ]
+ },
+ "Indepaz": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://indepaz.org.co/"
+  ]
+ },
+ "Institute for Economics and Peace": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.economicsandpeace.org/",
+   "https://www.economicsandpeace.org/about/jobs-and-internships/"
   ]
  },
  "Institute for Government": {
@@ -294,6 +402,15 @@
    "https://www.instituteforgovernment.org.uk/about-us/careers",
    "https://www.instituteforgovernment.org.uk/about-us/careers/working-ifg"
   ]
+ },
+ "Institute for Strategic Dialogue": {
+  "ats": [
+   [
+    "recruitee",
+    "isdglobal"
+   ]
+  ],
+  "checked": "2026-12-21"
  },
  "Inter-American Development Bank": {
   "ats": [],
@@ -328,6 +445,14 @@
    ]
   ],
   "checked": "2026-12-21"
+ },
+ "Interpeace": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.interpeace.org/",
+   "https://www.interpeace.org/work-with-us/"
+  ]
  },
  "Janes": {
   "ats": [
@@ -385,6 +510,14 @@
    "https://www.oxfordeconomics.com/",
    "https://careers.oxfordeconomics.com/",
    "https://www.oxfordeconomics.com/early-careers-programmes/"
+  ]
+ },
+ "PRIO (Peace Research Institute Oslo)": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.prio.org/",
+   "https://www.prio.org/about/careers"
   ]
  },
  "Pangea-Risk": {
@@ -492,6 +625,14 @@
    "https://signumglobal.com/"
   ]
  },
+ "Small Arms Survey": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://www.smallarmssurvey.org/",
+   "https://www.smallarmssurvey.org/who_we_are/vacancies"
+  ]
+ },
  "Stimson Center": {
   "ats": [],
   "checked": "2026-12-21",
@@ -509,6 +650,14 @@
    ]
   ],
   "checked": "2026-12-21"
+ },
+ "Tech Against Terrorism": {
+  "ats": [],
+  "checked": "2026-12-21",
+  "pages": [
+   "https://techagainstterrorism.org/home",
+   "https://techagainstterrorism.org/careers"
+  ]
  },
  "Teneo": {
   "ats": [],
