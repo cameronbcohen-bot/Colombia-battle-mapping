@@ -50,9 +50,9 @@ profile:
   seniority:
     4:  [graduate, junior, entry level, entry-level, assistant, intern, internship, trainee,
          early career, fellowship, placement, research associate]
-    -6: [senior, shift, embedded, gsoc, soc, watch desk, protective, executive protection, physical security,
+    -10: [senior, shift, embedded, gsoc, soc, watch desk, protective, executive protection, physical security,
          cyber, technical, operator, speculative, tasking, forensic, forensics, financial services]
-    -20: [director, head of, vice president, vp, chief, principal, partner, managing, lead, president,
+    -30: [director, head of, vice president, vp, chief, principal, partner, managing, lead, president,
           manager, internal applicants only]
   # titles containing any of these are dropped, however well they score
   exclude_title: [software, engineer, engineering, developer, devops, accountant, accounts payable, payroll,
