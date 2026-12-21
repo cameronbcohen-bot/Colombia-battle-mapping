@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:51+00:00",
+ "updated": "2026-12-21T16:53+00:00",
  "timezone": "Europe/London",
- "count": 122,
- "new_today": 122,
+ "count": 112,
+ "new_today": 112,
  "categories": {
   "risk": "Political risk & intelligence",
   "thinktank": "Think tanks & research",
@@ -82,31 +82,6 @@
  ],
  "jobs": [
   {
-   "title": "Senior Analyst - Geopolitical and Country Risk",
-   "url": "https://apply.workable.com/j/AB8F2A6081",
-   "apply_url": "https://apply.workable.com/j/AB8F2A6081/apply",
-   "org": "Control Risks",
-   "location": "Mexico City, Mexico",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-18",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 34,
-   "tags": [
-    "geopolitical",
-    "country risk",
-    "analyst",
-    "political risk",
-    "spanish",
-    "security"
-   ],
-   "id": "489f439f7c43",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Senior Analyst to join its North and Central America Geopolitical and Country Risk team. The successful candidate will be an integral part of a team of researchers and analysts delivering analysis on political, security, operational, ESG, integrity, and social risks across the region.…"
-  },
-  {
    "title": "Intern- Operational Security",
    "url": "https://apply.workable.com/j/2DC7035FBB",
    "apply_url": "https://apply.workable.com/j/2DC7035FBB/apply",
@@ -176,6 +151,31 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Control Risks is seeking a dynamic, curious and driven individual to be part of a team conducting business intelligence and investigations in South America. An Associate Consultant conducts sophisticated public record and open-source research, online monitoring and human intelligence gathering for pre-deal due…"
+  },
+  {
+   "title": "Senior Analyst - Geopolitical and Country Risk",
+   "url": "https://apply.workable.com/j/AB8F2A6081",
+   "apply_url": "https://apply.workable.com/j/AB8F2A6081/apply",
+   "org": "Control Risks",
+   "location": "Mexico City, Mexico",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 30,
+   "tags": [
+    "geopolitical",
+    "country risk",
+    "analyst",
+    "political risk",
+    "spanish",
+    "security"
+   ],
+   "id": "489f439f7c43",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is looking for a Senior Analyst to join its North and Central America Geopolitical and Country Risk team. The successful candidate will be an integral part of a team of researchers and analysts delivering analysis on political, security, operational, ESG, integrity, and social risks across the region.…"
   },
   {
    "title": "Regional Intelligence Analyst",
@@ -365,79 +365,6 @@
    "snippet": "The Programme Assistant provides cross-cutting support to all activities of ECFR’s Clean Competitiveness work within the European Power Programme, including its flagship “DARE*” project, a three-year initiative running until August 2028. Through this work, ECFR seeks to strengthen Europe's economic security,…"
   },
   {
-   "title": "Investigative Researcher, Cyber Threat Intelligence",
-   "url": "https://apply.workable.com/j/EA6A623C2D",
-   "apply_url": "https://apply.workable.com/j/EA6A623C2D/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-10-23",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 24,
-   "tags": [
-    "researcher",
-    "intelligence",
-    "security",
-    "open source",
-    "open-source"
-   ],
-   "id": "9f30261c5560",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "As the Investigative Researcher you will conduct desktop and online investigative research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting and support bespoke investigations. This role will primarily involve conducting threat actor and incident-focused research, contributing…"
-  },
-  {
-   "title": "Researcher, Cyber Threat Intelligence",
-   "url": "https://apply.workable.com/j/09D0CB111E",
-   "apply_url": "https://apply.workable.com/j/09D0CB111E/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-10-23",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 24,
-   "tags": [
-    "researcher",
-    "intelligence",
-    "geopolitical",
-    "security",
-    "international relations",
-    "open source"
-   ],
-   "id": "eeda7461af84",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "As the Researcher you will conduct desktop research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting. This role will primarily involve contributing regular reporting for Control Risks’ clients that subscribe to our intelligence platform, as well as supporting on and eventually…"
-  },
-  {
-   "title": "Senior Analyst, Cyber Threat Intelligence",
-   "url": "https://apply.workable.com/j/708996A567",
-   "apply_url": "https://apply.workable.com/j/708996A567/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-14",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 24,
-   "tags": [
-    "analyst",
-    "intelligence",
-    "geopolitical",
-    "security",
-    "osint"
-   ],
-   "id": "af25734774e8",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "The Senior Analyst will be embedded within the cyber threat intelligence function of a major UK financial services client in the long-term savings and pensions sector. The role delivers day-to-day tactical, operational and strategic intelligence to the client’s security, SOC, vulnerability management and senior…"
-  },
-  {
    "title": "Regional Threat Intelligence Specialist",
    "url": "https://apply.workable.com/j/A374021A77",
    "apply_url": "https://apply.workable.com/j/A374021A77/apply",
@@ -463,76 +390,26 @@
    "snippet": "Control Risks is hiring a Regional Threat Intelligence Specialist to support a Fortune 50 technology client of ours. The Specialist will produce reports and other threat-related products for a major technology client. This role will support threat, vulnerability, and risk assessments, as well as some other analytical…"
   },
   {
-   "title": "Embedded Event Security Analyst",
-   "url": "https://apply.workable.com/j/D673985B20",
-   "apply_url": "https://apply.workable.com/j/D673985B20/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-19",
+   "title": "Associate International Relations Strategy Researcher",
+   "url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-International-Relations-Strategy-Researcher_R3716-1",
+   "apply_url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-International-Relations-Strategy-Researcher_R3716-1",
+   "org": "RAND",
+   "location": "3 Locations",
+   "source": "RAND (Workday)",
+   "posted": null,
    "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
+   "category": "thinktank",
+   "source_name": "RAND",
    "score": 22,
    "tags": [
-    "security analyst",
-    "security",
     "international relations",
-    "open-source"
+    "researcher",
+    "associate"
    ],
-   "id": "4a21c052d9a8",
+   "id": "c83250f7df2d",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Control Risks is seeking a detail-oriented Event Support professional to provide monitoring, analysis, coordination, and reporting for a global technology client's events. The role supports the full event lifecycle by producing pre-event intelligence, monitoring developing threats during events, escalating relevant…"
-  },
-  {
-   "title": "Embedded Intelligence Analyst",
-   "url": "https://apply.workable.com/j/64F85E2255",
-   "apply_url": "https://apply.workable.com/j/64F85E2255/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-19",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 22,
-   "tags": [
-    "intelligence analyst",
-    "security",
-    "international relations",
-    "open-source",
-    "osint"
-   ],
-   "id": "ef6cd444cc83",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is seeking an Intelligence Analyst professional to support a global technology client's threat analysis and open-source intelligence program. The role proactively identifies and assesses emerging threats, produces recurring and ad hoc intelligence, and helps stakeholders understand potential impacts to…"
-  },
-  {
-   "title": "Global Risk Incident Support (GRIS) & Watch Desk Intelligence Analyst (LSOCs)",
-   "url": "https://apply.workable.com/j/1504499207",
-   "apply_url": "https://apply.workable.com/j/1504499207/apply",
-   "org": "Control Risks",
-   "location": "Mexico City, Mexico",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-04",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 22,
-   "tags": [
-    "intelligence analyst",
-    "spanish",
-    "organized crime",
-    "security",
-    "osint",
-    "verification"
-   ],
-   "id": "8b36457d6898",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "As a Global Risk Incident Support (GRIS) & Watch Desk Intelligence Analyst you will act as a cross-functional analyst at a Local Security Operations Center for incident support for the region and first-line security intelligence for a global team. On the incident side, you help respond to local incidents, keep…"
+   "snippet": ""
   },
   {
    "title": "AI Policy Associate/AI Policy Researcher",
@@ -649,77 +526,77 @@
    "snippet": "Control Risks specialises in supporting clients with rapidly-growing global operations. We enable clients to succeed in the most complex and even hostile environments, securing staff, information, and other assets in locations across the world. We are currently looking to bring on an Intelligence Analyst to support a…"
   },
   {
-   "title": "Principal / Head of Geopolitical and Country Risk, Europe and CIS (m/w/d)",
-   "url": "https://apply.workable.com/j/949325AC64",
-   "apply_url": "https://apply.workable.com/j/949325AC64/apply",
+   "title": "Investigative Researcher, Cyber Threat Intelligence",
+   "url": "https://apply.workable.com/j/EA6A623C2D",
+   "apply_url": "https://apply.workable.com/j/EA6A623C2D/apply",
    "org": "Control Risks",
    "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-07-31",
+   "posted": "2026-10-23",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 20,
    "tags": [
-    "geopolitical",
-    "country risk",
-    "political risk",
-    "security"
+    "researcher",
+    "intelligence",
+    "security",
+    "open source",
+    "open-source"
    ],
-   "id": "69a29e8b8f69",
+   "id": "9f30261c5560",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "As Principal you will lead and grow Control Risks’ Europe & CIS Geopolitical & Country Risk (GCR) practice, providing strategic direction, client leadership, and operational excellence as part of a global team of over 100 analysts and consultants. The role combines practice leadership with hands-on delivery of complex…"
+   "snippet": "As the Investigative Researcher you will conduct desktop and online investigative research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting and support bespoke investigations. This role will primarily involve conducting threat actor and incident-focused research, contributing…"
   },
   {
-   "title": "Senior Regional Threat Intelligence Analyst",
-   "url": "https://apply.workable.com/j/1681C18384",
-   "apply_url": "https://apply.workable.com/j/1681C18384/apply",
+   "title": "Researcher, Cyber Threat Intelligence",
+   "url": "https://apply.workable.com/j/09D0CB111E",
+   "apply_url": "https://apply.workable.com/j/09D0CB111E/apply",
    "org": "Control Risks",
-   "location": "Washington, United States (remote)",
+   "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-12-08",
+   "posted": "2026-10-23",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 20,
    "tags": [
-    "intelligence analyst",
+    "researcher",
+    "intelligence",
     "geopolitical",
     "security",
     "international relations",
-    "open-source",
-    "osint"
+    "open source"
    ],
-   "id": "6bb3b4f1c27b",
+   "id": "eeda7461af84",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Control Risks is hiring a Senior Regional Threat Intelligence Specialist to support a Fortune 50 technology client of ours. The Senior Specialist will produce reports and other threat-related products for a major technology client. This role will support threat, vulnerability, and risk assessments, as well as some…"
+   "snippet": "As the Researcher you will conduct desktop research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting. This role will primarily involve contributing regular reporting for Control Risks’ clients that subscribe to our intelligence platform, as well as supporting on and eventually…"
   },
   {
-   "title": "Analyst - Speculative applications for our embedded consulting talent pool",
-   "url": "https://apply.workable.com/j/A92639DC12",
-   "apply_url": "https://apply.workable.com/j/A92639DC12/apply",
+   "title": "Senior Analyst, Cyber Threat Intelligence",
+   "url": "https://apply.workable.com/j/708996A567",
+   "apply_url": "https://apply.workable.com/j/708996A567/apply",
    "org": "Control Risks",
    "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2022-04-25",
+   "posted": "2026-12-14",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
-   "score": 19,
+   "score": 20,
    "tags": [
     "analyst",
-    "political risk",
+    "intelligence",
     "geopolitical",
-    "conflict",
-    "organised crime",
-    "security"
+    "security",
+    "osint"
    ],
-   "id": "437e94e43a33",
+   "id": "af25734774e8",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "We are inviting speculative applications from across Europe, the Middle East and Africa. Control Risks has been providing outsourced embedded consulting management for over 40 years, with our support allowing clients to operate successfully, utilising a wide range of expertise. Our embedded service allows our…"
+   "snippet": "The Senior Analyst will be embedded within the cyber threat intelligence function of a major UK financial services client in the long-term savings and pensions sector. The role delivers day-to-day tactical, operational and strategic intelligence to the client’s security, SOC, vulnerability management and senior…"
   },
   {
    "title": "Corporate Security Specialist",
@@ -763,96 +640,6 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Control Risks is hiring an embedded Editor to help support a major global security program. This role will edit reports and other documents for a major technology client. This role will be embedded within the client environment and support threat, vulnerability, and risk assessment products, as well as some other…"
-  },
-  {
-   "title": "GSOC Watch Desk Analyst",
-   "url": "https://apply.workable.com/j/AE61662089",
-   "apply_url": "https://apply.workable.com/j/AE61662089/apply",
-   "org": "Control Risks",
-   "location": "São Paulo, Brazil",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-08-04",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 19,
-   "tags": [
-    "analyst",
-    "latin america",
-    "spanish",
-    "security",
-    "international relations",
-    "osint"
-   ],
-   "id": "da61eadf06a8",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "The Watch Desk Analyst (Brand & Cyber Focus) is an entry-level role within the Global Security Operations Center, supporting the company’s security intelligence work. In this role, you will help identify and assess online risks that may affect the company, its customers, executives and employees. This includes…"
-  },
-  {
-   "title": "Security Consultant - Speculative applications to be part of our talent pool",
-   "url": "https://apply.workable.com/j/6D76681827",
-   "apply_url": "https://apply.workable.com/j/6D76681827/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2025-02-13",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 19,
-   "tags": [
-    "security",
-    "consultant"
-   ],
-   "id": "0939b9b68062",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks has been providing outsourced embedded consulting management for over 40 years, with our support allowing clients to operate successfully, utilising a wide range of expertise. Our embedded service allows our consultants to be integrated into the client’s organisation and provide our service from their…"
-  },
-  {
-   "title": "Senior Risk Consultant-Control Risks ONE, GROC",
-   "url": "https://apply.workable.com/j/385A216942",
-   "apply_url": "https://apply.workable.com/j/385A216942/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-08",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 19,
-   "tags": [
-    "consultant",
-    "spanish",
-    "security",
-    "international relations"
-   ],
-   "id": "e961fb0774e9",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "The (Senior) Risk Consultant will work 12-hour shifts on a 4-day on, 4-day off schedule (this may include nightshift on an exceptional basis). The (Senior) Risk Consultant is responsible for providing risk monitoring, security advice and wider support to Control Risks clients and colleagues globally, including during…"
-  },
-  {
-   "title": "Senior Technical Cyber Security Consultant",
-   "url": "https://apply.workable.com/j/38639AC225",
-   "apply_url": "https://apply.workable.com/j/38639AC225/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-17",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 19,
-   "tags": [
-    "security",
-    "consultant"
-   ],
-   "id": "e080b5006133",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Thanks to continued growth we are now seeking a Senior Cyber Security Consultant to join our Digital Risks Protect Advisory team in London. This is a unique opportunity that requires a highly motivated and diligent client-facing individual to join a highly successful team. As the Senior Cyber Security Consultant you…"
   },
   {
    "title": "Associate, Insight",
@@ -939,6 +726,78 @@
    "snippet": "Janes Introduction: Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with…"
   },
   {
+   "title": "Embedded Event Security Analyst",
+   "url": "https://apply.workable.com/j/D673985B20",
+   "apply_url": "https://apply.workable.com/j/D673985B20/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 18,
+   "tags": [
+    "security analyst",
+    "security",
+    "international relations",
+    "open-source"
+   ],
+   "id": "4a21c052d9a8",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is seeking a detail-oriented Event Support professional to provide monitoring, analysis, coordination, and reporting for a global technology client's events. The role supports the full event lifecycle by producing pre-event intelligence, monitoring developing threats during events, escalating relevant…"
+  },
+  {
+   "title": "Embedded Intelligence Analyst",
+   "url": "https://apply.workable.com/j/64F85E2255",
+   "apply_url": "https://apply.workable.com/j/64F85E2255/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 18,
+   "tags": [
+    "intelligence analyst",
+    "security",
+    "international relations",
+    "open-source",
+    "osint"
+   ],
+   "id": "ef6cd444cc83",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is seeking an Intelligence Analyst professional to support a global technology client's threat analysis and open-source intelligence program. The role proactively identifies and assesses emerging threats, produces recurring and ad hoc intelligence, and helps stakeholders understand potential impacts to…"
+  },
+  {
+   "title": "Global Risk Incident Support (GRIS) & Watch Desk Intelligence Analyst (LSOCs)",
+   "url": "https://apply.workable.com/j/1504499207",
+   "apply_url": "https://apply.workable.com/j/1504499207/apply",
+   "org": "Control Risks",
+   "location": "Mexico City, Mexico",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-04",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 18,
+   "tags": [
+    "intelligence analyst",
+    "spanish",
+    "organized crime",
+    "security",
+    "osint",
+    "verification"
+   ],
+   "id": "8b36457d6898",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "As a Global Risk Incident Support (GRIS) & Watch Desk Intelligence Analyst you will act as a cross-functional analyst at a Local Security Operations Center for incident support for the region and first-line security intelligence for a global team. On the incident side, you help respond to local incidents, keep…"
+  },
+  {
    "title": "Information Operations Intern (UK)",
    "url": "https://isdglobal.recruitee.com/o/information-operations-intern-uk",
    "apply_url": "https://isdglobal.recruitee.com/o/information-operations-intern-uk/c/new",
@@ -959,54 +818,6 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "ISD is a fiercely independent ‘think and do tank’ dedicated to safeguarding individual rights, democratic process, national security and public safety against the rising tide of authoritarianism and extremism globally. Combining research and analysis with government advisory work and the design and delivery of…"
-  },
-  {
-   "title": "Intelligence Analyst - Weekend Swing Shift",
-   "url": "https://apply.workable.com/j/5DE794EF41",
-   "apply_url": "https://apply.workable.com/j/5DE794EF41/apply",
-   "org": "Control Risks",
-   "location": "Boise, United States",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-08-12",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "intelligence analyst",
-    "terrorism",
-    "security",
-    "international relations",
-    "open-source",
-    "osint"
-   ],
-   "id": "a366d00ef59b",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is hiring a GSOC Intelligence Analyst to support a multinational technology client. This role will work closely with the client's intelligence team to provide real-time threat monitoring, intelligence collection, analysis, and reporting as a part of a 24/7/365 global security operations team. The analyst…"
-  },
-  {
-   "title": "Intelligence Analyst-Speculative Applications-Embedded Consulting talent pool",
-   "url": "https://apply.workable.com/j/C47B103C3C",
-   "apply_url": "https://apply.workable.com/j/C47B103C3C/apply",
-   "org": "Control Risks",
-   "location": "Larochette, Luxembourg",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-01-16",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "intelligence analyst",
-    "security",
-    "open-source",
-    "osint"
-   ],
-   "id": "524f1a20982c",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks would like to receive resumes from intelligence analysts who preferably reside in Luxembourg or candidates who have the right to live and work in Luxembourg without sponsorship in support of speculative opportunities that may present. The position as Intelligence Analyst serves as a focal point for…"
   },
   {
    "title": "Research Fellowship",
@@ -1051,28 +862,6 @@
    "snippet": "Opportunity Brunswick Group is seeking a Researcher to join our Analysis and Research Center (ARC) team. Based out of Brunswick’s Dallas office, the Researcher will be part of the global ARC team to support fundamental research activities for our client facing teams within the U.S. as part of a global resource as…"
   },
   {
-   "title": "Researcher, Enhanced Due Diligence (Financial Services)",
-   "url": "https://apply.workable.com/j/9BB595F82C",
-   "apply_url": "https://apply.workable.com/j/9BB595F82C/apply",
-   "org": "Control Risks",
-   "location": "Shanghai, China",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-06-02",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "due diligence",
-    "researcher",
-    "open source"
-   ],
-   "id": "2d5a56512dd9",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Please submit an English copy of your CV. The Financial Services Researcher is responsible for producing high quality enhanced due diligence reports for financial services clients. He/she will be responsible for producing clear, analytical and exceptionally well-written reports which help financial services Clients in…"
-  },
-  {
    "title": "Supply Chain Risk Analyst",
    "url": "https://www.exiger.com/careers/?gh_jid=6098615004",
    "apply_url": "https://www.exiger.com/careers/?gh_jid=6098615004",
@@ -1094,78 +883,6 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Who We Are: Exiger is the AI partner for supply chain and procurement automation. Its centralized 1EXIGER.AI platform allows organizations to manage their entire operating network, from parts to suppliers, regulators, and customers, through an autonomous agentic workforce that learns, adapts, and augments with every…"
-  },
-  {
-   "title": "Tactical Intelligence Analyst - Day Shift",
-   "url": "https://apply.workable.com/j/A63284F464",
-   "apply_url": "https://apply.workable.com/j/A63284F464/apply",
-   "org": "Control Risks",
-   "location": "Los Angeles, United States",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-01",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "intelligence analyst",
-    "geopolitical",
-    "security",
-    "international relations",
-    "open-source"
-   ],
-   "id": "45d046eae465",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the day shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
-  },
-  {
-   "title": "Tactical Intelligence Analyst - Night Shift",
-   "url": "https://apply.workable.com/j/FFA2ACF605",
-   "apply_url": "https://apply.workable.com/j/FFA2ACF605/apply",
-   "org": "Control Risks",
-   "location": "Los Angeles, United States",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-08",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "intelligence analyst",
-    "geopolitical",
-    "security",
-    "international relations",
-    "open-source"
-   ],
-   "id": "0a4c38cc76f5",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the swing shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
-  },
-  {
-   "title": "Tactical Intelligence Analyst - Swing Shift",
-   "url": "https://apply.workable.com/j/1FE06391EB",
-   "apply_url": "https://apply.workable.com/j/1FE06391EB/apply",
-   "org": "Control Risks",
-   "location": "Los Angeles, United States",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-08",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 18,
-   "tags": [
-    "intelligence analyst",
-    "geopolitical",
-    "security",
-    "international relations",
-    "open-source"
-   ],
-   "id": "b2a277202332",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the swing shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
   },
   {
    "title": "Associate, Research & Delivery (Chinese)",
@@ -1279,47 +996,6 @@
    "snippet": "Control Risks is seeking a hands-on Business Continuity Management (BCM), Crisis Management (CM) and Enterprise Risk Management (ERM) professional to support the development and implementation of the client’s resilience programme. This is a practitioner role focused on building and embedding workable arrangements, not…"
   },
   {
-   "title": "Embedded Crisis Management Trainer",
-   "url": "https://apply.workable.com/j/4AFD84CAF8",
-   "apply_url": "https://apply.workable.com/j/4AFD84CAF8/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-19",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 16,
-   "tags": [
-    "crisis",
-    "security"
-   ],
-   "id": "d864a05327c4",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is seeking a Crisis Management Trainer professional to strengthen a global technology client's corporate crisis management program. This position will improve the organization’s overall resilience posture through crisis exercises and performance reporting. The successful candidate will design exercises…"
-  },
-  {
-   "title": "Embedded Senior Operations Officer - Global Security Operations Centre",
-   "url": "https://apply.workable.com/j/8C3AC01472",
-   "apply_url": "https://apply.workable.com/j/8C3AC01472/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-07-15",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 16,
-   "tags": [
-    "security"
-   ],
-   "id": "5de5579d425e",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "We are seeking a Senior Operations Officer to join our client’s Global Security Operations Centre (GSOC), based in Munich, Germany. This role is centred on the assessment and the response of the Global Security Operations Centre (GSOC) to threats, incidents and crisis. Working complementarily with an Intelligence…"
-  },
-  {
    "title": "Intern-Control Risks ONE, GROC",
    "url": "https://apply.workable.com/j/DC39F9D8DF",
    "apply_url": "https://apply.workable.com/j/DC39F9D8DF/apply",
@@ -1408,6 +1084,56 @@
    "snippet": "Role purpose The Risk Consultant is responsible for providing support, advice and monitoring to multiple Control Risks clients across the world. This position will interact with clients directly and will require the candidate to provide general security support, risk monitoring and updates as well as be able to…"
   },
   {
+   "title": "Senior Regional Threat Intelligence Analyst",
+   "url": "https://apply.workable.com/j/1681C18384",
+   "apply_url": "https://apply.workable.com/j/1681C18384/apply",
+   "org": "Control Risks",
+   "location": "Washington, United States (remote)",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 16,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "international relations",
+    "open-source",
+    "osint"
+   ],
+   "id": "6bb3b4f1c27b",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is hiring a Senior Regional Threat Intelligence Specialist to support a Fortune 50 technology client of ours. The Senior Specialist will produce reports and other threat-related products for a major technology client. This role will support threat, vulnerability, and risk assessments, as well as some…"
+  },
+  {
+   "title": "Analyst - Speculative applications for our embedded consulting talent pool",
+   "url": "https://apply.workable.com/j/A92639DC12",
+   "apply_url": "https://apply.workable.com/j/A92639DC12/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2022-04-25",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 15,
+   "tags": [
+    "analyst",
+    "political risk",
+    "geopolitical",
+    "conflict",
+    "organised crime",
+    "security"
+   ],
+   "id": "437e94e43a33",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "We are inviting speculative applications from across Europe, the Middle East and Africa. Control Risks has been providing outsourced embedded consulting management for over 40 years, with our support allowing clients to operate successfully, utilising a wide range of expertise. Our embedded service allows our…"
+  },
+  {
    "title": "Associate, TMT Strategic Communications",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8514495002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8514495002",
@@ -1470,116 +1196,136 @@
    "snippet": "We are seeking a highly motivated, detail-oriented and business-minded Consultant to support the delivery and management of multiple client programs within Control Risks’ Embedded Consulting Services practice. This client-facing role requires strong operational discipline, clear communication, sound judgment and the…"
   },
   {
-   "title": "Cyber Incident Response Analyst - Night Shift",
-   "url": "https://apply.workable.com/j/9CAAB588D0",
-   "apply_url": "https://apply.workable.com/j/9CAAB588D0/apply",
+   "title": "GSOC Watch Desk Analyst",
+   "url": "https://apply.workable.com/j/AE61662089",
+   "apply_url": "https://apply.workable.com/j/AE61662089/apply",
    "org": "Control Risks",
    "location": "São Paulo, Brazil",
    "source": "Control Risks (Workable)",
-   "posted": "2026-12-15",
+   "posted": "2026-08-04",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 15,
    "tags": [
     "analyst",
+    "latin america",
+    "spanish",
     "security",
+    "international relations",
     "osint"
    ],
-   "id": "421fef979021",
+   "id": "da61eadf06a8",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "As a Triage Analyst within the Global Security Operations Center (GSOC), you will serve as the first line of defense for the CSIRT squad. Your primary mission is the high-precision screening and validation of security events. You will be responsible for filtering out the \"noise,\" identifying real threats among…"
+   "snippet": "The Watch Desk Analyst (Brand & Cyber Focus) is an entry-level role within the Global Security Operations Center, supporting the company’s security intelligence work. In this role, you will help identify and assess online risks that may affect the company, its customers, executives and employees. This includes…"
   },
   {
-   "title": "Director, Private Markets Geopolitical and Country Risk",
-   "url": "https://apply.workable.com/j/A249F43767",
-   "apply_url": "https://apply.workable.com/j/A249F43767/apply",
+   "title": "Security Consultant - Speculative applications to be part of our talent pool",
+   "url": "https://apply.workable.com/j/6D76681827",
+   "apply_url": "https://apply.workable.com/j/6D76681827/apply",
    "org": "Control Risks",
    "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-10-28",
+   "posted": "2025-02-13",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 15,
    "tags": [
-    "geopolitical",
-    "country risk",
-    "political risk"
-   ],
-   "id": "2c647d2c4d93",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks supports private equity and credit, infrastructure and real assets, real estate, sovereign wealth, and development and multilateral funds, with a range of consulting services. These include transaction-specific diligence, encompassing sector- or country-specific political and policy risk intelligence and…"
-  },
-  {
-   "title": "Operational Analyst- Speculative Applications to be part of our talent pool",
-   "url": "https://apply.workable.com/j/243F990D70",
-   "apply_url": "https://apply.workable.com/j/243F990D70/apply",
-   "org": "Control Risks",
-   "location": "Amsterdam, Netherlands",
-   "source": "Control Risks (Workable)",
-   "posted": "2025-02-25",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 15,
-   "tags": [
-    "analyst",
     "security",
-    "open source",
-    "open-source"
+    "consultant"
    ],
-   "id": "ea5fc7057a10",
+   "id": "0939b9b68062",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Control Risks is a specialist risk consultancy that helps to create secure, compliant and resilient organisations in an age of ever-changing risk. Working across disciplines, technologies and geographies, everything we do is based on our belief that taking risks is essential to our clients’ success. We provide our…"
+   "snippet": "Control Risks has been providing outsourced embedded consulting management for over 40 years, with our support allowing clients to operate successfully, utilising a wide range of expertise. Our embedded service allows our consultants to be integrated into the client’s organisation and provide our service from their…"
   },
   {
-   "title": "Security Operations Center (SOC) Operator",
-   "url": "https://apply.workable.com/j/A5AC947CBE",
-   "apply_url": "https://apply.workable.com/j/A5AC947CBE/apply",
+   "title": "Senior Risk Consultant-Control Risks ONE, GROC",
+   "url": "https://apply.workable.com/j/385A216942",
+   "apply_url": "https://apply.workable.com/j/385A216942/apply",
    "org": "Control Risks",
-   "location": "Mexico City, Mexico",
+   "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-12-02",
+   "posted": "2026-12-08",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 15,
    "tags": [
-    "security"
-   ],
-   "id": "52d602a3c97f",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "The selected candidate will be hired directly by Control Risks as a Security Operations Center Operator based in Mexico City. They will be responsible for monitoring relevant events in Mexico, with a particular focus on the state of Sinaloa, especially in areas surrounding locations frequently visited by the Client’s…"
-  },
-  {
-   "title": "Senior Analyst, Geostrategic Advisory",
-   "url": "https://apply.workable.com/j/282E01F35B",
-   "apply_url": "https://apply.workable.com/j/282E01F35B/apply",
-   "org": "Control Risks",
-   "location": "Sydney, Australia",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-19",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 15,
-   "tags": [
-    "analyst",
-    "political risk",
-    "geopolitical",
-    "conflict",
+    "consultant",
+    "spanish",
     "security",
     "international relations"
    ],
-   "id": "654454b293d2",
+   "id": "e961fb0774e9",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Role purpose Control Risks’ Geostrategic Advisory team requires an analyst to meet growing demand for expertise and advisory on geopolitical and global risk issues. This is a rare opportunity to join a market-leading global team of specialists expanding in Asia. The expert will be required to demonstrate familiarity…"
+   "snippet": "The (Senior) Risk Consultant will work 12-hour shifts on a 4-day on, 4-day off schedule (this may include nightshift on an exceptional basis). The (Senior) Risk Consultant is responsible for providing risk monitoring, security advice and wider support to Control Risks clients and colleagues globally, including during…"
+  },
+  {
+   "title": "Senior Technical Cyber Security Consultant",
+   "url": "https://apply.workable.com/j/38639AC225",
+   "apply_url": "https://apply.workable.com/j/38639AC225/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 15,
+   "tags": [
+    "security",
+    "consultant"
+   ],
+   "id": "e080b5006133",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Thanks to continued growth we are now seeking a Senior Cyber Security Consultant to join our Digital Risks Protect Advisory team in London. This is a unique opportunity that requires a highly motivated and diligent client-facing individual to join a highly successful team. As the Senior Cyber Security Consultant you…"
+  },
+  {
+   "title": "Associate China Researcher",
+   "url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3714",
+   "apply_url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3714",
+   "org": "RAND",
+   "location": "3 Locations",
+   "source": "RAND (Workday)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "RAND",
+   "score": 14,
+   "tags": [
+    "researcher",
+    "associate"
+   ],
+   "id": "d7c4dc3a3ef7",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": ""
+  },
+  {
+   "title": "Associate Defense Researcher",
+   "url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3715",
+   "apply_url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3715",
+   "org": "RAND",
+   "location": "3 Locations",
+   "source": "RAND (Workday)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "RAND",
+   "score": 14,
+   "tags": [
+    "researcher",
+    "associate"
+   ],
+   "id": "c4cd2009d1a1",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": ""
   },
   {
    "title": "Associate, Energy & Resources",
@@ -1664,6 +1410,54 @@
    "snippet": "Who We Are: Exiger is the AI partner for supply chain and procurement automation. Its centralized 1EXIGER.AI platform allows organizations to manage their entire operating network, from parts to suppliers, regulators, and customers, through an autonomous agentic workforce that learns, adapts, and augments with every…"
   },
   {
+   "title": "Intelligence Analyst - Weekend Swing Shift",
+   "url": "https://apply.workable.com/j/5DE794EF41",
+   "apply_url": "https://apply.workable.com/j/5DE794EF41/apply",
+   "org": "Control Risks",
+   "location": "Boise, United States",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-08-12",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 14,
+   "tags": [
+    "intelligence analyst",
+    "terrorism",
+    "security",
+    "international relations",
+    "open-source",
+    "osint"
+   ],
+   "id": "a366d00ef59b",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is hiring a GSOC Intelligence Analyst to support a multinational technology client. This role will work closely with the client's intelligence team to provide real-time threat monitoring, intelligence collection, analysis, and reporting as a part of a 24/7/365 global security operations team. The analyst…"
+  },
+  {
+   "title": "Intelligence Analyst-Speculative Applications-Embedded Consulting talent pool",
+   "url": "https://apply.workable.com/j/C47B103C3C",
+   "apply_url": "https://apply.workable.com/j/C47B103C3C/apply",
+   "org": "Control Risks",
+   "location": "Larochette, Luxembourg",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-01-16",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 14,
+   "tags": [
+    "intelligence analyst",
+    "security",
+    "open-source",
+    "osint"
+   ],
+   "id": "524f1a20982c",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks would like to receive resumes from intelligence analysts who preferably reside in Luxembourg or candidates who have the right to live and work in Luxembourg without sponsorship in support of speculative opportunities that may present. The position as Intelligence Analyst serves as a focal point for…"
+  },
+  {
    "title": "Partnerships & Outreach Coordinator",
    "url": "https://isdglobal.recruitee.com/o/partnerships-outreach-coordinator",
    "apply_url": "https://isdglobal.recruitee.com/o/partnerships-outreach-coordinator/c/new",
@@ -1686,117 +1480,98 @@
    "snippet": "ISD-US ISD is an independent, non-partisan, non-profit organization dedicated to safeguarding freedom, national security, public safety and individual rights by reversing the rising global tide of polarization, extremism, foreign interference and authoritarianism. For 20 years, ISD has been at the forefront of…"
   },
   {
-   "title": "Physical Security Specialist",
-   "url": "https://apply.workable.com/j/71AAD67378",
-   "apply_url": "https://apply.workable.com/j/71AAD67378/apply",
+   "title": "Researcher, Enhanced Due Diligence (Financial Services)",
+   "url": "https://apply.workable.com/j/9BB595F82C",
+   "apply_url": "https://apply.workable.com/j/9BB595F82C/apply",
    "org": "Control Risks",
-   "location": "Washington, United States (remote)",
+   "location": "Shanghai, China",
    "source": "Control Risks (Workable)",
-   "posted": "2026-11-16",
+   "posted": "2026-06-02",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 14,
    "tags": [
-    "security"
+    "due diligence",
+    "researcher",
+    "open source"
    ],
-   "id": "f8f2da6fda01",
+   "id": "2d5a56512dd9",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "This position can be based remotely, but will require travel to client sites 35-50% of the time. Control Risks is looking to bring on a consultant as a part of an embedded project with a top tier client of ours in the tech industry. This role will conduct onsite operational security assessments of the client’s data…"
+   "snippet": "Please submit an English copy of your CV. The Financial Services Researcher is responsible for producing high quality enhanced due diligence reports for financial services clients. He/she will be responsible for producing clear, analytical and exceptionally well-written reports which help financial services Clients in…"
   },
   {
-   "title": "Senior Client Advisor",
-   "url": "https://jobs.ashbyhq.com/strider-technologies/2565f892-c2f4-4009-9cbf-87ef940e7912",
-   "apply_url": "https://jobs.ashbyhq.com/strider-technologies/2565f892-c2f4-4009-9cbf-87ef940e7912/application",
-   "org": "Strider",
-   "location": "South Jordan, UT",
-   "source": "Strider (Ashby)",
-   "posted": "2026-12-04",
+   "title": "Tactical Intelligence Analyst - Day Shift",
+   "url": "https://apply.workable.com/j/A63284F464",
+   "apply_url": "https://apply.workable.com/j/A63284F464/apply",
+   "org": "Control Risks",
+   "location": "Los Angeles, United States",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-12-01",
    "deadline": null,
    "category": "risk",
-   "source_name": "Strider",
-   "score": 14,
-   "tags": [
-    "advisor",
-    "geopolitical",
-    "security",
-    "open-source"
-   ],
-   "id": "9341267771d4",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Strider Technologies delivers strategic intelligence that helps organizations make faster, more confident decisions in an increasingly complex global environment. Using cutting-edge AI and proprietary methodologies, we transform open-source data into actionable insights that help protect technology, talent, and supply…"
-  },
-  {
-   "title": "Senior Country Intelligence Analyst (China)",
-   "url": "https://job-boards.eu.greenhouse.io/janes/jobs/4979132101?gh_jid=4979132101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/janes/jobs/4979132101?gh_jid=4979132101",
-   "org": "Janes",
-   "location": "Bengaluru, Karnataka, India",
-   "source": "Janes (Greenhouse)",
-   "posted": "2026-10-06",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Janes",
-   "score": 14,
-   "tags": [
-    "intelligence analyst",
-    "geopolitical",
-    "security",
-    "open-source",
-    "osint"
-   ],
-   "id": "aabfa140289c",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "About Janes: Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with confidence.…"
-  },
-  {
-   "title": "Senior Defence Intelligence Analyst (China & Taiwan)",
-   "url": "https://job-boards.eu.greenhouse.io/janes/jobs/4956929101?gh_jid=4956929101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/janes/jobs/4956929101?gh_jid=4956929101",
-   "org": "Janes",
-   "location": "Bengaluru, Karnataka, India",
-   "source": "Janes (Greenhouse)",
-   "posted": "2026-09-01",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Janes",
+   "source_name": "Control Risks",
    "score": 14,
    "tags": [
     "intelligence analyst",
     "geopolitical",
     "security",
     "international relations",
-    "open-source",
-    "osint"
+    "open-source"
    ],
-   "id": "884ba4377281",
+   "id": "45d046eae465",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with confidence. We deliver…"
+   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the day shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
   },
   {
-   "title": "Associate Consultant- Forensics",
-   "url": "https://apply.workable.com/j/531487AE3E",
-   "apply_url": "https://apply.workable.com/j/531487AE3E/apply",
+   "title": "Tactical Intelligence Analyst - Night Shift",
+   "url": "https://apply.workable.com/j/FFA2ACF605",
+   "apply_url": "https://apply.workable.com/j/FFA2ACF605/apply",
    "org": "Control Risks",
-   "location": "Mumbai, India",
+   "location": "Los Angeles, United States",
    "source": "Control Risks (Workable)",
-   "posted": "2026-11-18",
+   "posted": "2026-12-08",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
-   "score": 13,
+   "score": 14,
    "tags": [
-    "associate",
-    "consultant"
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "international relations",
+    "open-source"
    ],
-   "id": "ca5ed622d70b",
+   "id": "0a4c38cc76f5",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "To work on and support a wide range of Investigation projects and write clear, detailed and analytical reports. Role tasks and responsibilities: Provide support for forensic accounting and investigation engagements, including transaction testing, interviews, document review, financial statement analysis and data…"
+   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the swing shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
+  },
+  {
+   "title": "Tactical Intelligence Analyst - Swing Shift",
+   "url": "https://apply.workable.com/j/1FE06391EB",
+   "apply_url": "https://apply.workable.com/j/1FE06391EB/apply",
+   "org": "Control Risks",
+   "location": "Los Angeles, United States",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 14,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "international relations",
+    "open-source"
+   ],
+   "id": "b2a277202332",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the swing shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
   },
   {
    "title": "Associate, Cybersecurity",
@@ -1859,28 +1634,6 @@
    "snippet": ""
   },
   {
-   "title": "Embedded Global Intelligence and Threat Monitoring Analyst",
-   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
-   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
-   "org": "Sibylline",
-   "location": "Austin, US",
-   "source": "Sibylline (SmartRecruiters)",
-   "posted": "2026-11-10",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Sibylline",
-   "score": 13,
-   "tags": [
-    "analyst",
-    "intelligence",
-    "monitoring"
-   ],
-   "id": "257684aafa24",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
-  },
-  {
    "title": "Fellowship scheme",
    "url": "https://odi.org/en/fellowship-scheme/",
    "apply_url": "https://odi.org/en/fellowship-scheme/",
@@ -1916,26 +1669,6 @@
     "fellowship"
    ],
    "id": "3dd0423c352b",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
-  },
-  {
-   "title": "Graduate Student Summer Associate Program",
-   "url": "https://www.rand.org/jobs/summer-associates.html",
-   "apply_url": "https://www.rand.org/jobs/summer-associates.html",
-   "org": "RAND",
-   "location": "",
-   "source": "RAND (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "RAND",
-   "score": 13,
-   "tags": [
-    "associate"
-   ],
-   "id": "fc79f87222f7",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": ""
@@ -2042,24 +1775,45 @@
    "snippet": "Opportunity Brunswick Group is seeking an Associate to join our Litigation Communications practice group in New York. Brunswick’s litigation communications practice is made up of experienced professionals, including former practicing attorneys, who are familiar with complicated legal contexts and sensitivities. We…"
   },
   {
-   "title": "Consultant/Senior Consultant",
-   "url": "https://apply.workable.com/j/3CD19EDA09",
-   "apply_url": "https://apply.workable.com/j/3CD19EDA09/apply",
+   "title": "Embedded Crisis Management Trainer",
+   "url": "https://apply.workable.com/j/4AFD84CAF8",
+   "apply_url": "https://apply.workable.com/j/4AFD84CAF8/apply",
    "org": "Control Risks",
    "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-11-24",
+   "posted": "2026-11-19",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 12,
    "tags": [
-    "consultant"
+    "crisis",
+    "security"
    ],
-   "id": "92b42f0b0739",
+   "id": "d864a05327c4",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "As part of Control Risks' growth strategy for Intelligence & Investigations (II) in EuropeCIS, we are seeking an experienced Consultant / Senior Consultant to be based in London. This role is designed for an experienced intelligence and investigations professional with a strong track record in managing and delivering…"
+   "snippet": "Control Risks is seeking a Crisis Management Trainer professional to strengthen a global technology client's corporate crisis management program. This position will improve the organization’s overall resilience posture through crisis exercises and performance reporting. The successful candidate will design exercises…"
+  },
+  {
+   "title": "Embedded Senior Operations Officer - Global Security Operations Centre",
+   "url": "https://apply.workable.com/j/8C3AC01472",
+   "apply_url": "https://apply.workable.com/j/8C3AC01472/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-07-15",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 12,
+   "tags": [
+    "security"
+   ],
+   "id": "5de5579d425e",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "We are seeking a Senior Operations Officer to join our client’s Global Security Operations Centre (GSOC), based in Munich, Germany. This role is centred on the assessment and the response of the Global Security Operations Centre (GSOC) to threats, incidents and crisis. Working complementarily with an Intelligence…"
   },
   {
    "title": "Future Security Fellowships",
@@ -2144,26 +1898,6 @@
    "snippet": "We are looking for an experienced and motivated Research and Policy Officer to join our Research Team within the Policy and Influence Directorate. The location is Newcastle-upon-Tyne (preferred) / hybrid. Remote working will be considered<..."
   },
   {
-   "title": "Senior Consultant, Privacy and Cybersecurity",
-   "url": "https://apply.workable.com/j/303B06A6C6",
-   "apply_url": "https://apply.workable.com/j/303B06A6C6/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-24",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 12,
-   "tags": [
-    "consultant"
-   ],
-   "id": "d4b4297702e1",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "We seek an experienced privacy professional to join our Digital Risks practice as a Senior Consultant. The successful candidate will drive privacy program engagements for multinational clients, from assessment and design through implementation. The role will also extend into the wider Digital Risks practice, including…"
-  },
-  {
    "title": "AI Enablement Consultant",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8821333002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8821333002",
@@ -2204,24 +1938,26 @@
    "snippet": "Are you curious about how organisations navigate uncertainty, manage complex risks and make better decisions? The Control Risks Summer 2027 Consulting Internship Programme is a paid, eight-week opportunity for undergraduate students to gain meaningful hands-on experience with a global specialist risk consultancy. You…"
   },
   {
-   "title": "Embedded Security Coordinator - Douala, Cameroon",
-   "url": "https://apply.workable.com/j/4576CA2951",
-   "apply_url": "https://apply.workable.com/j/4576CA2951/apply",
+   "title": "Cyber Incident Response Analyst - Night Shift",
+   "url": "https://apply.workable.com/j/9CAAB588D0",
+   "apply_url": "https://apply.workable.com/j/9CAAB588D0/apply",
    "org": "Control Risks",
-   "location": "Douala, Cameroon",
+   "location": "São Paulo, Brazil",
    "source": "Control Risks (Workable)",
-   "posted": "2024-02-05",
+   "posted": "2026-12-15",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 11,
    "tags": [
-    "security"
+    "analyst",
+    "security",
+    "osint"
    ],
-   "id": "9021541f9664",
+   "id": "421fef979021",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "We are looking for a dynamic, experienced individual to be part of our embedded consultant team based at a client location in Douala, Cameroon. The successful candidate will be be an established security professional with a background in physical site security. You will be based at our clients site in Douala, with…"
+   "snippet": "As a Triage Analyst within the Global Security Operations Center (GSOC), you will serve as the first line of defense for the CSIRT squad. Your primary mission is the high-precision screening and validation of security events. You will be responsible for filtering out the \"noise,\" identifying real threats among…"
   },
   {
    "title": "Fellow",
@@ -2264,6 +2000,29 @@
    "snippet": "Our Internship Program We are looking for individuals to join our training program in Frankfurt - Germany. As an intern, you will gain real experience in corporate communications strategy by helping our clients navigate the interconnected financial, political, and social arenas of today. You will work directly on some…"
   },
   {
+   "title": "Operational Analyst- Speculative Applications to be part of our talent pool",
+   "url": "https://apply.workable.com/j/243F990D70",
+   "apply_url": "https://apply.workable.com/j/243F990D70/apply",
+   "org": "Control Risks",
+   "location": "Amsterdam, Netherlands",
+   "source": "Control Risks (Workable)",
+   "posted": "2025-02-25",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 11,
+   "tags": [
+    "analyst",
+    "security",
+    "open source",
+    "open-source"
+   ],
+   "id": "ea5fc7057a10",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Control Risks is a specialist risk consultancy that helps to create secure, compliant and resilient organisations in an age of ever-changing risk. Working across disciplines, technologies and geographies, everything we do is based on our belief that taking risks is essential to our clients’ success. We provide our…"
+  },
+  {
    "title": "Policy & Public Affairs Officer",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100918",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100918",
@@ -2285,48 +2044,49 @@
    "snippet": "Are you passionate about influencing policymakers to drive legislative and policy change that transforms responses to economic abuse? Surviving Economic Abuse are the only UK charity dedicated to raising awareness of economic abus..."
   },
   {
-   "title": "Senior Executive Protection Analyst - GSOC",
-   "url": "https://apply.workable.com/j/C68062F1F0",
-   "apply_url": "https://apply.workable.com/j/C68062F1F0/apply",
+   "title": "Security Operations Center (SOC) Operator",
+   "url": "https://apply.workable.com/j/A5AC947CBE",
+   "apply_url": "https://apply.workable.com/j/A5AC947CBE/apply",
    "org": "Control Risks",
-   "location": "San Jose, United States",
+   "location": "Mexico City, Mexico",
    "source": "Control Risks (Workable)",
-   "posted": "2026-11-10",
+   "posted": "2026-12-02",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 11,
    "tags": [
-    "analyst",
-    "security",
-    "osint"
+    "security"
    ],
-   "id": "9b21adeb26ae",
+   "id": "52d602a3c97f",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Senior Executive Protection Analyst to support a major technology client within its Global Security Operations Center (GSOC). This role combines protective intelligence and executive protection monitoring with shift-level leadership responsibilities. The Senior Analyst will oversee the…"
+   "snippet": "The selected candidate will be hired directly by Control Risks as a Security Operations Center Operator based in Mexico City. They will be responsible for monitoring relevant events in Mexico, with a particular focus on the state of Sinaloa, especially in areas surrounding locations frequently visited by the Client’s…"
   },
   {
-   "title": "Senior Executive Protection Analyst - GSOC - Night Shift",
-   "url": "https://apply.workable.com/j/CC8AB2CD7A",
-   "apply_url": "https://apply.workable.com/j/CC8AB2CD7A/apply",
+   "title": "Senior Analyst, Geostrategic Advisory",
+   "url": "https://apply.workable.com/j/282E01F35B",
+   "apply_url": "https://apply.workable.com/j/282E01F35B/apply",
    "org": "Control Risks",
-   "location": "San Jose, United States",
+   "location": "Sydney, Australia",
    "source": "Control Risks (Workable)",
-   "posted": "2026-09-15",
+   "posted": "2026-11-19",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
    "score": 11,
    "tags": [
     "analyst",
+    "political risk",
+    "geopolitical",
+    "conflict",
     "security",
-    "osint"
+    "international relations"
    ],
-   "id": "85bcd6035645",
+   "id": "654454b293d2",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Control Risks is looking for a Senior Executive Protection Analyst to support a major technology client within its Global Security Operations Center (GSOC). This role combines protective intelligence and executive protection monitoring with shift-level leadership responsibilities. The Senior Analyst will oversee the…"
+   "snippet": "Role purpose Control Risks’ Geostrategic Advisory team requires an analyst to meet growing demand for expertise and advisory on geopolitical and global risk issues. This is a rare opportunity to join a market-leading global team of specialists expanding in Asia. The expert will be required to demonstrate familiarity…"
   },
   {
    "title": "Vetting Coordinator Intern",
@@ -2347,53 +2107,13 @@
    "snippet": "Please submit CVs in English. Project & Client Operations handles all project and client administration for our consultancy practices and directly impacts our firm's financial health through efficient and swift invoice management. Operating at the center of the firm’s contract-to-cash process, our focus is on…"
   },
   {
-   "title": "Embedded Intelligence Analyst",
-   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000162698344",
-   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000162698344",
-   "org": "Sibylline",
-   "location": "London, GB",
-   "source": "Sibylline (SmartRecruiters)",
-   "posted": "2026-11-20",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Sibylline",
-   "score": 10,
-   "tags": [
-    "intelligence analyst"
-   ],
-   "id": "108a0b437e87",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
-  },
-  {
-   "title": "Embedded Junior GSOC Intelligence Analyst",
-   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000167262461",
-   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000167262461",
-   "org": "Sibylline",
-   "location": "Toronto, CA",
-   "source": "Sibylline (SmartRecruiters)",
-   "posted": "2026-12-15",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Sibylline",
-   "score": 10,
-   "tags": [
-    "intelligence analyst"
-   ],
-   "id": "27505b19bed6",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
-  },
-  {
-   "title": "Embedded Operations Officer - Global Security Operations Centre",
-   "url": "https://apply.workable.com/j/7413137689",
-   "apply_url": "https://apply.workable.com/j/7413137689/apply",
+   "title": "Physical Security Specialist",
+   "url": "https://apply.workable.com/j/71AAD67378",
+   "apply_url": "https://apply.workable.com/j/71AAD67378/apply",
    "org": "Control Risks",
-   "location": "Munich, Germany",
+   "location": "Washington, United States (remote)",
    "source": "Control Risks (Workable)",
-   "posted": "2026-07-14",
+   "posted": "2026-11-16",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
@@ -2401,50 +2121,10 @@
    "tags": [
     "security"
    ],
-   "id": "c23961a16554",
+   "id": "f8f2da6fda01",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "We are seeking an Operations Officer to join our client’s Global Security Operations Centre (GSOC), based in Munich, Germany. This role is centred on the assessment and the response of the Global Security Operations Centre (GSOC) to threats, incidents and crisis. Working complementarily with an Intelligence team, the…"
-  },
-  {
-   "title": "Embedded Protective Intelligence Analyst (EMEA)",
-   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000167655049",
-   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000167655049",
-   "org": "Sibylline",
-   "location": "London, GB",
-   "source": "Sibylline (SmartRecruiters)",
-   "posted": "2026-12-17",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Sibylline",
-   "score": 10,
-   "tags": [
-    "intelligence analyst"
-   ],
-   "id": "013324299dae",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
-  },
-  {
-   "title": "Embedded Senior Intelligence Analyst",
-   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000166996937",
-   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000166996937",
-   "org": "Sibylline",
-   "location": "London, GB",
-   "source": "Sibylline (SmartRecruiters)",
-   "posted": "2026-12-14",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Sibylline",
-   "score": 10,
-   "tags": [
-    "intelligence analyst"
-   ],
-   "id": "a0283f36409a",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": ""
+   "snippet": "This position can be based remotely, but will require travel to client sites 35-50% of the time. Control Risks is looking to bring on a consultant as a part of an embedded project with a top tier client of ours in the tech industry. This role will conduct onsite operational security assessments of the client’s data…"
   },
   {
    "title": "Policy Analyst",
@@ -2465,6 +2145,29 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Political Intelligence & Monitoring Deliver tailored political intelligence to clients through alerts, reports, and briefings, using our AI-supported content system. Provide coverage of Parliamentary proce..."
+  },
+  {
+   "title": "Principal / Head of Geopolitical and Country Risk, Europe and CIS (m/w/d)",
+   "url": "https://apply.workable.com/j/949325AC64",
+   "apply_url": "https://apply.workable.com/j/949325AC64/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-07-31",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 10,
+   "tags": [
+    "geopolitical",
+    "country risk",
+    "political risk",
+    "security"
+   ],
+   "id": "69a29e8b8f69",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "As Principal you will lead and grow Control Risks’ Europe & CIS Geopolitical & Country Risk (GCR) practice, providing strategic direction, client leadership, and operational excellence as part of a global team of over 100 analysts and consultants. The role combines practice leadership with hands-on delivery of complex…"
   },
   {
    "title": "Programme Assistant / Officer",
@@ -2543,24 +2246,76 @@
    "snippet": "Project Operations handles all project administration for our consultancy practices and directly impacts our firm's financial health through efficient and swift invoice management. Our focus is on minimizing the administrative burden on project managers and accelerating the cash collection process, all while driving…"
   },
   {
-   "title": "Senior Cyber Incident Response Consultant",
-   "url": "https://apply.workable.com/j/BEB87F9387",
-   "apply_url": "https://apply.workable.com/j/BEB87F9387/apply",
-   "org": "Control Risks",
-   "location": "London, United Kingdom",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-11-30",
+   "title": "Senior Client Advisor",
+   "url": "https://jobs.ashbyhq.com/strider-technologies/2565f892-c2f4-4009-9cbf-87ef940e7912",
+   "apply_url": "https://jobs.ashbyhq.com/strider-technologies/2565f892-c2f4-4009-9cbf-87ef940e7912/application",
+   "org": "Strider",
+   "location": "South Jordan, UT",
+   "source": "Strider (Ashby)",
+   "posted": "2026-12-04",
    "deadline": null,
    "category": "risk",
-   "source_name": "Control Risks",
+   "source_name": "Strider",
    "score": 10,
    "tags": [
-    "consultant"
+    "advisor",
+    "geopolitical",
+    "security",
+    "open-source"
    ],
-   "id": "352de000c9b0",
+   "id": "9341267771d4",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "This is a Senior Consultant role with responsibility for managing and delivering Control Risks cyber response threat hunting solutions. This involves managing our threat hunting engagements and where needed leading the technical aspects of cyber response cases. This role will report to the Associate Director of Cyber…"
+   "snippet": "Strider Technologies delivers strategic intelligence that helps organizations make faster, more confident decisions in an increasingly complex global environment. Using cutting-edge AI and proprietary methodologies, we transform open-source data into actionable insights that help protect technology, talent, and supply…"
+  },
+  {
+   "title": "Senior Country Intelligence Analyst (China)",
+   "url": "https://job-boards.eu.greenhouse.io/janes/jobs/4979132101?gh_jid=4979132101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/janes/jobs/4979132101?gh_jid=4979132101",
+   "org": "Janes",
+   "location": "Bengaluru, Karnataka, India",
+   "source": "Janes (Greenhouse)",
+   "posted": "2026-10-06",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Janes",
+   "score": 10,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "open-source",
+    "osint"
+   ],
+   "id": "aabfa140289c",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "About Janes: Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with confidence.…"
+  },
+  {
+   "title": "Senior Defence Intelligence Analyst (China & Taiwan)",
+   "url": "https://job-boards.eu.greenhouse.io/janes/jobs/4956929101?gh_jid=4956929101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/janes/jobs/4956929101?gh_jid=4956929101",
+   "org": "Janes",
+   "location": "Bengaluru, Karnataka, India",
+   "source": "Janes (Greenhouse)",
+   "posted": "2026-09-01",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Janes",
+   "score": 10,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "international relations",
+    "open-source",
+    "osint"
+   ],
+   "id": "884ba4377281",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with confidence. We deliver…"
   },
   {
    "title": "Summer Intern, Policy",
@@ -2583,6 +2338,27 @@
    "snippet": "The UK Finance Summer Intern Programme is ideally suited to ambitious graduates or under graduates who are seeking to pursue a career in policy and who have a strong interest in financial services. The programme offers two to four months of paid w..."
   },
   {
+   "title": "Associate Consultant- Forensics",
+   "url": "https://apply.workable.com/j/531487AE3E",
+   "apply_url": "https://apply.workable.com/j/531487AE3E/apply",
+   "org": "Control Risks",
+   "location": "Mumbai, India",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 9,
+   "tags": [
+    "associate",
+    "consultant"
+   ],
+   "id": "ca5ed622d70b",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "To work on and support a wide range of Investigation projects and write clear, detailed and analytical reports. Role tasks and responsibilities: Provide support for forensic accounting and investigation engagements, including transaction testing, interviews, document review, financial statement analysis and data…"
+  },
+  {
    "title": "Associate, Digital",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8599562002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8599562002",
@@ -2601,6 +2377,28 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Opportunity Brunswick Group is seeking an Associate to bolster its growing Digital practice in our New York office. Brunswick’s Digital team leverages expertise in content creation, campaign management, analytics, and digital strategy to help organizations achieve their communications goals. From building LinkedIn…"
+  },
+  {
+   "title": "Embedded Global Intelligence and Threat Monitoring Analyst",
+   "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
+   "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
+   "org": "Sibylline",
+   "location": "Austin, US",
+   "source": "Sibylline (SmartRecruiters)",
+   "posted": "2026-11-10",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Sibylline",
+   "score": 9,
+   "tags": [
+    "analyst",
+    "intelligence",
+    "monitoring"
+   ],
+   "id": "257684aafa24",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": ""
   },
   {
    "title": "Financial Analyst - Glasgow",
@@ -2643,13 +2441,13 @@
    "snippet": ""
   },
   {
-   "title": "Cyber Incident Response Consultant",
-   "url": "https://apply.workable.com/j/AACD009663",
-   "apply_url": "https://apply.workable.com/j/AACD009663/apply",
+   "title": "Consultant/Senior Consultant",
+   "url": "https://apply.workable.com/j/3CD19EDA09",
+   "apply_url": "https://apply.workable.com/j/3CD19EDA09/apply",
    "org": "Control Risks",
    "location": "London, United Kingdom",
    "source": "Control Risks (Workable)",
-   "posted": "2026-10-27",
+   "posted": "2026-11-24",
    "deadline": null,
    "category": "risk",
    "source_name": "Control Risks",
@@ -2657,10 +2455,10 @@
    "tags": [
     "consultant"
    ],
-   "id": "168c3de8d26e",
+   "id": "92b42f0b0739",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "snippet": "Thanks to continued growth, we are now looking for a Cyber Incident Response Consultant to join us in our London office. As the Cyber Incident Response Consultant you will be responsible for delivering Control Risks' Cyber Incident Response projects for clients. Working as part of a team on high-profile incidents, you…"
+   "snippet": "As part of Control Risks' growth strategy for Intelligence & Investigations (II) in EuropeCIS, we are seeking an experienced Consultant / Senior Consultant to be based in London. This role is designed for an experienced intelligence and investigations professional with a strong track record in managing and delivering…"
   },
   {
    "title": "Development Intern",
@@ -2681,29 +2479,6 @@
    "snippet": "The Quincy Institute seeks a detail-oriented Development Intern to support the operations, data integrity, and research functions of a growing fundraising program. This role is central to maintaining accurate donor records, supporting donor stewardship and acknowledgments, and strengthening prospect research as QI…"
   },
   {
-   "title": "Global Crisis Management and Intelligence Program Manager",
-   "url": "https://apply.workable.com/j/0752B2785A",
-   "apply_url": "https://apply.workable.com/j/0752B2785A/apply",
-   "org": "Control Risks",
-   "location": "Chicago, United States (remote)",
-   "source": "Control Risks (Workable)",
-   "posted": "2026-12-08",
-   "deadline": null,
-   "category": "risk",
-   "source_name": "Control Risks",
-   "score": 8,
-   "tags": [
-    "crisis",
-    "intelligence",
-    "security",
-    "international relations"
-   ],
-   "id": "af3012969eae",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "snippet": "Control Risks is seeking a Global Program Manager to direct an integrated, globally distributed security support program for a major technology client, overseeing Crisis, Intelligence, Event, and Threat, Vulnerability and Risk Assessment (TVRA) teams. The role is accountable for consistent service delivery,…"
-  },
-  {
    "title": "Researcher",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100974",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100974",
@@ -2722,6 +2497,26 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "snippet": "Reports to : Head of Advocacy Job purpose Lead on research work, translating evidence generated through casework into statistical analysis and clear narratives that set out how detention policies affect detained people <br ..."
+  },
+  {
+   "title": "Senior Consultant, Privacy and Cybersecurity",
+   "url": "https://apply.workable.com/j/303B06A6C6",
+   "apply_url": "https://apply.workable.com/j/303B06A6C6/apply",
+   "org": "Control Risks",
+   "location": "London, United Kingdom",
+   "source": "Control Risks (Workable)",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Control Risks",
+   "score": 8,
+   "tags": [
+    "consultant"
+   ],
+   "id": "d4b4297702e1",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "snippet": "We seek an experienced privacy professional to join our Digital Risks practice as a Senior Consultant. The successful candidate will drive privacy program engagements for multinational clients, from assessment and design through implementation. The role will also extend into the wider Digital Risks practice, including…"
   }
  ]
 }

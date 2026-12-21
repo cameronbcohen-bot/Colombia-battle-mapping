@@ -544,13 +544,13 @@
   "checked": "2026-12-21"
  },
  "RAND": {
-  "ats": [],
-  "checked": "2026-12-21",
-  "pages": [
-   "https://www.rand.org/",
-   "https://www.rand.org/education-employment-infrastructure.html",
-   "https://www.rand.org/jobs.html"
-  ]
+  "ats": [
+   [
+    "workday",
+    "rand.wd5/External_Career_Site"
+   ]
+  ],
+  "checked": "2026-12-21"
  },
  "RANE": {
   "ats": [],
