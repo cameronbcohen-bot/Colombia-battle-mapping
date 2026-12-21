@@ -4,52 +4,76 @@
 
 timezone: Europe/London        # the site refreshes at 09:00 in this time zone
 keep_days_if_source_fails: 7   # keep yesterday's jobs from a source that fails today, up to this many days
-min_score: 4                   # jobs scoring below this are not shown
+min_score: 8                   # jobs scoring below this are not shown
 
 # ---------------------------------------------------------------- fit profile
+# Tuned to the owner's background: MSc Political Science (Conflict Studies & Comparative
+# Politics), research on armed conflict and political violence in Latin America (Colombia,
+# FARC/ELN), proficient Spanish, Stata/R/Python, open-source research and source verification,
+# structured written assessments, London-based, early career (graduating July 2027).
+#
 # Points are added when a phrase appears in the job title (title) or in the
 # description (body). Matching is case-insensitive and on whole words.
 profile:
+  title_cap: 20                # most points a title alone can earn
   title:
-    10: [political risk, geopolitical, geopolitics, country risk, sovereign risk, political analyst,
-         intelligence analyst, strategic intelligence, risk analyst, security analyst, conflict analyst,
-         latin america, latam, colombia, andean, americas analyst, think tank]
-    7:  [policy analyst, research analyst, research associate, research assistant, research fellow,
-         junior fellow, fellow, foreign policy, international affairs, global affairs, international relations,
-         sanctions, osint, open source intelligence, crisis, peace, peacebuilding, conflict, security,
-         public affairs, government affairs, political affairs, programme assistant, program assistant,
-         programme officer, program officer, programme coordinator, program coordinator, country analyst,
-         regional analyst, economist, intelligence, due diligence, investigations analyst, governance]
-    4:  [analyst, researcher, research, policy, associate, consultant, advisor, adviser, editor, writer,
-         coordinator, officer, project assistant, events assistant, communications]
+    12: [political risk, geopolitical, geopolitics, country risk, political violence, conflict analyst,
+         conflict researcher, conflict research, armed conflict, latin america, latam, colombia, andean,
+         americas analyst, peace research, peacebuilding, terrorism, counter-terrorism, counterterrorism,
+         violent extremism, organised crime, organized crime, insurgency]
+    8:  [political analyst, intelligence analyst, strategic intelligence, risk analyst, security analyst,
+         country analyst, regional analyst, research analyst, research associate, research assistant,
+         research fellow, junior fellow, research intern, research internship, policy analyst,
+         foreign policy, international affairs, global affairs, international relations, conflict,
+         peace, mediation, stabilisation, stabilization, security, crisis, sanctions, osint,
+         open source intelligence, open-source, investigations analyst, due diligence, think tank,
+         political affairs, elections, governance, human rights, americas, mexico, south america,
+         central america, spanish]
+    5:  [analyst, researcher, research, policy, fellow, fellowship, intelligence, programme assistant,
+         program assistant, programme officer, program officer, project assistant, programme coordinator,
+         program coordinator, associate, consultant, adviser, advisor, editor, writer, data analyst,
+         monitoring, public affairs, government affairs, economist]
   body:
-    3:  [political risk, geopolitical, latin america, colombia, spanish, español, think tank, foreign policy,
-         international relations, conflict, armed groups, security, political economy, emerging markets,
-         country risk, intelligence, sanctions, elections, peace process, organised crime, organized crime,
-         narcotics, drug policy, human rights, governance]
-    1:  [research, policy, analysis, writing, briefings, master's, masters, lse, international]
-  # early-career boosts and seniority penalties (title only)
+    3:  [political risk, geopolitical, latin america, colombia, spanish, español, conflict, armed groups,
+         armed conflict, civil war, political violence, terrorism, insurgency, organised crime,
+         organized crime, drug trafficking, narcotics, coca, guerrilla, paramilitary, peace process,
+         security, foreign policy, international relations, think tank, open source, open-source, osint,
+         verification, sanctions, elections, political economy, emerging markets, country risk,
+         comparative politics, quantitative, stata, python, dataset, event data, acled, ucdp]
+    1:  [research, policy, analysis, writing, briefings, briefing, reports, master's, masters, msc,
+         graduate, lse, international, excel, data]
+  body_penalty:
+    -6: [security clearance, ts/sci, secret clearance, us citizenship required, must be a us citizen,
+         u.s. citizenship, internal applicants only]
+    -4: [undergraduate students, currently enrolled undergraduate, mandarin, japanese, korean]
+  # title adjustments: early-career boosts, penalties for seniority and for operational/security roles
   seniority:
-    3:  [graduate, junior, entry level, entry-level, assistant, associate, intern, internship, trainee,
-         early career, fellowship, placement, apprentice]
-    -4: [senior]
-    -8: [director, head of, vice president, vp, chief, principal, partner, managing, lead, president]
+    4:  [graduate, junior, entry level, entry-level, assistant, intern, internship, trainee,
+         early career, fellowship, placement, research associate]
+    -6: [senior, shift, embedded, gsoc, soc, watch desk, protective, executive protection, physical security,
+         cyber, technical, operator, speculative, tasking, forensic, forensics, financial services]
+    -20: [director, head of, vice president, vp, chief, principal, partner, managing, lead, president,
+          manager, internal applicants only]
   # titles containing any of these are dropped, however well they score
-  exclude_title: [software, engineer, developer, devops, accountant, accounts payable, payroll, bookkeeper,
-                  human resources, hr business partner, hr manager, recruiter, talent acquisition, facilities,
-                  receptionist, office manager, account executive, sales, business development representative,
-                  marketing manager, it support, it manager, helpdesk, nurse, driver, chef, cleaner, security guard,
-                  close protection, legal counsel, solicitor, paralegal, actuary, underwriter assistant, data engineer,
-                  machine learning, product manager, designer, front end, backend, full stack, sysadmin, cyber security engineer]
-  # small bonus by location (substring match on the job's location)
+  exclude_title: [software, engineer, engineering, developer, devops, accountant, accounts payable, payroll,
+                  bookkeeper, human resources, hr business partner, hr manager, recruiter, recruitment,
+                  talent acquisition, facilities, receptionist, office manager, account executive, account manager,
+                  sales, business development, marketing, it support, it manager, helpdesk, nurse, driver, chef,
+                  cleaner, security guard, close protection, legal counsel, solicitor, paralegal, actuary,
+                  underwriter, data engineer, machine learning, product manager, product owner, designer,
+                  front end, backend, full stack, sysadmin, revit, architect, infrastructure, fp&a, finance business partner,
+                  workplace services, bid writer, bid manager, investor relations, parish clerk, professor]
+  # bonus by location (substring match on the job's location)
   location:
-    2: [london, united kingdom, uk, remote, hybrid, bogot, colombia, washington, brussels, latin america, mexico city]
+    4: [london, bogot, colombia, latin america, mexico city, lima, quito, santiago, buenos aires, são paulo, sao paulo]
+    2: [united kingdom, england, uk, remote, hybrid, washington, brussels, geneva, the hague, madrid, berlin]
 
 # ---------------------------------------------------------------- categories
 categories:
   risk: Political risk & intelligence
   thinktank: Think tanks & research
   policy: Policy, government & public affairs
+  conflict: Conflict, peace & security research
   intl: International orgs & NGOs
   other: Other good fits
 
@@ -67,6 +91,13 @@ queries:
   - conflict analyst
   - latin america
   - research assistant international
+  - conflict
+  - political violence
+  - counter terrorism
+  - colombia
+  - spanish speaking analyst
+  - open source intelligence
+  - due diligence researcher
 
 feeds:
   # Madgex job boards publish RSS at /jobsrss/?keywords=...  ({q} is replaced by each query)
@@ -112,7 +143,7 @@ apis:
 employers:
   risk:
     - {name: Control Risks, domain: controlrisks.com}
-    - {name: Eurasia Group, domain: eurasiagroup.net, ats: "greenhouse:eurasiagroup"}
+    - {name: Eurasia Group, domain: eurasiagroup.net}
     - {name: S-RM, domain: s-rminform.com}
     - {name: Verisk Maplecroft, domain: maplecroft.com}
     - {name: Oxford Analytica, domain: oxan.com}
@@ -189,6 +220,28 @@ employers:
     - {name: Center for Global Development, domain: cgdev.org}
     - {name: Quincy Institute, domain: quincyinst.org}
     - {name: Soufan Center, domain: thesoufancenter.org}
+  conflict:
+    - {name: Small Arms Survey, domain: smallarmssurvey.org}
+    - {name: PRIO (Peace Research Institute Oslo), domain: prio.org}
+    - {name: Centre for Humanitarian Dialogue, domain: hdcentre.org}
+    - {name: Geneva Call, domain: genevacall.org}
+    - {name: Interpeace, domain: interpeace.org}
+    - {name: Bellingcat, domain: bellingcat.com}
+    - {name: Centre for Information Resilience, domain: info-res.org}
+    - {name: Airwars, domain: airwars.org}
+    - {name: Conflict Armament Research, domain: conflictarm.com}
+    - {name: Institute for Economics and Peace, domain: economicsandpeace.org}
+    - {name: CNA, domain: cna.org}
+    - {name: Igarapé Institute, domain: igarape.org.br}
+    - {name: Fundación Paz y Reconciliación (Pares), domain: pares.com.co}
+    - {name: Indepaz, domain: indepaz.org.co}
+    - {name: Elcano Royal Institute, domain: realinstitutoelcano.org}
+    - {name: CIDOB, domain: cidob.org}
+    - {name: Human Rights Watch, domain: hrw.org}
+    - {name: ICRC, domain: icrc.org}
+    - {name: Tech Against Terrorism, domain: techagainstterrorism.org}
+    - {name: Institute for Strategic Dialogue, domain: isdglobal.org}
+    - {name: Global Network on Extremism and Technology, domain: gnet-research.org}
   intl:
     - {name: Inter-American Development Bank, domain: iadb.org}
     - {name: Saferworld, domain: saferworld-global.org}

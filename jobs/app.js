@@ -13,7 +13,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
   const today = () => new Date().toLocaleDateString("en-CA", { timeZone: state.data?.timezone || "Europe/London" });
-  const fit = (s) => (s >= 22 ? ["strong", "Strong fit"] : s >= 12 ? ["good", "Good fit"] : ["possible", "Possible"]);
+  const fit = (s) => (s >= 20 ? ["strong", "Strong fit"] : s >= 13 ? ["good", "Good fit"] : ["possible", "Possible"]);
   const fmtDate = (d) => d ? new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
 
   async function load() {
@@ -61,7 +61,7 @@
       if (!visible(j)) return false;
       if (!ignoreCat && state.cat !== "all" && j.category !== state.cat) return false;
       if (onlyNew && j.first_seen !== t) return false;
-      if (strong && j.score < 22) return false;
+      if (strong && j.score < 20) return false;
       if (uk && !UK.test(j.location || "")) return false;
       if (terms.length) {
         const hay = (j.title + " " + j.org + " " + j.location + " " + (j.tags || []).join(" ") + " " + j.snippet).toLowerCase();

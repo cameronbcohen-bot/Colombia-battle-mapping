@@ -34,7 +34,7 @@ RSS = """<?xml version="1.0"?><rss><channel>
 </channel></rss>"""
 HOME = '<a href="/careers">Careers</a><a href="/news">News</a>'
 CAREERS = '''<a href="https://www.chathamhouse.org/vacancies/research-fellow-latin-america">Research Fellow, Latin America</a>
-<a href="/privacy">Privacy policy</a><a href="/vacancies/finance-officer">Finance Officer</a>'''
+<a href="/privacy">Privacy policy</a><a href="/latin-america-advisor">Latin America Advisor</a><a href="/vacancies/finance-officer">Finance Officer</a>'''
 CAREERS_ATS = '<iframe src="https://boards.greenhouse.io/embed/job_board?for=testorg"></iframe>'
 
 
@@ -102,6 +102,7 @@ class ScanTest(unittest.TestCase):
             self.assertEqual(ra["url"], "https://jobs.theguardian.com/job/123")
             self.assertIn("Research Fellow, Latin America", titles)     # careers-page fallback
             self.assertNotIn("Finance Officer", titles)
+            self.assertNotIn("Latin America Advisor", titles)          # menu link, not a posting
             pra = titles["Political Risk Analyst, Latin America"]
             self.assertEqual(pra["category"], "risk")
             self.assertTrue(pra["apply_url"].startswith("https://boards.greenhouse.io"))

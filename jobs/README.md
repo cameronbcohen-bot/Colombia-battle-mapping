@@ -31,7 +31,7 @@ Everything is in `scraper/config.yaml`:
 
 - **profile:** points for phrases in the title and description, early-career boosts, seniority penalties,
   titles to exclude, and location preferences. Jobs below `min_score` are dropped.
-  On the site, ≥22 points is a *Strong fit* and ≥12 is a *Good fit*.
+  On the site, ≥20 points is a *Strong fit* and ≥13 is a *Good fit*.
 - **queries:** the searches sent to job boards.
 - **employers:** add one with `- {name: Org, domain: org.com}`. If its careers page isn't linked from the home page,
   add `careers: https://…`.

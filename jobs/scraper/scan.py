@@ -288,9 +288,13 @@ def detect_ats(text):
 CAREER_LINK = re.compile(r"career|/jobs?\b|/jobs?/|vacanc|work-with-us|work-for-us|join-us|join-our|"
                          r"opportunit|employment|recruit|work-at|working-at|trabaja|empleo", re.I)
 HREF = re.compile(r"<a\b[^>]*?href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", re.I | re.S)
-JOBISH = re.compile(r"\b(analyst|research|researcher|fellow|fellowship|associate|assistant|officer|"
-                    r"coordinator|manager|director|intern|internship|editor|adviser|advisor|consultant|"
-                    r"economist|specialist|lead|head of|programme|program|executive)\b", re.I)
+# a role noun must appear in the link text ...
+JOBISH = re.compile(r"\b(analyst|researcher|fellow|fellowship|associate|assistant|officer|coordinator|"
+                    r"manager|director|intern|internship|editor|adviser|advisor|consultant|economist|"
+                    r"specialist|scholar)s?\b", re.I)
+# ... and the link must point at something that looks like a posting, not a menu page
+JOBPATH = re.compile(r"job|vacanc|career|position|opening|apply|recruit|fellowship|internship|"
+                     r"call-for|convocatoria|empleo|trabaja|/role|hiring", re.I)
 NOT_JOB = re.compile(r"\b(cookie|privacy|policy\b|newsletter|subscribe|login|sign in|news|event|podcast|"
                      r"publication|report|commentary|donate|contact|about|our people|staff|team|"
                      r"read more|learn more|view all|see all|apply now)\b", re.I)
@@ -333,7 +337,10 @@ def careers_page_links(page_url, text, org, cat):
             continue
         seen.add(u)
         same_site = urlparse(u).netloc.endswith(host.split(".", 1)[-1])
-        if not same_site and not any(p.search(u) for _, p in ATS_PATTERNS):
+        is_ats = any(p.search(u) for _, p in ATS_PATTERNS)
+        if not same_site and not is_ats:
+            continue
+        if not is_ats and not JOBPATH.search(urlparse(u).path + "?" + urlparse(u).query):
             continue
         out.append(job(title, u, org, "", f"{org} (careers page)", None, None, "", cat))
     return out
@@ -500,6 +507,8 @@ class Scorer:
         self.body = [(int(w), phrase_re(ps)) for w, ps in profile["body"].items()]
         self.senior = [(int(w), phrase_re(ps)) for w, ps in profile["seniority"].items()]
         self.exclude = phrase_re(profile.get("exclude_title", []))
+        self.body_penalty = [(int(w), phrase_re(ps)) for w, ps in profile.get("body_penalty", {}).items()]
+        self.title_cap = int(profile.get("title_cap", 20))
         self.location = [(int(w), [p.lower() for p in ps]) for w, ps in profile.get("location", {}).items()]
 
     def score(self, j, employer_cat):
@@ -514,6 +523,7 @@ class Scorer:
                     pts += w
                     tags.append(p)
         title_pts = pts
+        pts = min(pts, self.title_cap)  # stop keyword-stuffed senior titles from dominating
         b = (j.get("body") or "").lower()
         body_pts = 0
         for w, group in self.body:
@@ -523,6 +533,9 @@ class Scorer:
                     if w >= 3 and p not in tags:
                         tags.append(p)
         pts += min(body_pts, 12)
+        for w, group in self.body_penalty:
+            if any(rx.search(b) for _, rx in group):
+                pts += w
         for w, group in self.senior:
             if any(rx.search(t) for _, rx in group):
                 pts += w
@@ -542,6 +555,8 @@ def categorise(j, employer_cat):
     if employer_cat:
         return employer_cat
     t = (j["title"] + " " + j.get("org", "")).lower()
+    if re.search(r"conflict|peace|terroris|extremis|violence|armed|insurgen|organi[sz]ed crime|stabili[sz]ation|mediation", t):
+        return "conflict"
     if re.search(r"political risk|geopolit|intelligence|country risk|security analyst|risk analyst|due diligence", t):
         return "risk"
     if re.search(r"think tank|institute|research|fellow|centre for|center for|foundation|university", t):
@@ -658,8 +673,11 @@ def main():
             collected.append(j)
 
     # de-duplicate, preferring the highest score / direct employer source
-    best = {}
-    for j in collected:
+    best, by_url = {}, {}
+    for j in sorted(collected, key=lambda j: -j["score"]):
+        if j["url"] in by_url and by_url[j["url"]] != norm_key(j):
+            continue  # same posting listed under two names (e.g. sister companies)
+        by_url.setdefault(j["url"], norm_key(j))
         k = norm_key(j)
         if k not in best or (j["score"], j["source"].endswith(")")) > (best[k]["score"], best[k]["source"].endswith(")")):
             best[k] = j
