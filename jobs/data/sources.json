@@ -1,1 +1,808 @@
-{"updated": null, "sources": []}
+{
+ "updated": "2026-12-21T02:22+00:00",
+ "sources": [
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Americas Market Intelligence",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Americas Society / Council of the Americas",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Bruegel",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Center for Global Development",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Clingendael",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Dataminr",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Flint Global",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "404 Client Error: Not Found for url: https://jobs.foreignpolicy.com/jobsrss/?keywords=political+risk",
+   "name": "Foreign Policy Jobs",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "syntax error: line 1, column 0",
+   "name": "Guardian Jobs",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "IFRI",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "IISS",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Institute for the Study of War",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "International Crisis Group",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "HTTPSConnectionPool(host='jobs.newstatesman.com', port=443): Max retries exceeded with url: /jobsrss",
+   "name": "New Statesman Jobs",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Oxford Research Group",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Policy Exchange",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "HTTPSConnectionPool(host='jobs.politico.com', port=443): Max retries exceeded with url: /jobsrss/?ke",
+   "name": "Politico Jobs",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "ReliefWeb refused (410 Client Error: Gone for url: https://api.reliefweb.int/v1/jobs?appname=personal-job-sca). Request an appname at apidoc.reliefweb.int and save it as the RELIEFWEB_APPNAME secret.",
+   "name": "ReliefWeb",
+   "kind": "api",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Saferworld",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Soufan Center",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Tony Blair Institute",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "home page unreachable",
+   "name": "Transparency International",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "syntax error: line 1, column 0",
+   "name": "UNjobs (political affairs)",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "error",
+   "note": "not well-formed (invalid token): line 31, column 23",
+   "name": "jobs.ac.uk",
+   "kind": "feed",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.5,
+   "name": "ACLED",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "skipped",
+   "note": "no API key configured",
+   "name": "Adzuna",
+   "kind": "api",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 5,
+   "secs": 0.4,
+   "name": "Atlantic Council",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.9,
+   "name": "Babel Street",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.8,
+   "name": "Beacon Global Strategies",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.4,
+   "name": "British Foreign Policy Group",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.3,
+   "name": "Brookings",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "greenhouse:brunswickgroup (detected)",
+   "found": 39,
+   "secs": 0.6,
+   "name": "Brunswick Group",
+   "kind": "employer",
+   "kept": 27
+  },
+  {
+   "status": "ok",
+   "note": "bamboohr:cnas (detected)",
+   "found": 9,
+   "secs": 1.4,
+   "name": "CNAS",
+   "kind": "employer",
+   "kept": 7
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 14,
+   "secs": 0.4,
+   "name": "CSIS",
+   "kind": "employer",
+   "kept": 4
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 3,
+   "secs": 0.7,
+   "name": "Carnegie Endowment",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.5,
+   "name": "Centre for European Reform",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.0,
+   "name": "Chatham House",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 3,
+   "secs": 1.3,
+   "name": "Conciliation Resources",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "workable:control-risks-6 (detected)",
+   "found": 148,
+   "secs": 3.1,
+   "name": "Control Risks",
+   "kind": "employer",
+   "kept": 126
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 5,
+   "secs": 2.7,
+   "name": "Council on Foreign Relations",
+   "kind": "employer",
+   "kept": 5
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.8,
+   "name": "Crisis24",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.2,
+   "name": "DGA Group",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 6,
+   "secs": 1.6,
+   "name": "Dragonfly",
+   "kind": "employer",
+   "kept": 6
+  },
+  {
+   "status": "ok",
+   "note": "personio:ecfr (detected)",
+   "found": 3,
+   "secs": 1.5,
+   "name": "ECFR",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.3,
+   "name": "Economist Intelligence (EIU)",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "rss",
+   "found": 14,
+   "secs": 2.2,
+   "name": "Economist Jobs",
+   "kind": "feed",
+   "kept": 7
+  },
+  {
+   "status": "ok",
+   "note": "careers page links; greenhouse:eurasiagroup failed (404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/)",
+   "found": 0,
+   "secs": 0.3,
+   "name": "Eurasia Group",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 3,
+   "secs": 1.7,
+   "name": "European Policy Centre",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "greenhouse:exiger (detected)",
+   "found": 47,
+   "secs": 1.3,
+   "name": "Exiger",
+   "kind": "employer",
+   "kept": 6
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 0.6,
+   "name": "FGS Global",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 38,
+   "secs": 2.5,
+   "name": "Fitch Solutions (BMI)",
+   "kind": "employer",
+   "kept": 14
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.7,
+   "name": "FrontierView",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.8,
+   "name": "Fundación Ideas para la Paz",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 0.5,
+   "name": "German Marshall Fund",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.8,
+   "name": "Global Counsel",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 8,
+   "secs": 1.2,
+   "name": "Global Guardian",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 2,
+   "secs": 2.3,
+   "name": "Global Initiative Against Transnational Organized Crime",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 2.8,
+   "name": "Global Witness",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.6,
+   "name": "Hakluyt",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 2,
+   "secs": 0.8,
+   "name": "Hudson Institute",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 0.5,
+   "name": "InSight Crime",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 15,
+   "secs": 0.5,
+   "name": "Institute for Government",
+   "kind": "employer",
+   "kept": 8
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.3,
+   "name": "Inter-American Development Bank",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 8,
+   "secs": 2.4,
+   "name": "Inter-American Dialogue",
+   "kind": "employer",
+   "kept": 8
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.3,
+   "name": "International Alert",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "smartrecruiters:Iqarus (detected)",
+   "found": 27,
+   "secs": 1.4,
+   "name": "International SOS",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "greenhouse:janes (detected)",
+   "found": 10,
+   "secs": 2.3,
+   "name": "Janes",
+   "kind": "employer",
+   "kept": 7
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.4,
+   "name": "Kroll",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 1.6,
+   "name": "LSE IDEAS & LSE research centres",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 0.6,
+   "name": "New America",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.4,
+   "name": "ODI Global",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 6,
+   "secs": 1.6,
+   "name": "Oxford Analytica",
+   "kind": "employer",
+   "kept": 6
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 3.0,
+   "name": "Oxford Economics",
+   "kind": "employer",
+   "kept": 3
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 4.6,
+   "name": "Pangea-Risk",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 2.9,
+   "name": "Prescient",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "lever:quincyinst (detected)",
+   "found": 1,
+   "secs": 1.9,
+   "name": "Quincy Institute",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links; workday:rand.wd5/External_Career_Site failed (429 Client Error: Too Many Requests for url: https://rand.wd5.myworkdayjobs.com/)",
+   "found": 12,
+   "secs": 3.7,
+   "name": "RAND",
+   "kind": "employer",
+   "kept": 12
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.6,
+   "name": "RANE",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 3.0,
+   "name": "RUSI",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 2.7,
+   "name": "Rasmussen Global",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.2,
+   "name": "Recorded Future",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "skipped",
+   "note": "no API key configured",
+   "name": "Reed",
+   "kind": "api",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 3.4,
+   "name": "S-RM",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 2,
+   "secs": 3.4,
+   "name": "SIPRI",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 6,
+   "secs": 0.4,
+   "name": "Seerist",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "smartrecruiters:SibyllineLtd (detected)",
+   "found": 23,
+   "secs": 4.0,
+   "name": "Sibylline",
+   "kind": "employer",
+   "kept": 16
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.4,
+   "name": "Signum Global Advisors",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 6,
+   "secs": 0.9,
+   "name": "Stimson Center",
+   "kind": "employer",
+   "kept": 4
+  },
+  {
+   "status": "ok",
+   "note": "ashby:strider-technologies (detected)",
+   "found": 6,
+   "secs": 0.9,
+   "name": "Strider",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 6,
+   "secs": 1.3,
+   "name": "Teneo",
+   "kind": "employer",
+   "kept": 2
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 0,
+   "secs": 0.2,
+   "name": "USIP",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 1.6,
+   "name": "Verisk Maplecroft",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "rss",
+   "found": 113,
+   "secs": 0.5,
+   "name": "W4MP Jobs",
+   "kind": "feed",
+   "kept": 57
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 1,
+   "secs": 0.3,
+   "name": "WOLA",
+   "kind": "employer",
+   "kept": 1
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
+   "found": 4,
+   "secs": 0.4,
+   "name": "Wilson Center",
+   "kind": "employer",
+   "kept": 1
+  }
+ ]
+}
