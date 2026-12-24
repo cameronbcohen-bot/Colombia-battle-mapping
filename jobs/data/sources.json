@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:51+00:00",
+ "updated": "2026-12-24T09:52+00:00",
  "sources": [
   {
    "status": "error",
@@ -144,13 +144,6 @@
   {
    "status": "error",
    "note": "home page unreachable",
-   "name": "SIPRI",
-   "kind": "employer",
-   "kept": 0
-  },
-  {
-   "status": "error",
-   "note": "home page unreachable",
    "name": "Saferworld",
    "kind": "employer",
    "kept": 0
@@ -194,7 +187,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "name": "ACLED",
    "kind": "employer",
    "kept": 0
@@ -210,7 +203,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.3,
+   "secs": 1.3,
    "name": "Airwars",
    "kind": "employer",
    "kept": 0
@@ -237,7 +230,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.7,
+   "secs": 0.8,
    "name": "Beacon Global Strategies",
    "kind": "employer",
    "kept": 0
@@ -246,7 +239,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 1.5,
    "name": "Bellingcat",
    "kind": "employer",
    "kept": 0
@@ -255,7 +248,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "name": "British Foreign Policy Group",
    "kind": "employer",
    "kept": 0
@@ -273,7 +266,7 @@
    "status": "ok",
    "note": "greenhouse:brunswickgroup",
    "found": 37,
-   "secs": 0.3,
+   "secs": 0.2,
    "name": "Brunswick Group",
    "kind": "employer",
    "kept": 10
@@ -282,7 +275,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.4,
+   "secs": 1.1,
    "name": "CIDOB",
    "kind": "employer",
    "kept": 0
@@ -291,7 +284,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 5,
-   "secs": 0.7,
+   "secs": 0.9,
    "name": "CNA",
    "kind": "employer",
    "kept": 0
@@ -300,7 +293,7 @@
    "status": "ok",
    "note": "bamboohr:cnas",
    "found": 9,
-   "secs": 0.6,
+   "secs": 0.5,
    "name": "CNAS",
    "kind": "employer",
    "kept": 2
@@ -309,7 +302,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 1,
-   "secs": 0.4,
+   "secs": 0.3,
    "name": "CSIS",
    "kind": "employer",
    "kept": 0
@@ -318,7 +311,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "name": "Carnegie Endowment",
    "kind": "employer",
    "kept": 0
@@ -327,7 +320,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 0.9,
    "name": "Centre for European Reform",
    "kind": "employer",
    "kept": 0
@@ -336,7 +329,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 7.4,
+   "secs": 5.8,
    "name": "Centre for Information Resilience",
    "kind": "employer",
    "kept": 0
@@ -345,7 +338,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.8,
+   "secs": 0.4,
    "name": "Chatham House",
    "kind": "employer",
    "kept": 0
@@ -354,7 +347,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.8,
+   "secs": 1.3,
    "name": "Conciliation Resources",
    "kind": "employer",
    "kept": 0
@@ -363,7 +356,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.2,
+   "secs": 1.5,
    "name": "Conflict Armament Research",
    "kind": "employer",
    "kept": 0
@@ -371,7 +364,7 @@
   {
    "status": "ok",
    "note": "workable:control-risks-6",
-   "found": 142,
+   "found": 144,
    "secs": 0.2,
    "name": "Control Risks",
    "kind": "employer",
@@ -381,7 +374,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 5,
-   "secs": 2.3,
+   "secs": 1.8,
    "name": "Council on Foreign Relations",
    "kind": "employer",
    "kept": 0
@@ -399,7 +392,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.0,
+   "secs": 0.9,
    "name": "DGA Group",
    "kind": "employer",
    "kept": 0
@@ -408,7 +401,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.3,
+   "secs": 1.3,
    "name": "Dragonfly",
    "kind": "employer",
    "kept": 0
@@ -416,17 +409,17 @@
   {
    "status": "ok",
    "note": "personio:ecfr",
-   "found": 3,
+   "found": 2,
    "secs": 0.3,
    "name": "ECFR",
    "kind": "employer",
-   "kept": 2
+   "kept": 1
   },
   {
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.1,
+   "secs": 1.4,
    "name": "Economist Intelligence (EIU)",
    "kind": "employer",
    "kept": 0
@@ -434,8 +427,8 @@
   {
    "status": "ok",
    "note": "rss",
-   "found": 18,
-   "secs": 3.4,
+   "found": 15,
+   "secs": 3.3,
    "name": "Economist Jobs",
    "kind": "feed",
    "kept": 0
@@ -444,7 +437,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.1,
+   "secs": 0.5,
    "name": "Eurasia Group",
    "kind": "employer",
    "kept": 0
@@ -453,7 +446,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.0,
+   "secs": 1.9,
    "name": "European Policy Centre",
    "kind": "employer",
    "kept": 0
@@ -471,7 +464,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 0.8,
    "name": "FGS Global",
    "kind": "employer",
    "kept": 0
@@ -480,16 +473,16 @@
    "status": "ok",
    "note": "careers page links",
    "found": 30,
-   "secs": 2.1,
+   "secs": 2.3,
    "name": "Fitch Solutions (BMI)",
    "kind": "employer",
-   "kept": 4
+   "kept": 6
   },
   {
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.4,
+   "secs": 2.1,
    "name": "FrontierView",
    "kind": "employer",
    "kept": 0
@@ -507,7 +500,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.8,
+   "secs": 1.9,
    "name": "Fundación Paz y Reconciliación (Pares)",
    "kind": "employer",
    "kept": 0
@@ -516,7 +509,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.6,
+   "secs": 1.9,
    "name": "Geneva Call",
    "kind": "employer",
    "kept": 0
@@ -525,7 +518,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 2,
-   "secs": 0.4,
+   "secs": 0.3,
    "name": "German Marshall Fund",
    "kind": "employer",
    "kept": 0
@@ -534,7 +527,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "name": "Global Counsel",
    "kind": "employer",
    "kept": 0
@@ -543,7 +536,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.0,
+   "secs": 1.3,
    "name": "Global Guardian",
    "kind": "employer",
    "kept": 0
@@ -552,7 +545,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.5,
+   "secs": 1.6,
    "name": "Global Initiative Against Transnational Organized Crime",
    "kind": "employer",
    "kept": 0
@@ -570,7 +563,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.4,
+   "secs": 2.7,
    "name": "Global Witness",
    "kind": "employer",
    "kept": 0
@@ -588,7 +581,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.3,
+   "secs": 0.4,
    "name": "Hudson Institute",
    "kind": "employer",
    "kept": 0
@@ -606,7 +599,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.2,
+   "secs": 0.1,
    "name": "ICRC",
    "kind": "employer",
    "kept": 0
@@ -624,7 +617,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 4,
-   "secs": 0.7,
+   "secs": 0.5,
    "name": "InSight Crime",
    "kind": "employer",
    "kept": 2
@@ -633,7 +626,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 3.9,
+   "secs": 3.5,
    "name": "Indepaz",
    "kind": "employer",
    "kept": 0
@@ -642,7 +635,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 0.9,
    "name": "Institute for Economics and Peace",
    "kind": "employer",
    "kept": 0
@@ -651,7 +644,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 4,
-   "secs": 0.5,
+   "secs": 0.9,
    "name": "Institute for Government",
    "kind": "employer",
    "kept": 0
@@ -660,7 +653,7 @@
    "status": "ok",
    "note": "recruitee:isdglobal",
    "found": 5,
-   "secs": 0.6,
+   "secs": 0.5,
    "name": "Institute for Strategic Dialogue",
    "kind": "employer",
    "kept": 3
@@ -669,7 +662,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.4,
+   "secs": 0.2,
    "name": "Inter-American Development Bank",
    "kind": "employer",
    "kept": 0
@@ -678,7 +671,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.0,
+   "secs": 1.4,
    "name": "Inter-American Dialogue",
    "kind": "employer",
    "kept": 0
@@ -687,7 +680,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.3,
+   "secs": 0.2,
    "name": "International Alert",
    "kind": "employer",
    "kept": 0
@@ -696,7 +689,7 @@
    "status": "ok",
    "note": "smartrecruiters:Iqarus",
    "found": 26,
-   "secs": 0.3,
+   "secs": 0.2,
    "name": "International SOS",
    "kind": "employer",
    "kept": 0
@@ -705,7 +698,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.4,
+   "secs": 0.5,
    "name": "Interpeace",
    "kind": "employer",
    "kept": 0
@@ -713,17 +706,17 @@
   {
    "status": "ok",
    "note": "greenhouse:janes",
-   "found": 9,
-   "secs": 0.3,
+   "found": 8,
+   "secs": 0.5,
    "name": "Janes",
    "kind": "employer",
-   "kept": 3
+   "kept": 2
   },
   {
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.6,
+   "secs": 1.1,
    "name": "Kroll",
    "kind": "employer",
    "kept": 0
@@ -741,7 +734,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 5,
-   "secs": 0.5,
+   "secs": 0.3,
    "name": "New America",
    "kind": "employer",
    "kept": 4
@@ -750,7 +743,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 1,
-   "secs": 0.6,
+   "secs": 1.1,
    "name": "ODI Global",
    "kind": "employer",
    "kept": 1
@@ -759,7 +752,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 1.0,
    "name": "Oxford Analytica",
    "kind": "employer",
    "kept": 0
@@ -768,7 +761,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 3.3,
+   "secs": 2.8,
    "name": "Oxford Economics",
    "kind": "employer",
    "kept": 0
@@ -777,7 +770,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.4,
+   "secs": 1.5,
    "name": "PRIO (Peace Research Institute Oslo)",
    "kind": "employer",
    "kept": 0
@@ -786,7 +779,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 4.1,
+   "secs": 3.6,
    "name": "Pangea-Risk",
    "kind": "employer",
    "kept": 0
@@ -804,7 +797,7 @@
    "status": "ok",
    "note": "lever:quincyinst",
    "found": 1,
-   "secs": 0.4,
+   "secs": 0.3,
    "name": "Quincy Institute",
    "kind": "employer",
    "kept": 1
@@ -813,7 +806,7 @@
    "status": "ok",
    "note": "careers page links; workday:rand.wd5/External_Career_Site failed (429 Client Error: Too Many Requests for url: https://rand.wd5.myworkdayjobs.com/)",
    "found": 1,
-   "secs": 3.9,
+   "secs": 6.9,
    "name": "RAND",
    "kind": "employer",
    "kept": 1
@@ -831,7 +824,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 3.5,
+   "secs": 3.0,
    "name": "RUSI",
    "kind": "employer",
    "kept": 0
@@ -840,7 +833,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.6,
+   "secs": 2.8,
    "name": "Rasmussen Global",
    "kind": "employer",
    "kept": 0
@@ -849,7 +842,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.3,
+   "secs": 0.2,
    "name": "Recorded Future",
    "kind": "employer",
    "kept": 0
@@ -865,7 +858,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.8,
+   "secs": 2.7,
    "name": "S-RM",
    "kind": "employer",
    "kept": 0
@@ -873,8 +866,17 @@
   {
    "status": "ok",
    "note": "careers page links",
+   "found": 0,
+   "secs": 3.3,
+   "name": "SIPRI",
+   "kind": "employer",
+   "kept": 0
+  },
+  {
+   "status": "ok",
+   "note": "careers page links",
    "found": 5,
-   "secs": 0.2,
+   "secs": 0.4,
    "name": "Seerist",
    "kind": "employer",
    "kept": 0
@@ -882,8 +884,8 @@
   {
    "status": "ok",
    "note": "smartrecruiters:SibyllineLtd",
-   "found": 22,
-   "secs": 0.4,
+   "found": 21,
+   "secs": 0.3,
    "name": "Sibylline",
    "kind": "employer",
    "kept": 1
@@ -892,7 +894,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.5,
+   "secs": 0.4,
    "name": "Signum Global Advisors",
    "kind": "employer",
    "kept": 0
@@ -901,7 +903,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.8,
+   "secs": 1.3,
    "name": "Small Arms Survey",
    "kind": "employer",
    "kept": 0
@@ -910,7 +912,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.6,
+   "secs": 0.7,
    "name": "Stimson Center",
    "kind": "employer",
    "kept": 0
@@ -928,7 +930,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.8,
+   "secs": 1.1,
    "name": "Tech Against Terrorism",
    "kind": "employer",
    "kept": 0
@@ -937,7 +939,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 1.5,
+   "secs": 1.1,
    "name": "Teneo",
    "kind": "employer",
    "kept": 0
@@ -946,7 +948,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 0.4,
+   "secs": 0.2,
    "name": "USIP",
    "kind": "employer",
    "kept": 0
@@ -955,7 +957,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 0,
-   "secs": 2.6,
+   "secs": 0.6,
    "name": "Verisk Maplecroft",
    "kind": "employer",
    "kept": 0
@@ -963,17 +965,17 @@
   {
    "status": "ok",
    "note": "rss",
-   "found": 133,
+   "found": 146,
    "secs": 0.6,
    "name": "W4MP Jobs",
    "kind": "feed",
-   "kept": 13
+   "kept": 15
   },
   {
    "status": "ok",
    "note": "careers page links",
    "found": 1,
-   "secs": 0.5,
+   "secs": 0.3,
    "name": "WOLA",
    "kind": "employer",
    "kept": 0
@@ -982,7 +984,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 5,
-   "secs": 0.2,
+   "secs": 0.4,
    "name": "Wilson Center",
    "kind": "employer",
    "kept": 3
