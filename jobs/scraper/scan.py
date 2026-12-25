@@ -712,6 +712,13 @@ def scan_feed(feed, queries):
             try:
                 p = get_page(u)
                 sub = listing_links(p.url, p.text, feed["link"], feed["name"], feed.get("category"))
+                if not sub and p.via == "http":  # results may be filled in by JavaScript
+                    try:
+                        final, text, _ = RENDER.get(u)
+                        p = Page(final, text, 200, "browser")
+                        sub = listing_links(p.url, p.text, feed["link"], feed["name"], feed.get("category"))
+                    except Exception:  # noqa: BLE001
+                        pass
                 how.add("listing page" + (" (browser)" if p.via == "browser" else ""))
                 if not sub:
                     host = urlparse(p.url).netloc
