@@ -15,7 +15,9 @@ import hashlib
 import html
 import json
 import os
+import queue
 import re
+import threading
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -52,6 +54,130 @@ def fetch(url, method="GET", **kw):
             last = e
             time.sleep(2)
     raise last
+
+
+def diag(r):
+    """One-line description of an unexpected response, for the sources panel."""
+    ctype = (r.headers.get("content-type") or "?").split(";")[0]
+    head = WS_RE.sub(" ", TAG_RE.sub(" ", r.text[:600])).strip()[:90]
+    return f"HTTP {r.status_code} {ctype} from {r.url[:80]}: {head!r}"
+
+
+BLOCK_MARKERS = re.compile(r"just a moment|cf-chl|challenge-platform|enable javascript and cookies|"
+                           r"access denied|attention required|captcha|are you a robot|request unsuccessful", re.I)
+
+
+class Renderer:
+    """Headless Chromium for pages that refuse plain requests or build their job lists with JavaScript.
+
+    Playwright's sync API must stay on the thread that started it, so a few worker threads
+    each own a browser and serve requests from a shared queue.
+    """
+
+    def __init__(self, workers=3):
+        self.q = queue.Queue()
+        self.workers = workers
+        self.started = False
+        self.available = None
+        self.lock = threading.Lock()
+        self.count = 0
+
+    def _start(self):
+        with self.lock:
+            if self.started:
+                return
+            self.started = True
+            try:
+                import playwright.sync_api  # noqa: F401
+                self.available = True
+            except ImportError:
+                self.available = False
+                log("Playwright not installed: rendering fallback disabled")
+                return
+            for _ in range(self.workers):
+                threading.Thread(target=self._worker, daemon=True).start()
+
+    def _worker(self):
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            kw = {"executable_path": os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
+            browser = p.chromium.launch(**kw)
+            ctx = browser.new_context(locale="en-GB", viewport={"width": 1280, "height": 1600},
+                                      user_agent=UA.replace(" job-scanner", ""))
+            while True:
+                url, box, done = self.q.get()
+                page = None
+                try:
+                    page = ctx.new_page()
+                    resp = page.goto(url, wait_until="domcontentloaded", timeout=35000)
+                    try:
+                        page.wait_for_load_state("networkidle", timeout=10000)
+                    except Exception:  # noqa: BLE001
+                        pass
+                    page.wait_for_timeout(1500)
+                    html_parts = [page.content()]
+                    for fr in page.frames[1:]:  # embedded job boards live in iframes
+                        html_parts.append(f'<a href="{fr.url}">frame</a>')
+                        try:
+                            html_parts.append(fr.content())
+                        except Exception:  # noqa: BLE001
+                            pass
+                    box["result"] = (page.url, "\n".join(html_parts), resp.status if resp else 0)
+                except Exception as e:  # noqa: BLE001
+                    box["error"] = e
+                finally:
+                    if page:
+                        try:
+                            page.close()
+                        except Exception:  # noqa: BLE001
+                            pass
+                    done.set()
+
+    def get(self, url, timeout=70):
+        self._start()
+        if not self.available:
+            raise RuntimeError("renderer unavailable")
+        box, done = {}, threading.Event()
+        self.q.put((url, box, done))
+        if not done.wait(timeout):
+            raise RuntimeError("render timed out")
+        if "error" in box:
+            raise RuntimeError(f"render failed: {str(box['error'])[:80]}")
+        with self.lock:
+            self.count += 1
+        return box["result"]
+
+
+RENDER = Renderer()
+
+
+class Page:
+    def __init__(self, url, text, status, via):
+        self.url, self.text, self.status_code, self.via = url, text, status, via
+
+
+def get_page(url, render_if_thin=False):
+    """GET a page; fall back to the headless browser if blocked, failing, or (optionally) empty."""
+    why = None
+    try:
+        r = fetch(url)
+        if r.status_code < 400 and not (r.status_code == 200 and len(r.text) < 3000 and BLOCK_MARKERS.search(r.text)):
+            if not (render_if_thin and len(HREF.findall(r.text)) < 15):
+                return Page(r.url, r.text, r.status_code, "http")
+            why = "thin"
+        else:
+            why = diag(r)
+    except requests.RequestException as e:
+        why = str(e)[:100]
+    try:
+        final, text, status = RENDER.get(url)
+        if status and status >= 400 and len(text) < 5000:
+            raise RuntimeError(f"browser got HTTP {status}")
+        return Page(final, text, status or 200, "browser")
+    except Exception as e:  # noqa: BLE001
+        if why == "thin":
+            return Page(r.url, r.text, r.status_code, "http")
+        raise RuntimeError(f"{why}; {e}") from None
 
 
 # --------------------------------------------------------------------------- helpers
@@ -286,64 +412,125 @@ def detect_ats(text):
 # --------------------------------------------------------------------------- careers page discovery
 
 CAREER_LINK = re.compile(r"career|/jobs?\b|/jobs?/|vacanc|work-with-us|work-for-us|join-us|join-our|"
-                         r"opportunit|employment|recruit|work-at|working-at|trabaja|empleo", re.I)
+                         r"opportunit|employment|recruit|work-at|working-at|trabaja|empleo|convocatoria|"
+                         r"open-positions|current-openings|internship|fellowship", re.I)
 HREF = re.compile(r"<a\b[^>]*?href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", re.I | re.S)
-# a role noun must appear in the link text ...
+HEADING = re.compile(r"<h[1-6][^>]*>(.*?)</h[1-6]>", re.I | re.S)
+# a role noun must appear in the job title ...
 JOBISH = re.compile(r"\b(analyst|researcher|fellow|fellowship|associate|assistant|officer|coordinator|"
                     r"manager|director|intern|internship|editor|adviser|advisor|consultant|economist|"
-                    r"specialist|scholar)s?\b", re.I)
+                    r"specialist|scholar|investigador|investigadora|analista|pasante|pasantía|"
+                    r"coordinador|coordinadora|asistente|consultor|consultora)s?\b", re.I)
 # ... and the link must point at something that looks like a posting, not a menu page
 JOBPATH = re.compile(r"job|vacanc|career|position|opening|apply|recruit|fellowship|internship|"
-                     r"call-for|convocatoria|empleo|trabaja|/role|hiring", re.I)
-NOT_JOB = re.compile(r"\b(cookie|privacy|policy\b|newsletter|subscribe|login|sign in|news|event|podcast|"
-                     r"publication|report|commentary|donate|contact|about|our people|staff|team|"
-                     r"read more|learn more|view all|see all|apply now)\b", re.I)
+                     r"call-for|convocatoria|empleo|trabaja|/role|hiring|opportunit", re.I)
+# hosts of jobs systems that careers pages link out to
+JOB_HOSTS = re.compile(r"(^|\.)(jobs|careers?|recruit\w*|apply|hire|talent)\.|myworkdayjobs|workable|greenhouse|"
+                       r"lever\.co|ashbyhq|smartrecruiters|pinpointhq|bamboohr|personio|recruitee|teamtailor|"
+                       r"icims|jobvite|paylocity|workforcenow\.adp|ultipro|ukg|applytojob|breezy\.hr|hibob|"
+                       r"rippling|peopleforce|jobtrain|eploy|tribepad|ciphr|oraclecloud|successfactors|taleo|"
+                       r"dayforcehcm|paycom|applicantpro|hireology|jobscore|careers-page|manatal|zohorecruit|"
+                       r"freshteam|homerun|join\.com|comeet|candidatemanager|webitrent|networxrecruitment|"
+                       r"pageuppeople|cezanneondemand|hrmdirect|recruiterbox|jobylon|softgarden", re.I)
+NAV_TITLE = re.compile(r"^(privacy|cookie|terms|newsletter|subscribe|log ?in|sign (in|up)|contact|donate|"
+                       r"read more|learn more|more|view|view all|see all|apply|apply now|apply here|careers?|"
+                       r"jobs|vacancies|current vacancies|work with us|join us|our people|our team|meet the team|"
+                       r"about|home|back)\b", re.I)
+GENERIC_TEXT = re.compile(r"^(read more|learn more|more|view|view job|view role|view vacancy|details|"
+                          r"find out more|apply|apply now|see more|more info|\s*)$", re.I)
 
 
 def find_careers_pages(emp):
     if emp.get("careers"):
         return [emp["careers"]]
     domain = emp["domain"]
-    home = None
+    home, errors = None, []
     for u in (f"https://www.{domain}", f"https://{domain}"):
         try:
-            r = fetch(u)
-            if r.status_code < 400:
-                home = r
-                break
-        except requests.RequestException:
-            continue
+            home = get_page(u)
+            break
+        except Exception as e:  # noqa: BLE001
+            errors.append(str(e)[:160])
     if home is None:
-        raise RuntimeError("home page unreachable")
+        raise RuntimeError("home page unreachable: " + errors[0])
     cands = []
-    for href, _text in HREF.findall(home.text):
+    for href, text in HREF.findall(home.text):
         u = urljoin(home.url, href.strip())
-        if u.startswith("http") and CAREER_LINK.search(u) and u not in cands:
+        if (u.startswith("http") and CAREER_LINK.search(u + " " + clean(text)) and u not in cands
+                and not re.search(r"/(news|blog|publications?|articles?|events?|commentary|analysis)/", u)):
             cands.append(u)
     # the home page itself sometimes embeds the jobs board
-    return [home.url] + cands[:5]
+    return [home.url] + cands[:6]
+
+
+def slug_title(url):
+    segs = [x for x in urlparse(url).path.split("/") if x]
+    if not segs:
+        return ""
+    seg = re.sub(r"\.(html?|aspx?|php)$", "", segs[-1])
+    if re.fullmatch(r"[\d_-]+|[a-f0-9]{8,}", seg) and len(segs) > 1:
+        seg = segs[-2]
+    seg = re.sub(r"[-_]+", " ", seg)
+    seg = re.sub(r"\b\d{3,}\b", "", seg).strip()
+    return seg[:1].upper() + seg[1:] if len(seg) > 5 else ""
+
+
+def link_title(inner, url):
+    h = HEADING.search(inner)
+    title = clean(h.group(1)) if h else clean(inner)
+    if len(title) > 140:  # a whole card: keep its first sentence-like chunk
+        title = re.split(r"\s{2,}| \| | – | - (?=[A-Z][a-z]+ \d)|(?<=[a-z])\. ", title)[0][:140]
+    if GENERIC_TEXT.match(title) or not JOBISH.search(title):
+        st = slug_title(url)
+        if st and JOBISH.search(st):
+            return st
+    return title
 
 
 def careers_page_links(page_url, text, org, cat):
     """Fallback: job-like links on a careers page."""
     out, seen = [], set()
     host = urlparse(page_url).netloc
+    base = host.split(".", 1)[-1] if host.count(".") >= 2 else host
     for href, inner in HREF.findall(text):
-        title = clean(inner)
-        if not (6 <= len(title) <= 140) or not JOBISH.search(title) or NOT_JOB.search(title):
-            continue
-        u = urljoin(page_url, href.strip())
+        u = urljoin(page_url, html.unescape(href.strip()))
         if not u.startswith("http") or u in seen or u.rstrip("/") == page_url.rstrip("/"):
             continue
+        title = link_title(inner, u)
+        if not (6 <= len(title) <= 140) or not JOBISH.search(title) or NAV_TITLE.match(title) \
+                or re.search(r"privacy policy|cookie policy", title, re.I):
+            continue
+        uhost = urlparse(u).netloc
+        same_site = uhost.endswith(base)
+        on_job_host = bool(JOB_HOSTS.search(uhost))
+        if not same_site and not on_job_host:
+            continue
+        if not on_job_host and not JOBPATH.search(urlparse(u).path + "?" + urlparse(u).query):
+            continue
         seen.add(u)
-        same_site = urlparse(u).netloc.endswith(host.split(".", 1)[-1])
-        is_ats = any(p.search(u) for _, p in ATS_PATTERNS)
-        if not same_site and not is_ats:
-            continue
-        if not is_ats and not JOBPATH.search(urlparse(u).path + "?" + urlparse(u).query):
-            continue
         out.append(job(title, u, org, "", f"{org} (careers page)", None, None, "", cat))
+        if len(out) >= 60:
+            break
     return out
+
+
+def hub_links(page_url, text):
+    """Links from a careers page to a jobs listing elsewhere (another subpage or an external jobs system)."""
+    out = []
+    host = urlparse(page_url).netloc
+    for href, inner in HREF.findall(text):
+        u = urljoin(page_url, html.unescape(href.strip()))
+        t = clean(inner).lower()
+        if not u.startswith("http") or u.rstrip("/") == page_url.rstrip("/") or u in out:
+            continue
+        uhost = urlparse(u).netloc
+        external_jobs = JOB_HOSTS.search(uhost) and uhost != host
+        listing = re.search(r"vacanc|open (positions|roles)|current (openings|opportunities)|job openings|"
+                            r"see (all )?(our )?(jobs|roles|openings)|view (all )?(jobs|roles|vacancies|openings)|"
+                            r"search jobs|browse jobs|opportunities", t)
+        if external_jobs or (listing and uhost.endswith(host.split(".", 1)[-1])):
+            out.append(u)
+    return out[:3]
 
 
 def scan_employer(emp, cat, cache, queries):
@@ -363,19 +550,41 @@ def scan_employer(emp, cat, cache, queries):
             tried.append(f"{kind}:{ident} failed ({str(e)[:80]})")
 
     pages = find_careers_pages(emp)
-    fallback, detected = [], []
-    for p in pages:
+    fallback, detected, visited, hubs, via = [], [], set(), [], set()
+
+    def visit(p, is_home=False):
+        if p in visited or len(visited) >= 10:
+            return
+        visited.add(p)
         try:
-            r = fetch(p)
-        except requests.RequestException:
-            continue
-        if r.status_code >= 400:
-            continue
+            r = get_page(p, render_if_thin=not is_home)
+        except Exception:  # noqa: BLE001
+            return
+        via.add(r.via)
         for kind, ident in detect_ats(r.text + " " + r.url):
             if (kind, ident) not in detected:
                 detected.append((kind, ident))
-        if p != pages[0] or emp.get("careers"):
-            fallback += careers_page_links(r.url, r.text, org, cat)
+        if not is_home:
+            found = careers_page_links(r.url, r.text, org, cat)
+            if not found and r.via == "http":  # job list may be built by JavaScript
+                try:
+                    final, text, _ = RENDER.get(r.url)
+                    via.add("browser")
+                    found = careers_page_links(final, text, org, cat)
+                    for kind, ident in detect_ats(text + " " + final):
+                        if (kind, ident) not in detected:
+                            detected.append((kind, ident))
+                    hubs.extend(h for h in hub_links(final, text) if h not in hubs)
+                except Exception:  # noqa: BLE001
+                    pass
+            fallback.extend(found)
+            hubs.extend(h for h in hub_links(r.url, r.text) if h not in hubs)
+
+    for i, p in enumerate(pages):
+        visit(p, is_home=(i == 0 and not emp.get("careers")))
+    if not detected and not fallback:
+        for h in hubs[:3]:
+            visit(h)
     for kind, ident in detected[:3]:
         try:
             fn = ATS_FETCHERS[kind]
@@ -383,8 +592,11 @@ def scan_employer(emp, cat, cache, queries):
             return jobs, f"{kind}:{ident} (detected)", {"ats": [[kind, ident]], "checked": today_iso()}
         except Exception as e:  # noqa: BLE001
             tried.append(f"{kind}:{ident} failed ({str(e)[:80]})")
-    note = "careers page links" + (f"; {'; '.join(tried)}" if tried else "")
-    return fallback, note, {"ats": [], "checked": today_iso(), "pages": pages[:3]}
+    uniq = list({j["url"]: j for j in fallback}.values())
+    note = "careers page links" + (" (browser)" if "browser" in via else "") + (f"; {'; '.join(tried)}" if tried else "")
+    if not uniq:
+        note += f"; nothing job-like on {len(visited)} page(s): " + ", ".join(sorted(visited))[:200]
+    return uniq, note, {"ats": [], "checked": today_iso(), "pages": sorted(visited)[:6]}
 
 
 # --------------------------------------------------------------------------- feeds and APIs
@@ -417,23 +629,67 @@ def parse_feed(content, name, cat):
     return out
 
 
-def scan_feed(feed, queries):
-    urls = [feed["url"]] if feed.get("once") else [feed["url"].replace("{q}", quote_plus(q)) for q in queries]
-    out, errors = [], []
-    for u in urls:
-        try:
-            r = fetch(u, headers={"Accept": "application/rss+xml, application/xml, text/xml"})
-            r.raise_for_status()
-            out += parse_feed(r.content, feed["name"], feed.get("category"))
-        except Exception as e:  # noqa: BLE001
-            errors.append(str(e)[:100])
-    if errors and not out:
-        raise RuntimeError(errors[0])
+def listing_links(page_url, text, pattern, name, cat):
+    """Job links on a job board's search-results page (used when it has no working RSS feed)."""
+    out, seen = [], set()
+    rx = re.compile(pattern)
+    for m in HREF.finditer(text):
+        href, inner = m.group(1), m.group(2)
+        u = urljoin(page_url, html.unescape(href.strip()))
+        if u in seen or not rx.search(u):
+            continue
+        title = link_title(inner, u)
+        if len(title) < 6 or GENERIC_TEXT.match(title):
+            continue
+        seen.add(u)
+        tail = text[m.end(): m.end() + 2500]
+        def meta(key):
+            mm = re.search(r'(?:class="[^"]*' + key + r'[^"]*"[^>]*>)\s*(?:<[^>]+>\s*)*([^<]{2,120})', tail, re.I)
+            return clean(mm.group(1)) if mm else ""
+        org = meta("recruiter") or meta("employer") or meta("company") or meta("organi")
+        loc = meta("location")
+        out.append(job(title, u, org, loc, name, None, None, "", cat))
     return out
 
 
+def scan_feed(feed, queries):
+    qs = [None] if feed.get("once") else list(queries)
+    out, errors, how = [], [], set()
+    for q in qs:
+        sub = []
+        if feed.get("url"):
+            u = feed["url"].replace("{q}", quote_plus(q or ""))
+            try:
+                r = fetch(u, headers={"Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
+                if r.status_code >= 400 or not r.text.lstrip().startswith(("<?xml", "<rss", "<feed")):
+                    raise RuntimeError("RSS: " + diag(r))
+                sub = parse_feed(r.content, feed["name"], feed.get("category"))
+                how.add("rss")
+            except Exception as e:  # noqa: BLE001
+                errors.append(str(e)[:220])
+        if not sub and feed.get("html"):
+            if q is not None and q not in queries[: feed.get("html_queries", 8)]:
+                continue
+            u = feed["html"].replace("{q}", quote_plus(q or ""))
+            try:
+                p = get_page(u)
+                sub = listing_links(p.url, p.text, feed["link"], feed["name"], feed.get("category"))
+                how.add("listing page" + (" (browser)" if p.via == "browser" else ""))
+                if not sub:
+                    errors.append(f"listing page had no links matching {feed['link']}: {p.url[:80]} "
+                                  f"{WS_RE.sub(' ', TAG_RE.sub(' ', p.text[:3000]))[:120]!r}")
+            except Exception as e:  # noqa: BLE001
+                errors.append("listing: " + str(e)[:220])
+        out += sub
+    if not out:
+        raise RuntimeError(" | ".join(dict.fromkeys(errors))[:400] or "no results")
+    return out, " + ".join(sorted(how))
+
+
 def scan_reliefweb(queries):
-    appname = os.environ.get("RELIEFWEB_APPNAME") or "personal-job-scanner"
+    appname = os.environ.get("RELIEFWEB_APPNAME")
+    if not appname:
+        return None  # ReliefWeb's API needs an approved appname; the RSS feed in config.yaml works without one
     q = " OR ".join(f'"{x}"' for x in queries)
     payload = {
         "query": {"value": q, "operator": "OR"},
@@ -612,10 +868,10 @@ def main():
 
     tasks = []  # (name, kind, employer_cat, callable)
     for f in cfg.get("feeds", []):
-        tasks.append((f["name"], "feed", None, lambda f=f: (scan_feed(f, queries), "rss")))
+        tasks.append((f["name"], "feed", None, lambda f=f: scan_feed(f, queries)))
     apis = cfg.get("apis", {})
     if apis.get("reliefweb"):
-        tasks.append(("ReliefWeb", "api", None, lambda: (scan_reliefweb(queries), "api")))
+        tasks.append(("ReliefWeb API", "api", None, lambda: (scan_reliefweb(queries), "api")))
     if apis.get("adzuna"):
         tasks.append(("Adzuna", "api", None, lambda: (scan_adzuna(queries, apis.get("adzuna_countries", ["gb"])), "api")))
     if apis.get("reed"):
@@ -638,7 +894,7 @@ def main():
         try:
             res, how = fn()
             if res is None:
-                return name, kind, ecat, None, {"status": "skipped", "note": "no API key configured"}
+                return name, kind, ecat, None, {"status": "skipped", "note": "no API key configured (optional)"}
             return name, kind, ecat, res, {"status": "ok", "note": how, "found": len(res),
                                             "secs": round(time.time() - started, 1)}
         except Exception as e:  # noqa: BLE001
@@ -708,6 +964,7 @@ def main():
               open(os.path.join(args.out, "sources.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(cache, open(cache_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     ok = sum(1 for s in sources if s["status"] == "ok")
+    log(f"pages rendered in the browser: {RENDER.count}")
     log(f"\n{len(out)} jobs kept ({meta['new_today']} new) from {ok}/{len(sources)} working sources")
 
 

@@ -17,7 +17,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -51,6 +51,7 @@ jobs:
           REED_API_KEY: ${{ secrets.REED_API_KEY }}
         run: |
           pip install -r jobs/scraper/requirements.txt
+          python -m playwright install --with-deps chromium
           python jobs/scraper/scan.py
 
       - name: Commit refreshed listings

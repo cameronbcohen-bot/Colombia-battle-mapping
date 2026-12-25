@@ -32,7 +32,7 @@
     <div class="row toggles">
       <div class="seg" role="tablist" aria-label="List">
         <button role="tab" data-view="all" class="on">All</button>
-        <button role="tab" data-view="saved">Saved <span id="nSaved"></span></button>
+        <button role="tab" data-view="fav">★ Favourites <span id="nFav"></span></button>
         <button role="tab" data-view="applied">Applied <span id="nApplied"></span></button>
         <button role="tab" data-view="hidden">Hidden <span id="nHidden"></span></button>
       </div>
@@ -42,6 +42,12 @@
     </div>
   </section>
 
+  <div class="favtools" id="favTools" hidden>
+    <span>Favourites are kept in this browser.</span>
+    <button id="favCsv">Download as spreadsheet (CSV)</button>
+    <button id="favBackup">Back up</button>
+    <label class="restore">Restore from backup<input type="file" id="favRestore" accept="application/json,.json" hidden></label>
+  </div>
   <p class="count" id="count"></p>
   <ol class="jobs" id="jobs"></ol>
   <div class="empty" id="empty" hidden></div>

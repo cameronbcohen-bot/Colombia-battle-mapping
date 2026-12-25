@@ -78,7 +78,19 @@ manual_boards: [{name: LinkedIn, url: "https://www.linkedin.com/jobs/search/?key
 """
 
 
+class NoRender:
+    count = 0
+
+    def get(self, url, timeout=0):
+        raise RuntimeError("renderer unavailable")
+
+
 class ScanTest(unittest.TestCase):
+    def setUp(self):
+        p = mock.patch.object(scan, "RENDER", NoRender())
+        p.start()
+        self.addCleanup(p.stop)
+
     def run_scan(self, out):
         cfgp = os.path.join(out, "c.yaml")
         open(cfgp, "w").write(CFG)
@@ -130,12 +142,67 @@ class ScanTest(unittest.TestCase):
             self.assertTrue(t2["Research Assistant, Americas Programme"].get("stale"))
             self.assertEqual(data2["new_today"], 0)
 
+    def test_careers_card_links_and_policy_titles(self):
+        page = """<a class="card" href="/vacancies/policy-analyst-on-energy-security/"><span>Read more</span></a>
+        <a href="/vacancies/events-and-communications-officer/"><h3>Events and Communications Officer</h3>
+        <p>Deadline 12 January 2027 Brussels, full time ...</p></a>
+        <a href="/privacy-policy">Privacy policy</a><a href="/news/analyst-says">Analyst says Europe must act</a>
+        <a href="https://acme.bamboohr.com/careers/12">Research Assistant, Latin America</a>
+        <a href="https://other-site.org/vacancies/officer">Officer at another site</a>"""
+        got = {j["title"]: j["url"] for j in scan.careers_page_links("https://www.epc.eu/vacancies/", page, "EPC", "thinktank")}
+        self.assertIn("Policy analyst on energy security", got)          # "Read more" card -> title from URL
+        self.assertIn("Events and Communications Officer", got)          # heading inside a card
+        self.assertIn("Research Assistant, Latin America", got)          # external jobs system
+        self.assertEqual(len(got), 3)
+
+    def test_listing_page(self):
+        page = """<li class="lister__item"><h3 class="lister__header"><a href="/job/1234/conflict-analyst/">
+        <span>Conflict Analyst</span></a></h3><ul><li class="lister__meta-item lister__meta-item--location">London</li>
+        <li class="lister__meta-item lister__meta-item--recruiter">Saferworld</li></ul></li>
+        <a href="/jobs/?page=2">Next</a>"""
+        got = scan.listing_links("https://jobs.theguardian.com/jobs/?keywords=x", page,
+                                 r"jobs\.theguardian\.com/job/\d+", "Guardian Jobs", "policy")
+        self.assertEqual(len(got), 1)
+        self.assertEqual((got[0]["title"], got[0]["org"], got[0]["location"]), ("Conflict Analyst", "Saferworld", "London"))
+
+    def test_feed_falls_back_to_listing(self):
+        def f(url, method="GET", **kw):
+            if "jobsrss" in url:
+                return Resp("<html>blocked</html>")
+            return Resp('<a href="https://jobs.theguardian.com/job/9/x/">Research Assistant</a>', url=url)
+        feed = {"name": "Guardian Jobs", "url": "https://jobs.theguardian.com/jobsrss/?keywords={q}",
+                "html": "https://jobs.theguardian.com/jobs/?keywords={q}", "link": r"theguardian\.com/job/\d+"}
+        with mock.patch.object(scan, "fetch", f):
+            jobs, how = scan.scan_feed(feed, ["conflict"])
+        self.assertEqual(jobs[0]["title"], "Research Assistant")
+        self.assertEqual(how, "listing page")
+
     def test_detect_ats(self):
         found = scan.detect_ats('x https://kroll.wd1.myworkdayjobs.com/en-US/External/job/1 '
                                 'https://jobs.lever.co/acme/123 https://apply.workable.com/sibylline/')
         self.assertIn(("workday", "kroll.wd1/External"), found)
         self.assertIn(("lever", "acme"), found)
         self.assertIn(("workable", "sibylline"), found)
+
+
+@unittest.skipUnless(os.environ.get("TEST_BROWSER"), "set TEST_BROWSER=1 to test the headless browser")
+class BrowserTest(unittest.TestCase):
+    def test_javascript_job_list(self):
+        import http.server, threading
+        d = tempfile.mkdtemp()
+        open(os.path.join(d, "careers.html"), "w").write("""<html><body><div id=x></div><script>
+          document.getElementById('x').innerHTML = '<a href="/careers/jobs/research-analyst-americas">Research Analyst, Americas</a>';
+        </script></body></html>""")
+        h = lambda *a, **k: http.server.SimpleHTTPRequestHandler(*a, directory=d, **k)
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), h)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        url = f"http://127.0.0.1:{srv.server_address[1]}/careers.html"
+        with mock.patch.dict(os.environ, {"NO_PROXY": "127.0.0.1"}):
+            page = scan.get_page(url, render_if_thin=True)
+        self.assertEqual(page.via, "browser")
+        jobs = scan.careers_page_links(page.url, page.text, "Org", "thinktank")
+        self.assertEqual([j["title"] for j in jobs], ["Research Analyst, Americas"])
+        srv.shutdown()
 
 
 if __name__ == "__main__":

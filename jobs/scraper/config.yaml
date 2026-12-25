@@ -100,28 +100,68 @@ queries:
   - due diligence researcher
 
 feeds:
-  # Madgex job boards publish RSS at /jobsrss/?keywords=...  ({q} is replaced by each query)
+  # Each board is tried as an RSS feed (url) first. If that fails, its search-results page (html)
+  # is read and links whose address matches "link" are taken as job postings.
+  # {q} is replaced by each query; "once: true" boards are read a single time;
+  # html_queries limits how many queries are sent to a results page (default 8).
   - name: Guardian Jobs
     url: https://jobs.theguardian.com/jobsrss/?keywords={q}
+    html: https://jobs.theguardian.com/jobs/?keywords={q}
+    link: 'jobs\.theguardian\.com/job/\d+'
     category: policy
   - name: Economist Jobs
     url: https://jobs.economist.com/jobsrss/?keywords={q}
+    html: https://jobs.economist.com/jobs/?keywords={q}
+    link: 'jobs\.economist\.com/job/\d+'
     category: risk
-  - name: Politico Jobs
-    url: https://jobs.politico.com/jobsrss/?keywords={q}
-    category: policy
-  - name: Foreign Policy Jobs
-    url: https://jobs.foreignpolicy.com/jobsrss/?keywords={q}
+  - name: Times Higher Education Jobs
+    url: https://www.timeshighereducation.com/unijobs/jobsrss/?keywords={q}
+    html: https://www.timeshighereducation.com/unijobs/listings/?keywords={q}
+    link: '/unijobs/listing/\d+'
     category: thinktank
-  - name: New Statesman Jobs
-    url: https://jobs.newstatesman.com/jobsrss/?keywords={q}
-    category: policy
   - name: jobs.ac.uk
-    url: https://www.jobs.ac.uk/search/?keywords={q}&format=rss
+    html: https://www.jobs.ac.uk/search/?keywords={q}
+    link: 'jobs\.ac\.uk/job/[A-Z0-9]+'
     category: thinktank
-  - name: UNjobs (political affairs)
-    url: https://unjobs.org/themes/political-affairs/rss
+  - name: ReliefWeb
+    url: https://reliefweb.int/jobs/rss.xml?search={q}
+    html: https://reliefweb.int/jobs?search={q}
+    link: 'reliefweb\.int/job/\d+'
     category: intl
+  - name: UNjobs (political affairs)
+    html: https://unjobs.org/themes/political-affairs
+    link: 'unjobs\.org/vacancies/\d+'
+    category: intl
+    once: true
+  - name: UNjobs (peace & security)
+    html: https://unjobs.org/themes/peace-and-security
+    link: 'unjobs\.org/vacancies/\d+'
+    category: conflict
+    once: true
+  - name: Impactpool
+    html: https://www.impactpool.org/search?q={q}
+    link: 'impactpool\.org/jobs/\d+'
+    category: intl
+    html_queries: 6
+  - name: EuroBrussels
+    html: https://www.eurobrussels.com/job_search?keywords={q}
+    link: 'eurobrussels\.com/job_display/\d+'
+    category: policy
+    html_queries: 6
+  - name: Idealist
+    html: https://www.idealist.org/en/jobs?q={q}
+    link: 'idealist\.org/en/(?:nonprofit-)?job/'
+    category: intl
+    html_queries: 6
+  - name: CharityJob
+    html: https://www.charityjob.co.uk/jobs?keywords={q}
+    link: 'charityjob\.co\.uk/jobs/[^/?#]+/[^/?#]+/\d+'
+    category: policy
+    html_queries: 6
+  - name: On Think Tanks jobs
+    html: https://onthinktanks.org/jobs/
+    link: 'onthinktanks\.org/jobs?/[a-z0-9-]{12,}'
+    category: thinktank
     once: true
   - name: W4MP Jobs
     url: https://www.w4mpjobs.org/rss.aspx
@@ -129,7 +169,7 @@ feeds:
     once: true
 
 apis:
-  reliefweb: true        # UN/NGO jobs via the ReliefWeb API. Set the RELIEFWEB_APPNAME secret if the default appname is refused.
+  reliefweb: true        # ReliefWeb API, only used if a RELIEFWEB_APPNAME secret is set (the ReliefWeb feed above needs none)
   adzuna: true           # needs ADZUNA_APP_ID and ADZUNA_APP_KEY secrets (free at developer.adzuna.com); skipped otherwise
   adzuna_countries: [gb, us]
   reed: true             # needs REED_API_KEY secret (free at reed.co.uk/developers); skipped otherwise
