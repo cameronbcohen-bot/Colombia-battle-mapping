@@ -645,19 +645,24 @@ def parse_feed(content, name, cat):
     for it in root.iter("item"):
         title = it.findtext("title") or ""
         desc = it.findtext("description") or ""
-        org, loc = "", ""
-        # Madgex feeds put "Employer: X" / "Location: Y" style text in the description
-        m = re.search(r"(?:Recruiter|Employer|Organi[sz]ation)\s*:\s*([^<\n|]+)", clean(desc))
+        org, loc, deadline = "", "", None
+        text = clean(desc)
+        # job-board feeds put "Organization: X  Closing date: Y  Location: Z" style text in the description
+        stop = r"(?=\s+(?:Closing date|Posting date|Country|Countries|City|Location|Salary|Source|Recruiter|Employer|Organi[sz]ation)\s*:|\.\s|$)"
+        m = re.search(r"(?:Recruiter|Employer|Organi[sz]ation|Source)\s*:\s*([^<\n|]+?)" + stop, text)
         if m:
-            org = m.group(1).strip()
-        m = re.search(r"Location\s*:\s*([^<\n|]+?)(?:\s+(?:Salary|Closing|Recruiter|Employer)\b|$)", clean(desc))
+            org = m.group(1).strip()[:100]
+        m = re.search(r"(?:Location|Country|Countries|City)\s*:\s*([^<\n|]+?)" + stop, text)
         if m:
-            loc = m.group(1).strip()
+            loc = m.group(1).strip()[:80]
+        m = re.search(r"Closing date\s*:\s*(\d{1,2} [A-Za-z]{3,9} \d{4})", text)
+        if m:
+            deadline = m.group(1)
         if not org and ":" in title and name.startswith(("Guardian", "Economist", "Politico", "Foreign", "New St")):
             head, tail = title.split(":", 1)
             org, title = head.strip(), tail.strip()
         link = (it.findtext("link") or "").strip()
-        out.append(job(title, link, org or name, loc, name, it.findtext("pubDate"), None, desc, cat))
+        out.append(job(title, link, org or name, loc, name, it.findtext("pubDate"), deadline, desc, cat))
     for e in root.findall("a:entry", ns):
         link_el = e.find("a:link", ns)
         out.append(job(e.findtext("a:title", "", ns), link_el.get("href") if link_el is not None else "",

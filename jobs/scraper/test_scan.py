@@ -184,6 +184,13 @@ class ScanTest(unittest.TestCase):
             jobs, how = scan.scan_feed({"name": "W4MP Jobs", "url": "https://www.w4mpjobs.org/rss.aspx", "once": True}, ["x"])
         self.assertEqual((jobs[0]["title"], how), ("Policy Analyst", "rss"))
 
+    def test_reliefweb_style_description(self):
+        rss = """<?xml version='1.0'?><rss><channel><item><title>Conflict Analyst</title>
+        <link>https://reliefweb.int/job/1</link><description>&lt;p&gt;Organization: Oxfam Closing date: 3 Jan 2027
+        Country: Colombia. We are looking for...&lt;/p&gt;</description></item></channel></rss>"""
+        j = scan.parse_feed(rss.encode(), "ReliefWeb", "intl")[0]
+        self.assertEqual((j["org"], j["location"], j["deadline"]), ("Oxfam", "Colombia", "2027-01-03"))
+
     def test_detect_ats(self):
         found = scan.detect_ats('x https://kroll.wd1.myworkdayjobs.com/en-US/External/job/1 '
                                 'https://jobs.lever.co/acme/123 https://apply.workable.com/sibylline/')
