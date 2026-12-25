@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T09:48+00:00",
+ "updated": "2026-12-25T17:59+00:00",
  "timezone": "Europe/London",
- "count": 109,
- "new_today": 0,
+ "count": 313,
+ "new_today": 204,
  "categories": {
   "risk": "Political risk & intelligence",
   "thinktank": "Think tanks & research",
@@ -82,6 +82,28 @@
  ],
  "jobs": [
   {
+   "title": "Crisis, Conflict and Arms Division Intern",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002",
+   "org": "Human Rights Watch",
+   "location": "London, England, United Kingdom",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 38,
+   "tags": [
+    "conflict",
+    "crisis",
+    "spanish"
+   ],
+   "id": "8ba0d144c86a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "INTERNSHIP OPENING Crisis, Conflict and Arms Division London Office Spring 2027 Application Deadline: 31 December 2026 Internship Description: The Crisis, Conflict and Arms Division of Human Rights Watch (“HRW”) is seeking an intern to join its Arms Program for the spring of 2027 in-person at HRW’s London office. The…"
+  },
+  {
    "title": "Associate Consultant - Intelligence & Investigations",
    "url": "https://apply.workable.com/j/87671682C1",
    "apply_url": "https://apply.workable.com/j/87671682C1/apply",
@@ -106,6 +128,55 @@
    "snippet": "Job Purpose: Provide specialist desktop research and analysis of public record information in North America (Including Canada, United States, Mexico), Central America and the Caribbean, in support of the Intelligence and Investigations department. Primary responsibility is to conduct in-depth public records research…"
   },
   {
+   "title": "Associate Threat Intelligence Analyst",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002",
+   "org": "Recorded Future",
+   "location": "London, UK",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 33,
+   "tags": [
+    "intelligence analyst",
+    "associate",
+    "security",
+    "open-source",
+    "osint"
+   ],
+   "id": "05ed87944993",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Associate Threat Intelligence Analyst: New and Emerging Threats (NETs), Insikt Group, Recorded Future London, UK This Role: As an Associate Threat Intelligence…"
+  },
+  {
+   "title": "CPS Professional for Conflict Transfomation and Community Peacebuilding (f/m/x) in Mexico",
+   "url": "https://reliefweb.int/job/4243035/cps-professional-conflict-transfomation-and-community-peacebuilding-fmx-mexico",
+   "apply_url": "https://reliefweb.int/job/4243035/cps-professional-conflict-transfomation-and-community-peacebuilding-fmx-mexico",
+   "org": "Dienste in Übersee Closing date: 16 Jan 2027 Background and Partner Organisation The Civil Peace Service (CPS) is a…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "ReliefWeb",
+   "score": 32,
+   "tags": [
+    "peacebuilding",
+    "conflict",
+    "mexico",
+    "colombia",
+    "spanish",
+    "security"
+   ],
+   "id": "4b5e93260a8b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Mexico Organization: Dienste in Übersee Closing date: 16 Jan 2027 Background and Partner Organisation The Civil Peace Service (CPS) is a programme for the prevention of violence and the promotion of peace in crisis and conflict regions. As a seconded professional with the CPS, you will be committed to partner…"
+  },
+  {
    "title": "Intern- Operational Security",
    "url": "https://apply.workable.com/j/2DC7035FBB",
    "apply_url": "https://apply.workable.com/j/2DC7035FBB/apply",
@@ -127,6 +198,29 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "We are seeking a highly motivated and proactive intern to join Control Risks' Operational Security practice in the Andean Region. The successful candidate will work alongside an experienced team of security professionals, gaining practical exposure to the delivery of security solutions that help clients manage risks…"
+  },
+  {
+   "title": "Research Assistant, China",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8984044002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8984044002",
+   "org": "Human Rights Watch",
+   "location": "Berlin, Berlin, Germany; Brussels, Belgium; London, England, United Kingdom; Multiple Locations Considered; New York,…",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 32,
+   "tags": [
+    "research assistant",
+    "security",
+    "international relations",
+    "open-source"
+   ],
+   "id": "3452e286b47b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "FULL-TIME FIXED-TERM JOB VACANCY Research Assistant, China Asia Division Multiple Office Locations Considered Application Deadline: 3 January 2027 Human Rights Watch (HRW) is seeking a Research Assistant to support its work on China within the Asia Division. The role will primarily focus on conducting open-sourced…"
   },
   {
    "title": "Researcher, Third-Party Due Diligence",
@@ -200,6 +294,30 @@
    "snippet": "The successful candidate will serve as an embedded Geopolitical Intelligence Analyst, supporting a global intelligence function at a major software company headquartered in the United States. They will be part of a dedicated team focused on geopolitical and strategic risks, while supporting the broader intelligence…"
   },
   {
+   "title": "Executive Intelligence Advisor (London)",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8981344002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8981344002",
+   "org": "Recorded Future",
+   "location": "London, U.K",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-10",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 30,
+   "tags": [
+    "intelligence",
+    "advisor",
+    "geopolitical",
+    "security",
+    "open source"
+   ],
+   "id": "e9b88ea540d2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Insikt Group's Executive Intelligence team is looking for an analyst who can translate a wide breadth of information into compelling, executive-ready narratives…"
+  },
+  {
    "title": "Senior Analyst - Geopolitical and Country Risk",
    "url": "https://apply.workable.com/j/AB8F2A6081",
    "apply_url": "https://apply.workable.com/j/AB8F2A6081/apply",
@@ -223,6 +341,54 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Control Risks is looking for a Senior Analyst to join its North and Central America Geopolitical and Country Risk team. The successful candidate will be an integral part of a team of researchers and analysts delivering analysis on political, security, operational, ESG, integrity, and social risks across the region.…"
+  },
+  {
+   "title": "Associate Threat Intelligence Analyst (Global Response)",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997455002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997455002",
+   "org": "Recorded Future",
+   "location": "London, UK",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 29,
+   "tags": [
+    "intelligence analyst",
+    "associate",
+    "security",
+    "open-source",
+    "osint"
+   ],
+   "id": "627b70f371a0",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Associate Threat Intelligence Analyst: Global Response, Insikt Group, Recorded Future London, UK This role: You will help identify, validate, and report on…"
+  },
+  {
+   "title": "Research Associate / Analyst - Rwanda",
+   "url": "https://reliefweb.int/job/4241623/research-associate-analyst-rwanda",
+   "apply_url": "https://reliefweb.int/job/4241623/research-associate-analyst-rwanda",
+   "org": "Laterite Closing date: 31 Dec 2026 We’re hiring Research Associate / Analyst We are seeking a Research Associate with…",
+   "location": "Kigali, Rwanda. WHO WE ARE Laterite is a data, research and analytics firm specializing in complex development…",
+   "source": "ReliefWeb",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ReliefWeb",
+   "score": 29,
+   "tags": [
+    "research associate",
+    "analyst",
+    "quantitative",
+    "stata",
+    "python"
+   ],
+   "id": "d2fdab16fdbe",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Rwanda Organization: Laterite Closing date: 31 Dec 2026 We’re hiring Research Associate / Analyst We are seeking a Research Associate with at least three years of professional research experience to join our team and manage research projects. Candidates with at least one year but less than three years of…"
   },
   {
    "title": "Regional Intelligence Analyst",
@@ -270,6 +436,78 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Please note that this is a full-time internship requiring availability Monday to Friday, from 8:00 a.m. to 5:00 p.m. Candidates must be enrolled in an academic program where completing an internship is a mandatory graduation requirement, as the placement will require a formal internship agreement between the…"
+  },
+  {
+   "title": "Robert A. Belfer International Affairs Fellowship in European Security",
+   "url": "https://www.cfr.org/fellowships/robert-belfer-international-affairs-fellowship-european-security",
+   "apply_url": "https://www.cfr.org/fellowships/robert-belfer-international-affairs-fellowship-european-security",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 28,
+   "tags": [
+    "international affairs",
+    "security",
+    "fellowship"
+   ],
+   "id": "8f816d92028f",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Researcher, Crisis, Conflict, and Arms",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970031002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970031002",
+   "org": "Human Rights Watch",
+   "location": "New York, New York, United States; Washington, District of Columbia, United States",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 28,
+   "tags": [
+    "conflict",
+    "crisis",
+    "researcher",
+    "latin america",
+    "spanish",
+    "armed groups"
+   ],
+   "id": "aa6587373980",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "FULL-TIME JOB VACANCY SENIOR RESEARCHER Crisis, Conflict and Arms Division Location: Washington, DC or New York City Application Deadline: January 3, 2027 Human Rights Watch (“HRW”) is seeking candidates for the position of Senior Researcher within the Crisis, Conflict and Arms Division. The Senior Researcher should…"
+  },
+  {
+   "title": "Threat Intelligence Analyst",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997119002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997119002",
+   "org": "Recorded Future",
+   "location": "London, UK",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 28,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "conflict",
+    "terrorism",
+    "open-source",
+    "osint"
+   ],
+   "id": "790d1dd6bb97",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Threat Intelligence Analyst, Hybrid & Irregular Threats (HIT) Team London, UK This Role: Recorded Future’s Insikt Group is seeking a Threat Intelligence Analyst…"
   },
   {
    "title": "Investigations Analyst",
@@ -365,6 +603,27 @@
    "snippet": "Our team is looking to bring on an Intelligence Analyst to support a major technology client's Corporate Security team by helping triage and reacting to various alerts and investigations related to Discord’s global workforce and travel safety. This analyst will provide support in both the response to incidents as well…"
   },
   {
+   "title": "Junior Analyst, LATAM Healthcare Strategic Insights",
+   "url": "https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 25,
+   "tags": [
+    "latam",
+    "analyst"
+   ],
+   "id": "94ab07d54118",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Programme Assistant (m/f/d) - European Power",
    "url": "https://ecfr.jobs.personio.de/job/2942814",
    "apply_url": "https://ecfr.jobs.personio.de/job/2942814",
@@ -385,6 +644,115 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "The Programme Assistant provides cross-cutting support to all activities of ECFR’s Clean Competitiveness work within the European Power Programme, including its flagship “DARE*” project, a three-year initiative running until August 2028. Through this work, ECFR seeks to strengthen Europe's economic security,…"
+  },
+  {
+   "title": "Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens",
+   "url": "https://reliefweb.int/job/4242606/research-intersection-climate-change-conflict-and-hunger-africa-through-gender-lens",
+   "apply_url": "https://reliefweb.int/job/4242606/research-intersection-climate-change-conflict-and-hunger-africa-through-gender-lens",
+   "org": "Oxfam Closing date: 3 Jan 2027 Across Africa, climate change and conflict increasingly interact in ways that deepen…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "ReliefWeb",
+   "score": 25,
+   "tags": [
+    "conflict",
+    "research",
+    "security",
+    "political economy"
+   ],
+   "id": "7e4d98c97599",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Organization: Oxfam Closing date: 3 Jan 2027 Across Africa, climate change and conflict increasingly interact in ways that deepen vulnerability, food insecurity and undermine resilience. Recurrent climate shocks such as droughts, floods, and changing rainfall patterns reduce agricultural productivity and livelihood…"
+  },
+  {
+   "title": "Education Specialist Colombia",
+   "url": "https://reliefweb.int/job/4243357/education-specialist-colombia",
+   "apply_url": "https://reliefweb.int/job/4243357/education-specialist-colombia",
+   "org": "Norwegian Refugee Council Closing date: 6 Jan 2027 All NRC employees are expected to work in accordance with the…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 24,
+   "tags": [
+    "colombia",
+    "spanish",
+    "conflict",
+    "armed conflict"
+   ],
+   "id": "cd693b672ca2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Colombia Organization: Norwegian Refugee Council Closing date: 6 Jan 2027 All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. What we are…"
+  },
+  {
+   "title": "Japan Foundation Research Assistant/Research Associate",
+   "url": "https://stimson.applicantpro.com/jobs/4315487",
+   "apply_url": "https://stimson.applicantpro.com/jobs/4315487",
+   "org": "Stimson Center",
+   "location": "",
+   "source": "Stimson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Stimson Center",
+   "score": 24,
+   "tags": [
+    "research associate",
+    "research assistant"
+   ],
+   "id": "c4aec612fa8d",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Assistant, Technology and Global Security Program",
+   "url": "https://stimson.applicantpro.com/jobs/4314645",
+   "apply_url": "https://stimson.applicantpro.com/jobs/4314645",
+   "org": "Stimson Center",
+   "location": "",
+   "source": "Stimson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Stimson Center",
+   "score": 24,
+   "tags": [
+    "research assistant",
+    "security"
+   ],
+   "id": "68f7cbb8f444",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Threat Intelligence Analyst (Vulnerability Analyst)",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002",
+   "org": "Recorded Future",
+   "location": "London, UK",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 24,
+   "tags": [
+    "intelligence analyst",
+    "security"
+   ],
+   "id": "fcd2fc029567",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Threat Intelligence Analyst (Vulnerability Analyst): New and Emerging Threats (NETs), Insikt Group, Recorded Future London, UK This Role: As a Threat…"
   },
   {
    "title": "Regional Threat Intelligence Specialist",
@@ -410,6 +778,30 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Control Risks is hiring a Regional Threat Intelligence Specialist to support a Fortune 50 technology client of ours. The Specialist will produce reports and other threat-related products for a major technology client. This role will support threat, vulnerability, and risk assessments, as well as some other analytical…"
+  },
+  {
+   "title": "Consortium Research Consultant",
+   "url": "https://reliefweb.int/job/4243209/consortium-research-consultant",
+   "apply_url": "https://reliefweb.int/job/4243209/consortium-research-consultant",
+   "org": "Trócaire Closing date: 6 Jan 2027 About Trócaire Trócaire is an international NGO. We work with local partners in the…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ReliefWeb",
+   "score": 22,
+   "tags": [
+    "research",
+    "consultant",
+    "latin america",
+    "conflict",
+    "security"
+   ],
+   "id": "78d464f48cc4",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Lebanon Organization: Trócaire Closing date: 6 Jan 2027 About Trócaire Trócaire is an international NGO. We work with local partners in the world’s most at-risk communities and with people in Ire-land to tackle the underlying causes of poverty and injustice and respond to the crises they create. Together we…"
   },
   {
    "title": "AI Policy Associate/AI Policy Researcher",
@@ -456,6 +848,199 @@
    "snippet": "Who We Are: Exiger is the AI partner for supply chain and procurement automation. Its centralized 1EXIGER.AI platform allows organizations to manage their entire operating network, from parts to suppliers, regulators, and customers, through an autonomous agentic workforce that learns, adapts, and augments with every…"
   },
   {
+   "title": "Chung Mong-Koo International Affairs Fellowship in the Republic of Korea",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship-republic-of-korea",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship-republic-of-korea",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "dc40989fa1a0",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant",
+   "url": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
+   "apply_url": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
+   "org": "Geneva Call Closing date: 8 Jan 2027 Duty Station: Kyiv, Ukraine Contract Type: Full-time (100%) Direct Report: MEAL…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 21,
+   "tags": [
+    "monitoring",
+    "conflict",
+    "armed groups",
+    "armed conflict",
+    "quantitative"
+   ],
+   "id": "c62143526f34",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Ukraine Organization: Geneva Call Closing date: 8 Jan 2027 Duty Station: Kyiv, Ukraine Contract Type: Full-time (100%) Direct Report: MEAL Coordinator Grade: Assistant Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto…"
+  },
+  {
+   "title": "International Affairs Fellowship",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "c976a982e545",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Affairs Fellowship in Canada",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship-canada",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship-canada",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "1ea8cb7bc9e7",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Affairs Fellowship in India",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship-india",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship-india",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "411b6d545f06",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Affairs Fellowship in Indonesia",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship-indonesia",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship-indonesia",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "8a996cfe0026",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Affairs Fellowship in Japan",
+   "url": "https://www.cfr.org/fellowships/international-affairs-fellowship-japan",
+   "apply_url": "https://www.cfr.org/fellowships/international-affairs-fellowship-japan",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "international affairs",
+    "fellowship"
+   ],
+   "id": "0a54a6faf286",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Project Assistant, Indo-Pacific Security Initiative",
+   "url": "https://www.atlanticcouncil.org/job-opportunity/project-assistant-indo-pacific-security-initiative/",
+   "apply_url": "https://www.atlanticcouncil.org/job-opportunity/project-assistant-indo-pacific-security-initiative/",
+   "org": "Atlantic Council",
+   "location": "",
+   "source": "Atlantic Council (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Atlantic Council",
+   "score": 21,
+   "tags": [
+    "security",
+    "project assistant"
+   ],
+   "id": "cc2a103d9aa2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Researcher, Australia",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8977418002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8977418002",
+   "org": "Human Rights Watch",
+   "location": "Sydney, New South Wales, Australia",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 21,
+   "tags": [
+    "researcher",
+    "security",
+    "international relations"
+   ],
+   "id": "1757d94a4fcd",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "FULL-TIME JOB VACANCY AUSTRALIA RESEARCHER Asia Division Sydney Office Application Deadline: 10 January 2027 The Asia Division of Human Rights Watch (HRW) is seeking applicants for the position of Australia Researcher to investigate, analyze, and advocate against human rights violations in Australia. The researcher…"
+  },
+  {
    "title": "Skillbridge - Risk Consultant, Control Risks ONE",
    "url": "https://apply.workable.com/j/F602DFBBA2",
    "apply_url": "https://apply.workable.com/j/F602DFBBA2/apply",
@@ -481,6 +1066,27 @@
    "snippet": "The DoW SkillBridge Program is a US-based program for retiring military members designed to provide professional training opportunities. The program duration is up to 180 days. The Skillbridge Risk Consultant will work 8-hour shifts, Monday through Friday. The Skillbridge Risk Consultant is responsible for providing…"
   },
   {
+   "title": "Stanton Nuclear Security Fellowship",
+   "url": "https://www.cfr.org/fellowships/stanton-nuclear-security-fellowship",
+   "apply_url": "https://www.cfr.org/fellowships/stanton-nuclear-security-fellowship",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 21,
+   "tags": [
+    "security",
+    "fellowship"
+   ],
+   "id": "b469205f48da",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Associate, Research & Delivery (Dutch)",
    "url": "https://www.exiger.com/careers/?gh_jid=6173723004",
    "apply_url": "https://www.exiger.com/careers/?gh_jid=6173723004",
@@ -501,6 +1107,28 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Who We Are: Exiger is the AI partner for supply chain and procurement automation. Its centralized 1EXIGER.AI platform allows organizations to manage their entire operating network, from parts to suppliers, regulators, and customers, through an autonomous agentic workforce that learns, adapts, and augments with every…"
+  },
+  {
+   "title": "Civil Society Capacity, Advocacy, and Peacebuilding Advisor",
+   "url": "https://reliefweb.int/job/4242992/civil-society-capacity-advocacy-and-peacebuilding-advisor",
+   "apply_url": "https://reliefweb.int/job/4242992/civil-society-capacity-advocacy-and-peacebuilding-advisor",
+   "org": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Closing date: 2 Jan 2027 Job description GIZ has…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "ReliefWeb",
+   "score": 20,
+   "tags": [
+    "peacebuilding",
+    "advisor",
+    "conflict"
+   ],
+   "id": "8cec067d7668",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Syrian Arab Republic Organization: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Closing date: 2 Jan 2027 Job description GIZ has been operating in Syria since 1976. It has thus established valuable contacts in civil society and garnered experience that is now crucial for supporting the…"
   },
   {
    "title": "Investigative Researcher, Cyber Threat Intelligence",
@@ -525,6 +1153,48 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "As the Investigative Researcher you will conduct desktop and online investigative research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting and support bespoke investigations. This role will primarily involve conducting threat actor and incident-focused research, contributing…"
+  },
+  {
+   "title": "Mission Analyst",
+   "url": "https://job-boards.greenhouse.io/babelstreet/jobs/8431144",
+   "apply_url": "https://job-boards.greenhouse.io/babelstreet/jobs/8431144",
+   "org": "Babel Street",
+   "location": "London, UK",
+   "source": "Babel Street (Greenhouse)",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Babel Street",
+   "score": 20,
+   "tags": [
+    "analyst",
+    "security"
+   ],
+   "id": "1501920d0a61",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Babel Street is the trusted technology partner for the world’s most advanced identity intelligence and risk operations. We deliver advanced AI and data analytics solutions providing unmatched, analysis-ready data regardless of language, proactive risk identification, 360-degree insights, high-speed automation, and…"
+  },
+  {
+   "title": "Policy Analyst on energy security and the clean energy transition",
+   "url": "https://www.epc.eu/vacancies/policy-analyst-on-energy-security-and-the-clean-energy-transition/",
+   "apply_url": "https://www.epc.eu/vacancies/policy-analyst-on-energy-security-and-the-clean-energy-transition/",
+   "org": "European Policy Centre",
+   "location": "",
+   "source": "European Policy Centre (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "European Policy Centre",
+   "score": 20,
+   "tags": [
+    "policy analyst",
+    "security"
+   ],
+   "id": "cbbbd49a6e8b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Researcher, Cyber Threat Intelligence",
@@ -552,6 +1222,29 @@
    "snippet": "As the Researcher you will conduct desktop research into cyber and online threats, to enrich our Cyber Threat Intelligence (CTI) reporting. This role will primarily involve contributing regular reporting for Control Risks’ clients that subscribe to our intelligence platform, as well as supporting on and eventually…"
   },
   {
+   "title": "Safety & Security Coordinator - Africa (National)",
+   "url": "https://reliefweb.int/job/4244257/safety-security-coordinator-africa-national",
+   "apply_url": "https://reliefweb.int/job/4244257/safety-security-coordinator-africa-national",
+   "org": "Geneva Call Closing date: 9 Jan 2027 Regional Safety & Security Coordinator Department: Operations – Safety & Security…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 20,
+   "tags": [
+    "security",
+    "conflict",
+    "armed groups",
+    "armed conflict"
+   ],
+   "id": "97d79791b469",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Senegal Organization: Geneva Call Closing date: 9 Jan 2027 Regional Safety & Security Coordinator Department: Operations – Safety & Security Duty Station: Dakar – Senegal Contract Type: Full-time (100%) Direct Report: Deputy Director of Operations (Africa) Grade: Coordinator Mission Geneva Call is a neutral…"
+  },
+  {
    "title": "Senior Analyst, Cyber Threat Intelligence",
    "url": "https://apply.workable.com/j/708996A567",
    "apply_url": "https://apply.workable.com/j/708996A567/apply",
@@ -574,6 +1267,73 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "The Senior Analyst will be embedded within the cyber threat intelligence function of a major UK financial services client in the long-term savings and pensions sector. The role delivers day-to-day tactical, operational and strategic intelligence to the client’s security, SOC, vulnerability management and senior…"
+  },
+  {
+   "title": "UN Women International Consultant – Governance, Peace and Security, Bangkok, Thailand",
+   "url": "https://www.impactpool.org/jobs/1253365",
+   "apply_url": "https://www.impactpool.org/jobs/1253365",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Impactpool",
+   "score": 20,
+   "tags": [
+    "peace",
+    "security",
+    "governance",
+    "consultant"
+   ],
+   "id": "dd62b69df4c6",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "WCARO - Youth, Peace, and Security (YPS) Consultant Roster",
+   "url": "https://www.impactpool.org/jobs/1238416",
+   "apply_url": "https://www.impactpool.org/jobs/1238416",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Impactpool",
+   "score": 20,
+   "tags": [
+    "peace",
+    "security",
+    "consultant"
+   ],
+   "id": "3ef4fec2bb17",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "CPS Professional in Capacity Development and Peacebuilding (m/f/x) in Sierra Leone",
+   "url": "https://reliefweb.int/job/4242801/cps-professional-capacity-development-and-peacebuilding-mfx-sierra-leone",
+   "apply_url": "https://reliefweb.int/job/4242801/cps-professional-capacity-development-and-peacebuilding-mfx-sierra-leone",
+   "org": "Dienste in Übersee Closing date: 15 Jan 2027 Background and Partner Organisation The Civil Peace Service (CPS) is a…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "ReliefWeb",
+   "score": 19,
+   "tags": [
+    "peacebuilding",
+    "conflict",
+    "elections"
+   ],
+   "id": "92b67c0596d7",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Sierra Leone Organization: Dienste in Übersee Closing date: 15 Jan 2027 Background and Partner Organisation The Civil Peace Service (CPS) is a programme for the prevention of violence and the promotion of peace in crisis and conflict regions. As a seconded professional with the CPS, you will be committed to…"
   },
   {
    "title": "Corporate Security Specialist",
@@ -757,6 +1517,50 @@
    "snippet": "ISD is a fiercely independent ‘think and do tank’ dedicated to safeguarding individual rights, democratic process, national security and public safety against the rising tide of authoritarianism and extremism globally. Combining research and analysis with government advisory work and the design and delivery of…"
   },
   {
+   "title": "National Intelligence Fellowship",
+   "url": "https://www.cfr.org/fellowships/national-intelligence-fellowship",
+   "apply_url": "https://www.cfr.org/fellowships/national-intelligence-fellowship",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 18,
+   "tags": [
+    "fellowship",
+    "intelligence"
+   ],
+   "id": "8bab35bf2554",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Network Intelligence Analyst (DC, Tokyo, Singapore) - Join Our Talent Network!",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8420382002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8420382002",
+   "org": "Recorded Future",
+   "location": "DC, Tokyo, Singapore",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-02-13",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 18,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "open source"
+   ],
+   "id": "2eab12f4ecf7",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Don’t see what you’re looking for? Join our Talent Network! The Insikt Group within Recorded Future delivers intelligence across cyber, geopolitical, and…"
+  },
+  {
    "title": "Research Fellowship",
    "url": "https://www.wilsoncenter.org/research-fellowship",
    "apply_url": "https://www.wilsoncenter.org/research-fellowship",
@@ -774,6 +1578,27 @@
    ],
    "id": "368028b040c9",
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research fellowship competition faqs",
+   "url": "https://www.wilsoncenter.org/research-fellowship-competition-faqs",
+   "apply_url": "https://www.wilsoncenter.org/research-fellowship-competition-faqs",
+   "org": "Wilson Center",
+   "location": "",
+   "source": "Wilson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Wilson Center",
+   "score": 18,
+   "tags": [
+    "research",
+    "fellowship"
+   ],
+   "id": "e9bda506ce9b",
+   "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "snippet": ""
   },
@@ -862,7 +1687,29 @@
    "id": "bf258e4ee100",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Job Duties/Key responsibilities: Undertake quantitative and qualitative research Conduct literature reviews, policy reviews and other background research as required by the team Participate in policy driven publicatio..."
+   "snippet": "Job Duties/Key responsibilities: Undertake quantitative and qualitative research Conduct literature reviews, policy reviews and other background research as required by the team Participate in policy driven publicatio...",
+   "stale": true
+  },
+  {
+   "title": "Global Security Operations Analyst",
+   "url": "https://globalguardian.applytojob.com/apply/E1f8ow6MHY/Global-Security-Operations-Analyst",
+   "apply_url": "https://globalguardian.applytojob.com/apply/E1f8ow6MHY/Global-Security-Operations-Analyst",
+   "org": "Global Guardian",
+   "location": "",
+   "source": "Global Guardian (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Global Guardian",
+   "score": 17,
+   "tags": [
+    "security",
+    "analyst"
+   ],
+   "id": "d226b22f3524",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Researcher",
@@ -886,6 +1733,51 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "We are looking for a Researcher to support in delivering and developing Control Risks’ analysis of political, regulatory, security, operational and reputational risks across the region. The role involves supporting the delivery of consulting work for clients of GRA’s products/services in Asia Pacific and globally,…"
+  },
+  {
+   "title": "Researcher, Koreas",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8930423002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8930423002",
+   "org": "Human Rights Watch",
+   "location": "Seoul, Seoul, South Korea",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-11-05",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 17,
+   "tags": [
+    "researcher",
+    "security",
+    "foreign policy",
+    "international relations",
+    "open-source"
+   ],
+   "id": "2fc629540a6e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "FULL-TIME JOB VACANCY RESEARCHER, KOREAS Asia Division Seoul, Korea Application deadline: Open Until Filled The Asia Division of Human Rights Watch (HRW) is seeking a Researcher/Advocate on the Koreas. The Researcher/Advocate will investigate and analyze human rights abuses in North Korea and advocate for an end of…"
+  },
+  {
+   "title": "Associate, Development and Outreach",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8985694002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8985694002",
+   "org": "Human Rights Watch",
+   "location": "Miami, Florida, United States",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 16,
+   "tags": [
+    "associate",
+    "international relations"
+   ],
+   "id": "43925a09892a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "PART-TIME JOB VACANCY Associate Development and Outreach Department Miami Office Application Deadline: January 4, 2027 The Development and Outreach Department of Human Rights Watch (HRW) is seeking an Associate to provide administrative assistance and support to the Miami office team. The Miami office serves as a base…"
   },
   {
    "title": "Business Continuity, Crisis Management & Enterprise Risk Professional",
@@ -927,7 +1819,31 @@
    "id": "293c7fc713c0",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
-   "snippet": "Policy Exchange is looking for an outstanding career professional to work with our research teams as a data analyst. This role requires strong quantitative skills as well as an emphasis on data analytics more broadly, including working ..."
+   "snippet": "Policy Exchange is looking for an outstanding career professional to work with our research teams as a data analyst. This role requires strong quantitative skills as well as an emphasis on data analytics more broadly, including working ...",
+   "stale": true
+  },
+  {
+   "title": "Integrity and Accountability Advisor",
+   "url": "https://reliefweb.int/job/4243566/integrity-and-accountability-advisor",
+   "apply_url": "https://reliefweb.int/job/4243566/integrity-and-accountability-advisor",
+   "org": "Danish Red Cross Closing date: 3 Jan 2027 The overall purpose of Danish Red Cross’ (DRC) international engagement is to…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 16,
+   "tags": [
+    "advisor",
+    "conflict",
+    "terrorism",
+    "sanctions"
+   ],
+   "id": "353c349eb4ef",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Denmark Organization: Danish Red Cross Closing date: 3 Jan 2027 The overall purpose of Danish Red Cross’ (DRC) international engagement is to increase and strengthen humanitarian impact, inspire and act for human dignity, and enhance resilience and social cohesion in contexts of poverty, conflict and…"
   },
   {
    "title": "Intern-Control Risks ONE, GROC",
@@ -953,6 +1869,26 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "APPLICATIONS WILL CLOSE ON 23rd DEC. Control Risks is a specialist risk consultancy that helps to create secure, compliant and resilient organizations in an age of ever-changing risk. Working across disciplines, technologies and geographies, everything we do is based on our belief that taking risks is essential to our…"
+  },
+  {
+   "title": "Junior Intelligence Analyst Dedicated",
+   "url": "https://globalguardian.applytojob.com/apply/WIzRwo4DtS/Junior-Intelligence-Analyst-Dedicated",
+   "apply_url": "https://globalguardian.applytojob.com/apply/WIzRwo4DtS/Junior-Intelligence-Analyst-Dedicated",
+   "org": "Global Guardian",
+   "location": "",
+   "source": "Global Guardian (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Global Guardian",
+   "score": 16,
+   "tags": [
+    "intelligence analyst"
+   ],
+   "id": "0ed77ebde970",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Perception Intelligence Analyst",
@@ -994,7 +1930,28 @@
    "id": "db8b43ac663f",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "snippet": "Interested in politics and public policy? Want to influence government and save lives? Electrical Safety First is looking for a Policy and Public Affairs Advisor to join our Westminster team. We’re a UK consumer safety charity with a..."
+   "snippet": "Interested in politics and public policy? Want to influence government and save lives? Electrical Safety First is looking for a Policy and Public Affairs Advisor to join our Westminster team. We’re a UK consumer safety charity with a...",
+   "stale": true
+  },
+  {
+   "title": "Research Associate - Thought Leadership - New York",
+   "url": "https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 16,
+   "tags": [
+    "research associate"
+   ],
+   "id": "00593f6da843",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Research Internship",
@@ -1038,6 +1995,30 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Role purpose The Risk Consultant is responsible for providing support, advice and monitoring to multiple Control Risks clients across the world. This position will interact with clients directly and will require the candidate to provide general security support, risk monitoring and updates as well as be able to…"
+  },
+  {
+   "title": "Senior Executive Intelligence Advisor (Dubai)",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8981355002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8981355002",
+   "org": "Recorded Future",
+   "location": "Dubai, United Arab Emirates",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 16,
+   "tags": [
+    "intelligence",
+    "advisor",
+    "geopolitical",
+    "security",
+    "open source"
+   ],
+   "id": "97cab0b0cb82",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Insikt Group's Executive Intelligence team is looking for an analyst who can translate a wide breadth of information into compelling, executive-ready narratives…"
   },
   {
    "title": "Senior Regional Threat Intelligence Analyst",
@@ -1110,6 +2091,66 @@
    "snippet": "Opportunity As an Associate in Brunswick’s Technology, Media and Telecoms (TMT) team, you will advise some of the world’s most high-profile and fastest-growing technology companies, directly supporting clients to develop and execute high-impact communications programmes and navigate their most critical moments. You…"
   },
   {
+   "title": "COLOMBIA - CONVOCATORIA PARA EL APOYO FINANCIERO A DOS PROYECTOS DE INVESTIGACIÓN EN ASUNTOS AMBIENTALES CON ENFOQUE DE GÉNERO EN LA AMAZONÍA",
+   "url": "https://reliefweb.int/job/4243593/colombia-convocatoria-para-el-apoyo-financiero-dos-proyectos-de-investigacion-en-asuntos-ambientales-con-enfoque-de-genero-en-la-amazonia",
+   "apply_url": "https://reliefweb.int/job/4243593/colombia-convocatoria-para-el-apoyo-financiero-dos-proyectos-de-investigacion-en-asuntos-ambientales-con-enfoque-de-genero-en-la-amazonia",
+   "org": "COOPI - Cooperazione Internazionale Closing date: 24 Jan 2027 Comunicación oficial Desde el Programa Amazonia+,…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 15,
+   "tags": [
+    "colombia"
+   ],
+   "id": "b46cd1791838",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Colombia Organization: COOPI - Cooperazione Internazionale Closing date: 24 Jan 2027 Comunicación oficial Desde el Programa Amazonia+, financiado por la Unión Europea e implementado por la Agencia Italiana de Cooperación para el Desarrollo AICS, FIAP Cooperación Española, y Expertise France EF, se ha…"
+  },
+  {
+   "title": "Colombia - Experto/a en Campañas de Difusión",
+   "url": "https://reliefweb.int/job/4242769/colombia-expertoa-en-campanas-de-difusion",
+   "apply_url": "https://reliefweb.int/job/4242769/colombia-expertoa-en-campanas-de-difusion",
+   "org": "COOPI - Cooperazione Internazionale Closing date: 5 Jan 2027 COOPI Cooperazione Internazionale COOPI Cooperazione…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 15,
+   "tags": [
+    "colombia"
+   ],
+   "id": "73b29ba6439a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Colombia Organization: COOPI - Cooperazione Internazionale Closing date: 5 Jan 2027 COOPI Cooperazione Internazionale COOPI Cooperazione Internazionale es una organización humanitaria laica e independiente italiana que lucha contra todas las formas de pobreza para mejorar el mundo. Fundada en 1965, hoy COOPI…"
+  },
+  {
+   "title": "Colombia - Servicios de diseño e ilustración para campaña",
+   "url": "https://reliefweb.int/job/4242771/colombia-servicios-de-diseno-e-ilustracion-para-campana",
+   "apply_url": "https://reliefweb.int/job/4242771/colombia-servicios-de-diseno-e-ilustracion-para-campana",
+   "org": "COOPI - Cooperazione Internazionale Closing date: 5 Jan 2027 COOPI Cooperazione Internazionale COOPI Cooperazione…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 15,
+   "tags": [
+    "colombia"
+   ],
+   "id": "45e85606f671",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Colombia Organization: COOPI - Cooperazione Internazionale Closing date: 5 Jan 2027 COOPI Cooperazione Internazionale COOPI Cooperazione Internazionale es una organización humanitaria laica e independiente italiana que lucha contra todas las formas de pobreza para mejorar el mundo. Fundada en 1965, hoy COOPI…"
+  },
+  {
    "title": "Communications & Membership Officer/Policy & Public Affairs Officer",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100822",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100822",
@@ -1128,7 +2169,8 @@
    "id": "ced8454f6353",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Job Titles: Communications & Membership Officer, Policy & Public Affairs Officer Company: Heat Pump Association UK Salary: £32,000 Location: Hybrid - home working, central London and travel as req..."
+   "snippet": "Job Titles: Communications & Membership Officer, Policy & Public Affairs Officer Company: Heat Pump Association UK Salary: £32,000 Location: Hybrid - home working, central London and travel as req...",
+   "stale": true
   },
   {
    "title": "Consultant - Global Program Specialist",
@@ -1175,6 +2217,28 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "The Watch Desk Analyst (Brand & Cyber Focus) is an entry-level role within the Global Security Operations Center, supporting the company’s security intelligence work. In this role, you will help identify and assess online risks that may affect the company, its customers, executives and employees. This includes…"
+  },
+  {
+   "title": "Regional Climate Advisor",
+   "url": "https://reliefweb.int/job/4243315/regional-climate-advisor",
+   "apply_url": "https://reliefweb.int/job/4243315/regional-climate-advisor",
+   "org": "Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Regional Climate Advisor Date: 16 Dec 2026…",
+   "location": "ROA Countries, Brazil Company: Plan International The Organisation Plan International is an independent development and…",
+   "source": "ReliefWeb",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 15,
+   "tags": [
+    "advisor",
+    "latin america",
+    "colombia"
+   ],
+   "id": "bdd446e1c440",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Countries: Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Paraguay, Peru Organization: Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Regional Climate Advisor Date: 16 Dec 2026 Location: ROA Countries, Brazil Company: Plan International The…"
   },
   {
    "title": "Security Consultant - Speculative applications to be part of our talent pool",
@@ -1284,6 +2348,27 @@
    "snippet": ""
   },
   {
+   "title": "Economic Analyst / Economist - US Consulting - Tourism Economics",
+   "url": "https://careers.oxfordeconomics.com/en/postings/0e86cf5a-03a1-4252-8322-ee1bbce358dd",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/0e86cf5a-03a1-4252-8322-ee1bbce358dd",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 14,
+   "tags": [
+    "analyst",
+    "economist"
+   ],
+   "id": "3695627baafb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Editorial Research Assistant",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100921",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100921",
@@ -1301,7 +2386,30 @@
    "id": "8b13aea05bcb",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "We’re looking for a thoughtful, resourceful and professional Editorial Research Assistant to join our team. This is a dynamic, multifaceted role helping to produce high-profile conferences on public policy. Our work brings together legislato..."
+   "snippet": "We’re looking for a thoughtful, resourceful and professional Editorial Research Assistant to join our team. This is a dynamic, multifaceted role helping to produce high-profile conferences on public policy. Our work brings together legislato...",
+   "stale": true
+  },
+  {
+   "title": "Finance and Operations Associate - Contractor",
+   "url": "https://reliefweb.int/job/4243310/finance-and-operations-associate-contractor",
+   "apply_url": "https://reliefweb.int/job/4243310/finance-and-operations-associate-contractor",
+   "org": "Magenta FZE Closing date: 3 Jan 2027 FINANCE & OPERATIONS ASSOCIATE Location: Remote (home-based), working hours…",
+   "location": "Remote (home-based), working hours (GMT+3, 08:30 to 17:30), with business travel on a need basis (overseas travel of up…",
+   "source": "ReliefWeb",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 14,
+   "tags": [
+    "associate",
+    "latin america",
+    "spanish"
+   ],
+   "id": "1ebf620c8c09",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Organization: Magenta FZE Closing date: 3 Jan 2027 FINANCE & OPERATIONS ASSOCIATE Location: Remote (home-based), working hours (GMT+3, 08:30 to 17:30), with business travel on a need basis (overseas travel of up to 10% of time) Reporting Manager: Senior Finance and Operations Officer and Team Lead Start date: ASAP…"
   },
   {
    "title": "Forward Deployed SCRM Analyst",
@@ -1372,6 +2480,27 @@
    "snippet": "Control Risks would like to receive resumes from intelligence analysts who preferably reside in Luxembourg or candidates who have the right to live and work in Luxembourg without sponsorship in support of speculative opportunities that may present. The position as Intelligence Analyst serves as a focal point for…"
   },
   {
+   "title": "Nutrition Data Analyst",
+   "url": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
+   "apply_url": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
+   "org": "International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-10",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 14,
+   "tags": [
+    "analyst",
+    "data analyst"
+   ],
+   "id": "a6b1b46aa386",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will…"
+  },
+  {
    "title": "Partnerships & Outreach Coordinator",
    "url": "https://isdglobal.recruitee.com/o/partnerships-outreach-coordinator",
    "apply_url": "https://isdglobal.recruitee.com/o/partnerships-outreach-coordinator/c/new",
@@ -1394,6 +2523,49 @@
    "snippet": "ISD-US ISD is an independent, non-partisan, non-profit organization dedicated to safeguarding freedom, national security, public safety and individual rights by reversing the rising global tide of polarization, extremism, foreign interference and authoritarianism. For 20 years, ISD has been at the forefront of…"
   },
   {
+   "title": "Policy Fellow, Market Shaping Accelerator – DC",
+   "url": "https://centerforglobaldevelopment.applytojob.com/apply/P4s4wWPxHN/Policy-Fellow-Market-Shaping-Accelerator",
+   "apply_url": "https://centerforglobaldevelopment.applytojob.com/apply/P4s4wWPxHN/Policy-Fellow-Market-Shaping-Accelerator",
+   "org": "Center for Global Development",
+   "location": "",
+   "source": "Center for Global Development (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Center for Global Development",
+   "score": 14,
+   "tags": [
+    "policy",
+    "fellow"
+   ],
+   "id": "ce9cb7256217",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Regional Economic Empowerment Advisor",
+   "url": "https://reliefweb.int/job/4243634/regional-economic-empowerment-advisor",
+   "apply_url": "https://reliefweb.int/job/4243634/regional-economic-empowerment-advisor",
+   "org": "Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Date: 18 Dec 2026 Location: ROA, Brazil…",
+   "location": "ROA, Brazil Company: Plan International The Organisation Plan International is an independent development and…",
+   "source": "ReliefWeb",
+   "posted": "2026-12-19",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 14,
+   "tags": [
+    "advisor",
+    "latin america",
+    "colombia"
+   ],
+   "id": "3161da0f21ef",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Countries: Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Mexico, Paraguay, Peru Organization: Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Date: 18 Dec 2026 Location: ROA, Brazil Company: Plan International The Organisation Plan International is…"
+  },
+  {
    "title": "Researcher- Enhanced Due Diligence (Financial Services)",
    "url": "https://apply.workable.com/j/3166B7E3DB",
    "apply_url": "https://apply.workable.com/j/3166B7E3DB/apply",
@@ -1414,6 +2586,51 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "snippet": "Please submit an English copy of your CV. The Financial Services Researcher is responsible for producing high quality enhanced due diligence reports for financial services clients. He/she will be responsible for producing clear, analytical and exceptionally well-written reports which help financial services Clients in…"
+  },
+  {
+   "title": "Senior Network Intelligence Analyst",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8936895002",
+   "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8936895002",
+   "org": "Recorded Future",
+   "location": "Saudi Arabia",
+   "source": "Recorded Future (Greenhouse)",
+   "posted": "2026-11-10",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Recorded Future",
+   "score": 14,
+   "tags": [
+    "intelligence analyst",
+    "geopolitical",
+    "security",
+    "open-source"
+   ],
+   "id": "9b421a67cdee",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! The Insikt Group within Recorded Future delivers intelligence across the cyber, geopolitical, and physical threat domains in support of government and…"
+  },
+  {
+   "title": "Senior Peace Finance Advisor, Peace and Security Investment Hub",
+   "url": "https://www.interpeace.org/jobs/senior-peace-finance-advisor-peace-and-security-investment-hub/",
+   "apply_url": "https://www.interpeace.org/jobs/senior-peace-finance-advisor-peace-and-security-investment-hub/",
+   "org": "Interpeace",
+   "location": "",
+   "source": "Interpeace (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Interpeace",
+   "score": 14,
+   "tags": [
+    "peace",
+    "security",
+    "advisor"
+   ],
+   "id": "da8d399f48b2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Tactical Intelligence Analyst - Day Shift",
@@ -1488,6 +2705,69 @@
    "snippet": "Control Risks is looking for a Tactical Intelligence Analyst to support our client’s global security and intelligence function through continuous monitoring, collection, analysis, alerting and situational intelligence. This role will be on the swing shift, working either Sunday-Wednesday or Wednesday-Saturday,…"
   },
   {
+   "title": "A journey through time: charting the growth and impact of the ODI Fellowship Scheme",
+   "url": "https://odi.org/en/insights/a-journey-through-time-charting-the-growth-and-impact-of-the-odi-global-fellowship-scheme/",
+   "apply_url": "https://odi.org/en/insights/a-journey-through-time-charting-the-growth-and-impact-of-the-odi-global-fellowship-scheme/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "1003c757c047",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "AI Business and Solution Analyst",
+   "url": "https://reliefweb.int/job/4240048/ai-business-and-solution-analyst",
+   "apply_url": "https://reliefweb.int/job/4240048/ai-business-and-solution-analyst",
+   "org": "International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 13,
+   "tags": [
+    "analyst",
+    "colombia",
+    "conflict"
+   ],
+   "id": "b86f30175499",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Countries: Colombia, United Kingdom of Great Britain and Northern Ireland, United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the…"
+  },
+  {
+   "title": "Associate Research Fellow/ Research Fellow I",
+   "url": "https://www.impactpool.org/jobs/1250817",
+   "apply_url": "https://www.impactpool.org/jobs/1250817",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 13,
+   "tags": [
+    "research fellow",
+    "associate"
+   ],
+   "id": "f1cc82b98365",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Associate, Cybersecurity",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8948804002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8948804002",
@@ -1544,6 +2824,108 @@
    ],
    "id": "b4ecd9afd98b",
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Doctoral Researcher: Islamic Finance, Governance and Constitutional Legitimacy",
+   "url": "https://www.jobs.ac.uk/job/DTL573/doctoral-researcher-islamic-finance-governance-and-constitutional-legitimacy",
+   "apply_url": "https://www.jobs.ac.uk/job/DTL573/doctoral-researcher-islamic-finance-governance-and-constitutional-legitimacy",
+   "org": "UWE, Bristol",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 13,
+   "tags": [
+    "governance",
+    "researcher"
+   ],
+   "id": "c2dd16add1fa",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economist/Policy Analyst – Digital Policy - Connectivity Services and Infrastructures",
+   "url": "https://www.impactpool.org/jobs/1250673",
+   "apply_url": "https://www.impactpool.org/jobs/1250673",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 13,
+   "tags": [
+    "policy analyst",
+    "economist"
+   ],
+   "id": "eabc74eb4927",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Edward R. Murrow Press Fellowship",
+   "url": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship",
+   "apply_url": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "8a754b273fdd",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Fellowship application guidelines",
+   "url": "https://www.wilsoncenter.org/fellowship-application-guidelines",
+   "apply_url": "https://www.wilsoncenter.org/fellowship-application-guidelines",
+   "org": "Wilson Center",
+   "location": "",
+   "source": "Wilson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Wilson Center",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "bdd40b159ffa",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Fellowship instructions",
+   "url": "https://www.wilsoncenter.org/fellowship-instructions",
+   "apply_url": "https://www.wilsoncenter.org/fellowship-instructions",
+   "org": "Wilson Center",
+   "location": "",
+   "source": "Wilson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Wilson Center",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "2d03181d4c9e",
+   "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "snippet": ""
   },
@@ -1608,6 +2990,86 @@
    "snippet": ""
   },
   {
+   "title": "Historian-in-Residence Fellowship",
+   "url": "https://www.cfr.org/fellowships/historian-residence-fellowship",
+   "apply_url": "https://www.cfr.org/fellowships/historian-residence-fellowship",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "a49b6fa7a926",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Intern, Research & Insights",
+   "url": "https://fgsglobal.com/join-us/opportunities/intern-research-insights-5302039007",
+   "apply_url": "https://fgsglobal.com/join-us/opportunities/intern-research-insights-5302039007",
+   "org": "FGS Global",
+   "location": "",
+   "source": "FGS Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "FGS Global",
+   "score": 13,
+   "tags": [
+    "research"
+   ],
+   "id": "b5dd9fe77409",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Junior Analyst, APAC Healthcare Strategic Insights (Internship)",
+   "url": "https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 13,
+   "tags": [
+    "analyst"
+   ],
+   "id": "be3890752fbf",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Junior Analyst, Healthcare Strategic Insights (Vietnam)",
+   "url": "https://careers.oxfordeconomics.com/en/postings/25259067-c285-4427-9154-c8a4e1caa1ae",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/25259067-c285-4427-9154-c8a4e1caa1ae",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 13,
+   "tags": [
+    "analyst"
+   ],
+   "id": "67326d2bee9d",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Junior In-Country Service Delivery Analyst",
    "url": "https://apply.workable.com/j/CD5FB4E5F3",
    "apply_url": "https://apply.workable.com/j/CD5FB4E5F3/apply",
@@ -1647,6 +3109,549 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": ""
+  },
+  {
+   "title": "MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning)",
+   "url": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
+   "apply_url": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
+   "org": "Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation,…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 13,
+   "tags": [
+    "monitoring"
+   ],
+   "id": "d5474ffbb132",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Thailand Organization: Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE…"
+  },
+  {
+   "title": "Marshall Memorial Fellowship",
+   "url": "https://www.gmfus.org/marshall-memorial-fellowship",
+   "apply_url": "https://www.gmfus.org/marshall-memorial-fellowship",
+   "org": "German Marshall Fund",
+   "location": "",
+   "source": "German Marshall Fund (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "German Marshall Fund",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "d6f6ea4164cd",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Mo Ibrahim Foundation Academy Fellowship",
+   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/mo-ibrahim-foundation-academy-fellowship",
+   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/mo-ibrahim-foundation-academy-fellowship",
+   "org": "Chatham House",
+   "location": "",
+   "source": "Chatham House (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Chatham House",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "26525d602db8",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "New Generation Europe Foundation Academy Fellowship",
+   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/new-generation-europe-foundation-academy-fellowship",
+   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/new-generation-europe-foundation-academy-fellowship",
+   "org": "Chatham House",
+   "location": "",
+   "source": "Chatham House (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Chatham House",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "f90016359274",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "ODI FELLOWSHIP EMPLOYERS updated 16 03 1.pdf",
+   "url": "https://odi.org/documents/9994/ODI_FELLOWSHIP_EMPLOYERS_2026-updated-16-03_1.pdf",
+   "apply_url": "https://odi.org/documents/9994/ODI_FELLOWSHIP_EMPLOYERS_2026-updated-16-03_1.pdf",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "ade420401931",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odi fellowship scheme",
+   "url": "https://www.odi.org/odi-fellowship-scheme",
+   "apply_url": "https://www.odi.org/odi-fellowship-scheme",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "c3d21f4cdb96",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odi fellowship scheme introductory webinar 1",
+   "url": "https://odi.org/en/events/odi-fellowship-scheme-introductory-webinar-2025-1/",
+   "apply_url": "https://odi.org/en/events/odi-fellowship-scheme-introductory-webinar-2025-1/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "0dd251f6fc7b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odi fellowship scheme introductory webinar 2",
+   "url": "https://odi.org/en/events/odi-fellowship-scheme-introductory-webinar-2025-2/",
+   "apply_url": "https://odi.org/en/events/odi-fellowship-scheme-introductory-webinar-2025-2/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "dcc31b051592",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odi fellowship scheme webinar 1",
+   "url": "https://odi.org/en/events/odi-fellowship-scheme-webinar-2026-1/",
+   "apply_url": "https://odi.org/en/events/odi-fellowship-scheme-webinar-2026-1/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "0c0c7d286df2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odi fellowship scheme webinar 2",
+   "url": "https://odi.org/en/events/odi-fellowship-scheme-webinar-2026-2/",
+   "apply_url": "https://odi.org/en/events/odi-fellowship-scheme-webinar-2026-2/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "87d42ad71b7b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Odis fellowship scheme at 60 reflections on a remarkable journey",
+   "url": "https://odi.org/en/insights/odis-fellowship-scheme-at-60-reflections-on-a-remarkable-journey/",
+   "apply_url": "https://odi.org/en/insights/odis-fellowship-scheme-at-60-reflections-on-a-remarkable-journey/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "87c81aa74cf2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Postdoctoral Researcher in Human-in-the-Loop AI for Security Operations (0.6 FTE)",
+   "url": "https://www.jobs.ac.uk/job/DTV429/postdoctoral-researcher-in-human-in-the-loop-ai-for-security-operations-06-fte",
+   "apply_url": "https://www.jobs.ac.uk/job/DTV429/postdoctoral-researcher-in-human-in-the-loop-ai-for-security-operations-06-fte",
+   "org": "Bournemouth University",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 13,
+   "tags": [
+    "security",
+    "researcher"
+   ],
+   "id": "a8a528849770",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Program Assistant, Iraq Initiative & Syria Project, Middle East Programs",
+   "url": "https://www.atlanticcouncil.org/job-opportunity/program-assistant-iraq-initiative-and-syria-project-middle-east-programs/",
+   "apply_url": "https://www.atlanticcouncil.org/job-opportunity/program-assistant-iraq-initiative-and-syria-project-middle-east-programs/",
+   "org": "Atlantic Council",
+   "location": "",
+   "source": "Atlantic Council (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Atlantic Council",
+   "score": 13,
+   "tags": [
+    "program assistant"
+   ],
+   "id": "07ffcac0a74c",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Program Assistant, South Asia",
+   "url": "https://www.atlanticcouncil.org/job-opportunity/program-assistant-south-asia/",
+   "apply_url": "https://www.atlanticcouncil.org/job-opportunity/program-assistant-south-asia/",
+   "org": "Atlantic Council",
+   "location": "",
+   "source": "Atlantic Council (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Atlantic Council",
+   "score": 13,
+   "tags": [
+    "program assistant"
+   ],
+   "id": "c5db56fea21f",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "ReThink.CEE Fellowship",
+   "url": "https://www.gmfus.org/rethinkcee-fellowship",
+   "apply_url": "https://www.gmfus.org/rethinkcee-fellowship",
+   "org": "German Marshall Fund",
+   "location": "",
+   "source": "German Marshall Fund (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "German Marshall Fund",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "e78f39e6cad7",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Rediscovering development: how I came to join the ODI Fellowship Scheme",
+   "url": "https://odi.org/en/insights/rediscovering-development-how-i-came-to-join-the-odi-fellowship-scheme/",
+   "apply_url": "https://odi.org/en/insights/rediscovering-development-how-i-came-to-join-the-odi-fellowship-scheme/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "5f7d1a664abe",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Reflections on 25 years of working for ODI’s Fellowship Scheme",
+   "url": "https://odi.org/en/insights/reflections-on-25-years-of-working-for-odis-fellowship-scheme/",
+   "apply_url": "https://odi.org/en/insights/reflections-on-25-years-of-working-for-odis-fellowship-scheme/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "d8c4d2868c67",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Brazil, Intern",
+   "url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/9eb12e05-564b-4295-a9eb-7607b1036b73",
+   "apply_url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/9eb12e05-564b-4295-a9eb-7607b1036b73",
+   "org": "Eurasia Group",
+   "location": "",
+   "source": "Eurasia Group (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Eurasia Group",
+   "score": 13,
+   "tags": [
+    "research"
+   ],
+   "id": "73ce15e450fb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research and Policy Analyst",
+   "url": "https://www.impactpool.org/jobs/1246250",
+   "apply_url": "https://www.impactpool.org/jobs/1246250",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 13,
+   "tags": [
+    "policy analyst",
+    "research"
+   ],
+   "id": "e93a776f29c8",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Richard and Susan Hayden Academy Fellowship",
+   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/richard-and-susan-hayden-academy-fellowship",
+   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/richard-and-susan-hayden-academy-fellowship",
+   "org": "Chatham House",
+   "location": "",
+   "source": "Chatham House (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Chatham House",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "53e017ea4668",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Schwarzman Academy Fellowship",
+   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/schwarzman-academy-fellowship",
+   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/schwarzman-academy-fellowship",
+   "org": "Chatham House",
+   "location": "",
+   "source": "Chatham House (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Chatham House",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "aca6e8ee0fea",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Security and Political Adviser - Dnipro - 865613",
+   "url": "https://www.impactpool.org/jobs/1254909",
+   "apply_url": "https://www.impactpool.org/jobs/1254909",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 13,
+   "tags": [
+    "security",
+    "adviser"
+   ],
+   "id": "862650bbcbcc",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "State Department Fellowship on Technology Diplomacy",
+   "url": "https://www.cfr.org/fellowships/fellowship-technology-diplomacy",
+   "apply_url": "https://www.cfr.org/fellowships/fellowship-technology-diplomacy",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "9c335032d6d1",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Stavros Niarchos Foundation Academy Fellowship",
+   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/stavros-niarchos-foundation-academy-fellowship",
+   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/stavros-niarchos-foundation-academy-fellowship",
+   "org": "Chatham House",
+   "location": "",
+   "source": "Chatham House (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Chatham House",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "2cb684f88783",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Technologist-in-Residence Fellowship",
+   "url": "https://www.cfr.org/fellowships/technologist-residence",
+   "apply_url": "https://www.cfr.org/fellowships/technologist-residence",
+   "org": "Council on Foreign Relations",
+   "location": "",
+   "source": "Council on Foreign Relations (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Council on Foreign Relations",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "c5b3e10a8c67",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "The Fellowship on Turkey, Europe, and Global Issues",
+   "url": "https://www.gmfus.org/fellowship-turkey-europe-and-global-issues",
+   "apply_url": "https://www.gmfus.org/fellowship-turkey-europe-and-global-issues",
+   "org": "German Marshall Fund",
+   "location": "",
+   "source": "German Marshall Fund (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "German Marshall Fund",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "fbca71e85e6a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "UNIVERSITY OF SYDNEY: Postdoctoral Research Associate in the History of Architecture and the NSW Colony",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418645/postdoctoral-research-associate-in-the-history-of-architecture-and-the-nsw-colony/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418645/postdoctoral-research-associate-in-the-history-of-architecture-and-the-nsw-colony/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 13,
+   "tags": [
+    "research associate"
+   ],
+   "id": "b05d32120410",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "$117,936 p.a., pro-rata + 17% superannuation: UNIVERSITY OF SYDNEY: The Sydney School of Architecture, Design and Planning (ADP) is seeking a Postdoctoral Research Associate. Camperdown, Australia"
   },
   {
    "title": "Us@250 Fellowship",
@@ -1689,6 +3694,26 @@
    "snippet": ""
   },
   {
+   "title": "Why to apply to ODI’s Fellowship Scheme: notes from current Fellows",
+   "url": "https://odi.org/en/insights/why-to-apply-to-odis-fellowship-scheme-notes-from-current-fellows/",
+   "apply_url": "https://odi.org/en/insights/why-to-apply-to-odis-fellowship-scheme-notes-from-current-fellows/",
+   "org": "ODI Global",
+   "location": "",
+   "source": "ODI Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ODI Global",
+   "score": 13,
+   "tags": [
+    "fellowship"
+   ],
+   "id": "6730d3c739c1",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Associate, Litigation Communications",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/7336505002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/7336505002",
@@ -1707,6 +3732,44 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Opportunity Brunswick Group is seeking an Associate to join our Litigation Communications practice group in New York. Brunswick’s litigation communications practice is made up of experienced professionals, including former practicing attorneys, who are familiar with complicated legal contexts and sensitivities. We…"
+  },
+  {
+   "title": "Development & Outreach Department Intern",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002",
+   "org": "Human Rights Watch",
+   "location": "London, England, United Kingdom",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 12,
+   "tags": [],
+   "id": "0cb19b4f34b9",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Development & Outreach Department Application Deadline: 15 January 2027 The Development and Outreach Department of Human Rights Watch (\"HRW\") is seeking a student intern in our London office. This three-month internship will be part-time, 20 hours per week. Ideally, the candidate will be available from March 2027…"
+  },
+  {
+   "title": "Development Data and Research Intern ( Spring2027)",
+   "url": "https://www.impactpool.org/jobs/1243545",
+   "apply_url": "https://www.impactpool.org/jobs/1243545",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "research intern"
+   ],
+   "id": "a6f97e70f1e1",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Embedded Crisis Management Trainer",
@@ -1770,6 +3833,87 @@
    "snippet": ""
   },
   {
+   "title": "Hoofd Brussel (Public Affairs/EU Policy)",
+   "url": "https://www.eurobrussels.com/job_display/300342/Hoofd_Brussel_Public_Affairs_EU_Policy_Pensioenfederatie_Brussels_Belgium",
+   "apply_url": "https://www.eurobrussels.com/job_display/300342/Hoofd_Brussel_Public_Affairs_EU_Policy_Pensioenfederatie_Brussels_Belgium",
+   "org": "Pensioenfederatie",
+   "location": "Brussels",
+   "source": "EuroBrussels",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "EuroBrussels",
+   "score": 12,
+   "tags": [
+    "policy",
+    "public affairs"
+   ],
+   "id": "ba34f8df3b0e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Intelligence Analyst I - Threat Detection Req# 14288",
+   "url": "https://jobs.dayforcehcm.com/en-US/crisis24/CANDIDATEPORTAL/jobs/26065",
+   "apply_url": "https://jobs.dayforcehcm.com/en-US/crisis24/CANDIDATEPORTAL/jobs/26065",
+   "org": "Crisis24",
+   "location": "",
+   "source": "Crisis24 (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Crisis24",
+   "score": 12,
+   "tags": [
+    "intelligence analyst"
+   ],
+   "id": "b2a33039accb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - Americas and Indigenous issues (2 positions)",
+   "url": "https://www.impactpool.org/jobs/1255401",
+   "apply_url": "https://www.impactpool.org/jobs/1255401",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "americas"
+   ],
+   "id": "c22b0f2134a6",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - Governance and Gender (2 positions)",
+   "url": "https://www.impactpool.org/jobs/756819",
+   "apply_url": "https://www.impactpool.org/jobs/756819",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "governance"
+   ],
+   "id": "48a498a2e7b3",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Internship, Brussels",
    "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8951925002",
    "apply_url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8951925002",
@@ -1790,6 +3934,46 @@
    "snippet": "Opportunity We are currently looking for individuals to join our internship program and are offering a paid internship position for a period of six months, starting March 1, 2027. In Brussels, Brunswick focuses on EU public and regulatory affairs, media relations and corporate reputation building, helping businesses…"
   },
   {
+   "title": "Internships at the carnegie endowment for international peace",
+   "url": "https://carnegieendowment.org/internships-at-the-carnegie-endowment-for-international-peace",
+   "apply_url": "https://carnegieendowment.org/internships-at-the-carnegie-endowment-for-international-peace",
+   "org": "Carnegie Endowment",
+   "location": "",
+   "source": "Carnegie Endowment (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Carnegie Endowment",
+   "score": 12,
+   "tags": [
+    "peace"
+   ],
+   "id": "c34a027d7c78",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "PhD Studentship - Digital State Capitalism in International Business: Geopolitics, Digital Sovereignty and Techno-Nationalism",
+   "url": "https://www.jobs.ac.uk/job/DTL830/phd-studentship-digital-state-capitalism-in-international-business-geopolitics-digital-sovereignty-and-techno-nationalism",
+   "apply_url": "https://www.jobs.ac.uk/job/DTL830/phd-studentship-digital-state-capitalism-in-international-business-geopolitics-digital-sovereignty-and-techno-nationalism",
+   "org": "Manchester Metropolitan University",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "jobs.ac.uk",
+   "score": 12,
+   "tags": [
+    "geopolitics"
+   ],
+   "id": "8d99dd519867",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Policy and Public Affairs Officer",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100980",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100980",
@@ -1808,7 +3992,250 @@
    "id": "ec198742bd50",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Liberty is looking for an experienced Policy & Public Affairs Officer with strong research skills and a an understanding of human rights and civil liberties principles to join the team. This position in the Policy & Public Affairs ..."
+   "snippet": "Liberty is looking for an experienced Policy & Public Affairs Officer with strong research skills and a an understanding of human rights and civil liberties principles to join the team. This position in the Policy & Public Affairs ...",
+   "stale": true
+  },
+  {
+   "title": "Political Affairs Assistant",
+   "url": "https://www.impactpool.org/jobs/1245846",
+   "apply_url": "https://www.impactpool.org/jobs/1245846",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "political affairs"
+   ],
+   "id": "483920518342",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Political Affairs Intern: Information analysis and data visualisation",
+   "url": "https://www.impactpool.org/jobs/1218847",
+   "apply_url": "https://www.impactpool.org/jobs/1218847",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "political affairs"
+   ],
+   "id": "5698e6deed81",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Post-Doctoral Research Associate in Reliable AI for Wireless Communications",
+   "url": "https://www.jobs.ac.uk/job/DTT732/post-doctoral-research-associate-in-reliable-ai-for-wireless-communications",
+   "apply_url": "https://www.jobs.ac.uk/job/DTT732/post-doctoral-research-associate-in-reliable-ai-for-wireless-communications",
+   "org": "Northeastern University London",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "e7dedb76484e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Postdoctoral Research Associate",
+   "url": "https://www.jobs.ac.uk/job/DTZ490/postdoctoral-research-associate",
+   "apply_url": "https://www.jobs.ac.uk/job/DTZ490/postdoctoral-research-associate",
+   "org": "University of Exeter",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "c9b70fb2306f",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Postdoctoral Research Associate in Psychiatric Genetics",
+   "url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
+   "apply_url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
+   "org": "King's College London",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "bba61b49c189",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Regulatory and Public Affairs Consultant Schuttelaar Partners Brussels Belgium",
+   "url": "https://www.eurobrussels.com/job_display/300372/Regulatory_and_Public_Affairs_Consultant_Schuttelaar_Partners_Brussels_Belgium",
+   "apply_url": "https://www.eurobrussels.com/job_display/300372/Regulatory_and_Public_Affairs_Consultant_Schuttelaar_Partners_Brussels_Belgium",
+   "org": "Schuttelaar & Partners",
+   "location": "Brussels",
+   "source": "EuroBrussels",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "EuroBrussels",
+   "score": 12,
+   "tags": [
+    "consultant",
+    "public affairs"
+   ],
+   "id": "f4133f002fbe",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Assistant",
+   "url": "https://www.impactpool.org/jobs/1254674",
+   "apply_url": "https://www.impactpool.org/jobs/1254674",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "research assistant"
+   ],
+   "id": "e9c9b51f7458",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Assistant in the Robert Schuman Centre for Advanced Studies",
+   "url": "https://www.impactpool.org/jobs/1251854",
+   "apply_url": "https://www.impactpool.org/jobs/1251854",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "research assistant"
+   ],
+   "id": "7742de7ebc1d",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Associate",
+   "url": "https://www.jobs.ac.uk/job/DUB059/research-associate",
+   "apply_url": "https://www.jobs.ac.uk/job/DUB059/research-associate",
+   "org": "King's College London",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "4507f9a95a2b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Associate (PSA) (Three Positions)",
+   "url": "https://www.impactpool.org/jobs/1254366",
+   "apply_url": "https://www.impactpool.org/jobs/1254366",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "d77fbdb751fb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Associate – Socio-Ecological Systems Integration",
+   "url": "https://www.impactpool.org/jobs/1252856",
+   "apply_url": "https://www.impactpool.org/jobs/1252856",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 12,
+   "tags": [
+    "research associate"
+   ],
+   "id": "5e9663a99de6",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Officer - Needs Analysis Working Group for South Sudan, based in Juba",
+   "url": "https://reliefweb.int/job/4241405/research-officer-needs-analysis-working-group-south-sudan-based-juba",
+   "apply_url": "https://reliefweb.int/job/4241405/research-officer-needs-analysis-working-group-south-sudan-based-juba",
+   "org": "IMPACT Initiatives Closing date: 31 Dec 2026 BACKGROUND ON IMPACT AND REACH REACH was born in 2010 as a joint…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ReliefWeb",
+   "score": 12,
+   "tags": [
+    "research",
+    "conflict"
+   ],
+   "id": "006830bb4f1d",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: South Sudan Organization: IMPACT Initiatives Closing date: 31 Dec 2026 BACKGROUND ON IMPACT AND REACH REACH was born in 2010 as a joint initiative of two International NGOs (IMPACT Initiatives and ACTED) and the United Nations Institute for Training and Research (UNITAR) Operational Satellite Applications…"
   },
   {
    "title": "Research and Policy Officer",
@@ -1829,7 +4256,30 @@
    "id": "2bb31c7b948b",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "We are looking for an experienced and motivated Research and Policy Officer to join our Research Team within the Policy and Influence Directorate. The location is Newcastle-upon-Tyne (preferred) / hybrid. Remote working will be considered<..."
+   "snippet": "We are looking for an experienced and motivated Research and Policy Officer to join our Research Team within the Policy and Influence Directorate. The location is Newcastle-upon-Tyne (preferred) / hybrid. Remote working will be considered<...",
+   "stale": true
+  },
+  {
+   "title": "Senior Associate: Due Diligence & Investigations, Hong Kong Corporate intelligence Hong Kong We are seeking a Chinese or Japanese-speaking S",
+   "url": "https://www.s-rminform.com/open-position-senior-associate-due-diligence-investigations-hong-kong",
+   "apply_url": "https://www.s-rminform.com/open-position-senior-associate-due-diligence-investigations-hong-kong",
+   "org": "S-RM",
+   "location": "",
+   "source": "S-RM (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "S-RM",
+   "score": 12,
+   "tags": [
+    "due diligence",
+    "intelligence",
+    "associate"
+   ],
+   "id": "d7b8733ccfc2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "AI Enablement Consultant",
@@ -1850,6 +4300,27 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "AI Enablement Consultant Opportunity Brunswick is recruiting for an AI Enablement Consultant to join our pioneering AI Lab. Brunswick’s AI Lab serves as the firm’s central hub for AI innovation. The Lab researches, builds and maintains cutting-edge AI solutions, while partnering with client teams to provide advanced…"
+  },
+  {
+   "title": "Business Analyst, High Value Fundraising",
+   "url": "https://reliefweb.int/job/4240799/business-analyst-high-value-fundraising",
+   "apply_url": "https://reliefweb.int/job/4240799/business-analyst-high-value-fundraising",
+   "org": "International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 11,
+   "tags": [
+    "analyst",
+    "conflict"
+   ],
+   "id": "77cb530022f9",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will…"
   },
   {
    "title": "Control Risks Summer 2027 Consulting Internship Programme - Applications Open",
@@ -1939,6 +4410,27 @@
    "snippet": "THIS IS NOT A CYBERSECURITY ROLE Control Risks is seeking a GSOC Analyst to work as a member of our global security operations center as a part of a dedicated team of analysts to provide tactical intelligence on a 24/7/365 basis. The role will be responsible for updating the client on any potential security threats to…"
   },
   {
+   "title": "MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE: Computing and Mathematical Sciences Division - Postdoctoral Researcher: CryoSTEM Foundation Models",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/414963/computing-and-mathematical-sciences-division-postdoctoral-researcher-cryostem-foundation-models/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/414963/computing-and-mathematical-sciences-division-postdoctoral-researcher-cryostem-foundation-models/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-08-28",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "researcher",
+    "intelligence"
+   ],
+   "id": "c6451bff4839",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE: The Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) is seeking a highly motivated Postdoctoral Research Associate to join ... Abu Dhabi, UAE"
+  },
+  {
    "title": "Operational Analyst- Speculative Applications to be part of our talent pool",
    "url": "https://apply.workable.com/j/243F990D70",
    "apply_url": "https://apply.workable.com/j/243F990D70/apply",
@@ -1980,7 +4472,69 @@
    "id": "24ae80bb8d90",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Are you passionate about influencing policymakers to drive legislative and policy change that transforms responses to economic abuse? Surviving Economic Abuse are the only UK charity dedicated to raising awareness of economic abus..."
+   "snippet": "Are you passionate about influencing policymakers to drive legislative and policy change that transforms responses to economic abuse? Surviving Economic Abuse are the only UK charity dedicated to raising awareness of economic abus...",
+   "stale": true
+  },
+  {
+   "title": "Program Assistant, NVPPA",
+   "url": "https://reliefweb.int/job/4236291/program-assistant-nvppa",
+   "apply_url": "https://reliefweb.int/job/4236291/program-assistant-nvppa",
+   "org": "International Rescue Committee Closing date: 31 Dec 2026 This position is open to candidates with existing work…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-10-29",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 11,
+   "tags": [
+    "program assistant"
+   ],
+   "id": "644b6aa9aa9e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Dec 2026 This position is open to candidates with existing work authorization in the location where the position is advertised. Program Background: The National Virtual Program for Professional Advancement (NVPPA) is a…"
+  },
+  {
+   "title": "Public Affairs Intern ISDI International Special Dietary Foods Industries Brussels Belgium",
+   "url": "https://www.eurobrussels.com/job_display/300446/Public_Affairs_Intern_ISDI_International_Special_Dietary_Foods_Industries_Brussels_Belgium",
+   "apply_url": "https://www.eurobrussels.com/job_display/300446/Public_Affairs_Intern_ISDI_International_Special_Dietary_Foods_Industries_Brussels_Belgium",
+   "org": "ISDI - International Special Dietary Foods Industries",
+   "location": "Brussels",
+   "source": "EuroBrussels",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "EuroBrussels",
+   "score": 11,
+   "tags": [
+    "public affairs"
+   ],
+   "id": "77ec666d63fa",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "SWINBURNE UNIVERSITY OF TECHNOLOGY: Research Finance Analyst",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418659/research-finance-analyst/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418659/research-finance-analyst/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "analyst",
+    "research"
+   ],
+   "id": "920c7dc00165",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "SWINBURNE UNIVERSITY OF TECHNOLOGY: As the Research Finance Analyst, you will play a key role in supporting the financial management of Swinburne's research projects ... Hawthorn, Australia"
   },
   {
    "title": "Security Operations Center (SOC) Operator",
@@ -2028,6 +4582,150 @@
    "snippet": "Role purpose Control Risks’ Geostrategic Advisory team requires an analyst to meet growing demand for expertise and advisory on geopolitical and global risk issues. This is a rare opportunity to join a market-leading global team of specialists expanding in Asia. The expert will be required to demonstrate familiarity…"
   },
   {
+   "title": "Senior Data Analyst",
+   "url": "https://reliefweb.int/job/4236074/senior-data-analyst",
+   "apply_url": "https://reliefweb.int/job/4236074/senior-data-analyst",
+   "org": "International Rescue Committee Closing date: 31 Dec 2026 Candidate Verification Step: As part of our application…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-10-28",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 11,
+   "tags": [
+    "analyst",
+    "data analyst",
+    "verification",
+    "python"
+   ],
+   "id": "deb1ac6f3da9",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Countries: United Kingdom of Great Britain and Northern Ireland, United States of America Organization: International Rescue Committee Closing date: 31 Dec 2026 Candidate Verification Step: As part of our application process, candidates are asked to complete a brief verification exercise. This will involves In place…"
+  },
+  {
+   "title": "Senior Editor",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8994157002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8994157002",
+   "org": "Human Rights Watch",
+   "location": "Amsterdam; Berlin, Berlin, Germany; Brussels, Belgium; Johannesburg, Gauteng, South Africa; London, England, United…",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 11,
+   "tags": [
+    "editor",
+    "international relations"
+   ],
+   "id": "f463fcc74bbd",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "FULL-TIME JOB VACANCY Senior Editor Program Office Multiple Office Locations Considered Application Deadline: 10 January 2027 Human Rights Watch (HRW) is seeking an experienced and collaborative Senior Editor to join the Program Office, which oversees the quality, consistency, and impact of HRW’s research and advocacy…"
+  },
+  {
+   "title": "THE HONG KONG POLYTECHNIC UNIVERSITY: Chair Prof./Prof./Associate Prof./Assistant Prof./RAP in Faculty of Humanities",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/405757/chair-prof-prof-associate-prof-assistant-prof-rap-in-faculty-of-humanities/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/405757/chair-prof-prof-associate-prof-assistant-prof-rap-in-faculty-of-humanities/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-01-13",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "associate"
+   ],
+   "id": "de161c12c39f",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "THE HONG KONG POLYTECHNIC UNIVERSITY: To steer its education and research in a wide spectrum of disciplines towards the highest levels of international excellence, ... Hong Kong"
+  },
+  {
+   "title": "THE HONG KONG POLYTECHNIC UNIVERSITY: Chair Prof./Prof./Associate Prof./Assistant Prof./RAP in Faculty of Science",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/405758/chair-prof-prof-associate-prof-assistant-prof-rap-in-faculty-of-science/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/405758/chair-prof-prof-associate-prof-assistant-prof-rap-in-faculty-of-science/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-01-13",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "associate"
+   ],
+   "id": "937a68f88662",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "THE HONG KONG POLYTECHNIC UNIVERSITY: To steer its education and research in a wide spectrum of disciplines towards the highest levels of international excellence, ... Hong Kong"
+  },
+  {
+   "title": "THE HONG KONG POLYTECHNIC UNIVERSITY: Chair Prof./Prof./Associate Prof./Assistant Prof./RAP in School of Design",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/405759/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-design/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/405759/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-design/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-01-13",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "associate"
+   ],
+   "id": "fc452f62c180",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "THE HONG KONG POLYTECHNIC UNIVERSITY: To steer its education and research in a wide spectrum of disciplines towards the highest levels of international excellence, ... Hong Kong"
+  },
+  {
+   "title": "THE HONG KONG POLYTECHNIC UNIVERSITY: Chair Prof./Prof./Associate Prof./Assistant Prof./RAP in School of Fashion and Textiles",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/405760/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-fashion-and-textiles-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/405760/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-fashion-and-textiles-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-01-13",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "associate"
+   ],
+   "id": "af3dfccd865f",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "THE HONG KONG POLYTECHNIC UNIVERSITY: To steer its education and research in a wide spectrum of disciplines towards the highest levels of international excellence, ... Hong Kong"
+  },
+  {
+   "title": "THE HONG KONG POLYTECHNIC UNIVERSITY: Chair Prof./Prof./Associate Prof./Assistant Prof./RAP in School of Hotel and Tourism Management",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/405761/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-hotel-and-tourism-management/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/405761/chair-prof-prof-associate-prof-assistant-prof-rap-in-school-of-hotel-and-tourism-management/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-01-13",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "associate"
+   ],
+   "id": "cd70e5807acb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "THE HONG KONG POLYTECHNIC UNIVERSITY: To steer its education and research in a wide spectrum of disciplines towards the highest levels of international excellence, ... Hong Kong"
+  },
+  {
    "title": "Vetting Coordinator Intern",
    "url": "https://apply.workable.com/j/6940C39121",
    "apply_url": "https://apply.workable.com/j/6940C39121/apply",
@@ -2044,6 +4742,382 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Please submit CVs in English. Project & Client Operations handles all project and client administration for our consultancy practices and directly impacts our firm's financial health through efficient and swift invoice management. Operating at the center of the firm’s contract-to-cash process, our focus is on…"
+  },
+  {
+   "title": "XIAN JIAOTONG LIVERPOOL UNIVERSITY (XJTLU): Associate Dean for Research, Academy of Film and Creative Technology",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418679/associate-dean-for-research-academy-of-film-and-creative-technology/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418679/associate-dean-for-research-academy-of-film-and-creative-technology/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 11,
+   "tags": [
+    "research",
+    "associate"
+   ],
+   "id": "694a5fb111ce",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Competitive salary in the market: XIAN JIAOTONG LIVERPOOL UNIVERSITY (XJTLU): Lead the Academy's research strategy, direction, and resource allocation around its \"professional-practice-oriented + creative technology\" ... Suzhou, China"
+  },
+  {
+   "title": "AI-Informed Energy Policy Analysis Consultant",
+   "url": "https://www.impactpool.org/jobs/1254860",
+   "apply_url": "https://www.impactpool.org/jobs/1254860",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "consultant"
+   ],
+   "id": "9479be745da6",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Advisor, Marine Pollution Monitoring",
+   "url": "https://www.impactpool.org/jobs/1251228",
+   "apply_url": "https://www.impactpool.org/jobs/1251228",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "advisor",
+    "monitoring"
+   ],
+   "id": "d51f2cd07595",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Art Curation Analyst - Registrar and Associate Art Curator",
+   "url": "https://www.impactpool.org/jobs/1252333",
+   "apply_url": "https://www.impactpool.org/jobs/1252333",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "associate"
+   ],
+   "id": "07a7f9caa457",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Associate Dean for Research",
+   "url": "https://www.jobs.ac.uk/job/DTZ929/associate-dean-for-research",
+   "apply_url": "https://www.jobs.ac.uk/job/DTZ929/associate-dean-for-research",
+   "org": "Xi'an Jiaotong - Liverpool University",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 10,
+   "tags": [
+    "research",
+    "associate"
+   ],
+   "id": "17cf24591995",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Business Analyst / User Requirements and Institutional Readiness Specialist",
+   "url": "https://reliefweb.int/job/4242409/business-analyst-user-requirements-and-institutional-readiness-specialist",
+   "apply_url": "https://reliefweb.int/job/4242409/business-analyst-user-requirements-and-institutional-readiness-specialist",
+   "org": "CORUS International Closing date: 11 Mar 2027 Position Summary The Business Analyst leads the user requirements…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 10,
+   "tags": [
+    "analyst"
+   ],
+   "id": "22b77394f7ef",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The Business Analyst leads the user requirements assessment for the Africa RISE Gateway: profiling every user group and partner, documenting their requirements, use cases, data needs and access levels, and assessing…"
+  },
+  {
+   "title": "Colorado AI & Technology Policy Fellow",
+   "url": "https://onthinktanks.org/job/colorado-ai-technology-policy-fellow/",
+   "apply_url": "https://onthinktanks.org/job/colorado-ai-technology-policy-fellow/",
+   "org": "",
+   "location": "",
+   "source": "On Think Tanks jobs",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "On Think Tanks jobs",
+   "score": 10,
+   "tags": [
+    "policy",
+    "fellow"
+   ],
+   "id": "34f7db402ea3",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Community Justice Adviser - ARoB",
+   "url": "https://reliefweb.int/job/4244141/community-justice-adviser-arob",
+   "apply_url": "https://reliefweb.int/job/4244141/community-justice-adviser-arob",
+   "org": "DT Global Closing date: 7 Jan 2027 Job Brief Open to both suitably qualified international and PNG national candidates…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 10,
+   "tags": [
+    "adviser",
+    "conflict"
+   ],
+   "id": "6f02fc5098ce",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Papua New Guinea Organization: DT Global Closing date: 7 Jan 2027 Job Brief Open to both suitably qualified international and PNG national candidates Program Background DT Global has been engaged by the Australian Department of Foreign Affairs and Trade (DFAT) to manage the next phase of Australia’s…"
+  },
+  {
+   "title": "Consultant-Policy Studies",
+   "url": "https://www.impactpool.org/jobs/1247260",
+   "apply_url": "https://www.impactpool.org/jobs/1247260",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "consultant"
+   ],
+   "id": "13ddc00c2281",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Data Analyst",
+   "url": "https://www.impactpool.org/jobs/1251997",
+   "apply_url": "https://www.impactpool.org/jobs/1251997",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "data analyst"
+   ],
+   "id": "39ad7cc887c5",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economic Analyst/Associate",
+   "url": "https://www.impactpool.org/jobs/1251014",
+   "apply_url": "https://www.impactpool.org/jobs/1251014",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "associate"
+   ],
+   "id": "d8a5312f6383",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Environmental Policy Advisor (Roster – Multiple Locations)",
+   "url": "https://www.impactpool.org/jobs/1214941",
+   "apply_url": "https://www.impactpool.org/jobs/1214941",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "advisor"
+   ],
+   "id": "e1a7fa387d83",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "HR Policy Consultant Roster",
+   "url": "https://www.impactpool.org/jobs/1247121",
+   "apply_url": "https://www.impactpool.org/jobs/1247121",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "consultant"
+   ],
+   "id": "4641113e3db3",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "IT Service Desk Analyst II",
+   "url": "https://reliefweb.int/job/4242876/it-service-desk-analyst-ii",
+   "apply_url": "https://reliefweb.int/job/4242876/it-service-desk-analyst-ii",
+   "org": "Habitat for Humanity Closing date: 1 Jan 2027 Opportunity Type: Regular Summary: Habitat for Humanity International…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "spanish"
+   ],
+   "id": "1cd0b5fbdf1a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: United States of America Organization: Habitat for Humanity Closing date: 1 Jan 2027 Opportunity Type: Regular Summary: Habitat for Humanity International (HFHI) is seeking an experienced IT professional to join its global IT team as an IT Service Desk Analyst II. This role is responsible for providing…"
+  },
+  {
+   "title": "Integrity Analyst Consultant",
+   "url": "https://www.impactpool.org/jobs/1253349",
+   "apply_url": "https://www.impactpool.org/jobs/1253349",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "consultant"
+   ],
+   "id": "33c606d40406",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE: Biological and Life Sciences Division – Research Appointment Positions",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/414964/biological-and-life-sciences-division-research-appointment-positions/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/414964/biological-and-life-sciences-division-research-appointment-positions/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-08-28",
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Times Higher Education Jobs",
+   "score": 10,
+   "tags": [
+    "research",
+    "intelligence"
+   ],
+   "id": "643f3a40b5d3",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Competitive: MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE: The Biological and Life Sciences Division is recruiting for our interdisciplinary team of researchers to advance work on projects .. Abu Dhabi, UAE"
+  },
+  {
+   "title": "NEW YORK UNIVERSITY ABU DHABI: Junior Research Scientist in the Division of Social Science (CITIES) - Dr. Etienne Wasmer",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418150/junior-research-scientist-in-the-division-of-social-science-cities-dr-etienne-wasmer/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418150/junior-research-scientist-in-the-division-of-social-science-cities-dr-etienne-wasmer/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 10,
+   "tags": [
+    "research"
+   ],
+   "id": "9682b7dacba4",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "NEW YORK UNIVERSITY ABU DHABI: New York University Abu Dhabi, seeks to recruit a Junior Research Scientist to support the project LANDMark ... Abu Dhabi, United Arab Emirates"
+  },
+  {
+   "title": "NEW YORK UNIVERSITY ABU DHABI: Post-Doctoral Associate in the Public Health Research Center (PHRC) - Dr. Abdishakur Abdulle",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418608/post-doctoral-associate-in-the-public-health-research-center-phrc-dr-abdishakur-abdulle/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418608/post-doctoral-associate-in-the-public-health-research-center-phrc-dr-abdishakur-abdulle/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 10,
+   "tags": [
+    "research",
+    "associate"
+   ],
+   "id": "d0b9c8084211",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "NEW YORK UNIVERSITY ABU DHABI: New York University Abu Dhabi is seeking to hire two Post-Doctoral Associates in Epidemiology ... Abu Dhabi, United Arab Emirates"
   },
   {
    "title": "Physical Security Specialist",
@@ -2083,7 +5157,8 @@
    "id": "9afbf49a5056",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Political Intelligence & Monitoring Deliver tailored political intelligence to clients through alerts, reports, and briefings, using our AI-supported content system. Provide coverage of Parliamentary proce..."
+   "snippet": "Political Intelligence & Monitoring Deliver tailored political intelligence to clients through alerts, reports, and briefings, using our AI-supported content system. Provide coverage of Parliamentary proce...",
+   "stale": true
   },
   {
    "title": "Principal / Head of Geopolitical and Country Risk, Europe and CIS (m/w/d)",
@@ -2109,6 +5184,26 @@
    "snippet": "As Principal you will lead and grow Control Risks’ Europe & CIS Geopolitical & Country Risk (GCR) practice, providing strategic direction, client leadership, and operational excellence as part of a global team of over 100 analysts and consultants. The role combines practice leadership with hands-on delivery of complex…"
   },
   {
+   "title": "Programme Assistant",
+   "url": "https://reliefweb.int/job/4242950/programme-assistant",
+   "apply_url": "https://reliefweb.int/job/4242950/programme-assistant",
+   "org": "UN Human Settlements Program Closing date: 26 Dec 2026 VACANCY ANNOUNCEMENT ORGANIZATIONAL LOCATION: UN-HABITAT DUTY…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 10,
+   "tags": [
+    "programme assistant"
+   ],
+   "id": "1983ab5cacdd",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Sierra Leone Organization: UN Human Settlements Program Closing date: 26 Dec 2026 VACANCY ANNOUNCEMENT ORGANIZATIONAL LOCATION: UN-HABITAT DUTY STATION: Freetown, Sierra Leone FUNCTIONAL TITLE: Programme Assistant LEVEL: LICA-5 POSTING PERIOD: 16 December 2026 – 26 December 2026 (10 days) CLOSING DATE: 26…"
+  },
+  {
    "title": "Programme Assistant / Officer",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100891",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100891",
@@ -2126,7 +5221,50 @@
    "id": "fad39b14b6d8",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "About IBDE The International Business and Diplomatic Exchange (IBDE) is an Award-winning London-based not-for-profit, membership organisation providing leadership in economic diplomacy and promoting commerce, trade and inv..."
+   "snippet": "About IBDE The International Business and Diplomatic Exchange (IBDE) is an Award-winning London-based not-for-profit, membership organisation providing leadership in economic diplomacy and promoting commerce, trade and inv...",
+   "stale": true
+  },
+  {
+   "title": "Programme Policy Officer (Social Protection Advisor - FCAS)",
+   "url": "https://www.impactpool.org/jobs/1252698",
+   "apply_url": "https://www.impactpool.org/jobs/1252698",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "advisor"
+   ],
+   "id": "48959684decb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Project Analyst (Research) [Open to internal and external applicants]",
+   "url": "https://www.impactpool.org/jobs/714765",
+   "apply_url": "https://www.impactpool.org/jobs/714765",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "research"
+   ],
+   "id": "17ea2da702a4",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Project Coordinator Intern",
@@ -2163,6 +5301,90 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "Project Operations handles all project administration for our consultancy practices and directly impacts our firm's financial health through efficient and swift invoice management. Our focus is on minimizing the administrative burden on project managers and accelerating the cash collection process, all while driving…"
+  },
+  {
+   "title": "Research & Insight Analyst",
+   "url": "https://www.charityjob.co.uk/jobs/the-law-society/research-insight-analyst/1093956",
+   "apply_url": "https://www.charityjob.co.uk/jobs/the-law-society/research-insight-analyst/1093956",
+   "org": "The Law Society, London (Hybrid)",
+   "location": "",
+   "source": "CharityJob",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "CharityJob",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "research"
+   ],
+   "id": "6e71b6ba22be",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Culture Insight Analyst",
+   "url": "https://www.jobs.ac.uk/job/DTX000/research-culture-insight-analyst",
+   "apply_url": "https://www.jobs.ac.uk/job/DTX000/research-culture-insight-analyst",
+   "org": "LASE (University of Greenwich)",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "research"
+   ],
+   "id": "4c7957c88190",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Impact Analyst",
+   "url": "https://www.charityjob.co.uk/jobs/arthritis-uk/research-impact-analyst/1094537",
+   "apply_url": "https://www.charityjob.co.uk/jobs/arthritis-uk/research-impact-analyst/1094537",
+   "org": "Arthritis UK, Multiple Locations (Hybrid)",
+   "location": "",
+   "source": "CharityJob",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "CharityJob",
+   "score": 10,
+   "tags": [
+    "analyst",
+    "research"
+   ],
+   "id": "b7ebdf17712e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Roster - UX Researcher Consultant",
+   "url": "https://www.impactpool.org/jobs/1247604",
+   "apply_url": "https://www.impactpool.org/jobs/1247604",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "researcher",
+    "consultant"
+   ],
+   "id": "b0a5ab23693b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Senior Client Advisor",
@@ -2237,6 +5459,48 @@
    "snippet": "Janes equips defence, government, and industry leaders with objective, accurate, and shareable data and analysis. Our experts combine advanced technology with proven tradecraft to deliver validated and contextual intelligence to assess threats, accelerate decisions, and anticipate change with confidence. We deliver…"
   },
   {
+   "title": "Senior Procurement Specialist and Procurement Specialist - Latin America",
+   "url": "https://reliefweb.int/job/4242328/senior-procurement-specialist-and-procurement-specialist-latin-america",
+   "apply_url": "https://reliefweb.int/job/4242328/senior-procurement-specialist-and-procurement-specialist-latin-america",
+   "org": "DT Global Closing date: 2 Jan 2027 Job Brief Open to Latin American applicants DT Global invites applications for the…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 10,
+   "tags": [
+    "latin america",
+    "spanish"
+   ],
+   "id": "032c4929a551",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Countries: Bolivia (Plurinational State of), Ecuador, Guatemala, Honduras, Suriname Organization: DT Global Closing date: 2 Jan 2027 Job Brief Open to Latin American applicants DT Global invites applications for the following positions for an international donor funded program (MCC) in several Latin American countries…"
+  },
+  {
+   "title": "Strategy & Policy Advisor, Policy Advice Office (PAO)",
+   "url": "https://www.impactpool.org/jobs/1254610",
+   "apply_url": "https://www.impactpool.org/jobs/1254610",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "policy",
+    "advisor"
+   ],
+   "id": "73968a150bbb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Summer Intern, Policy",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100949",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=100949",
@@ -2254,7 +5518,69 @@
    "id": "a2726c64f2d6",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "The UK Finance Summer Intern Programme is ideally suited to ambitious graduates or under graduates who are seeking to pursue a career in policy and who have a strong interest in financial services. The programme offers two to four months of paid w..."
+   "snippet": "The UK Finance Summer Intern Programme is ideally suited to ambitious graduates or under graduates who are seeking to pursue a career in policy and who have a strong interest in financial services. The programme offers two to four months of paid w...",
+   "stale": true
+  },
+  {
+   "title": "UN Women, Regional Feminist Economist consultant, Dakar Senegal.",
+   "url": "https://www.impactpool.org/jobs/1255657",
+   "apply_url": "https://www.impactpool.org/jobs/1255657",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 10,
+   "tags": [
+    "consultant",
+    "economist"
+   ],
+   "id": "2aabd258b47c",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Analyst, Europe Healthcare Strategic Insights",
+   "url": "https://careers.oxfordeconomics.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 9,
+   "tags": [
+    "analyst"
+   ],
+   "id": "c60681e02fd2",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Analyst, Southeast Asia (Vietnam)",
+   "url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/9fa08aae-af96-450e-aec4-ef7c71820532",
+   "apply_url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/9fa08aae-af96-450e-aec4-ef7c71820532",
+   "org": "Eurasia Group",
+   "location": "",
+   "source": "Eurasia Group (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Eurasia Group",
+   "score": 9,
+   "tags": [
+    "analyst"
+   ],
+   "id": "2b8b4f577790",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Associate Consultant- Forensics",
@@ -2298,6 +5624,246 @@
    "snippet": "Opportunity Brunswick Group is seeking an Associate to bolster its growing Digital practice in our New York office. Brunswick’s Digital team leverages expertise in content creation, campaign management, analytics, and digital strategy to help organizations achieve their communications goals. From building LinkedIn…"
   },
   {
+   "title": "Associate, Hong Kong",
+   "url": "https://fgsglobal.com/join-us/opportunities/associate-hong-kong-5295975007",
+   "apply_url": "https://fgsglobal.com/join-us/opportunities/associate-hong-kong-5295975007",
+   "org": "FGS Global",
+   "location": "",
+   "source": "FGS Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "FGS Global",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "166be43b8f79",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Become a Class of 2028 New America Fellow",
+   "url": "https://www.newamerica.org/insights/fellows-program-call-for-applications/",
+   "apply_url": "https://www.newamerica.org/insights/fellows-program-call-for-applications/",
+   "org": "New America",
+   "location": "",
+   "source": "New America (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "New America",
+   "score": 9,
+   "tags": [
+    "fellow"
+   ],
+   "id": "b6c7e9bbe6ba",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Berater / Associate (m/f/d) Strategic Corporate & Transaction Communication",
+   "url": "https://fgsglobal.com/join-us/opportunities/berater-associate-mfd-strategic-corporate-transaction-communication-5087828007",
+   "apply_url": "https://fgsglobal.com/join-us/opportunities/berater-associate-mfd-strategic-corporate-transaction-communication-5087828007",
+   "org": "FGS Global",
+   "location": "",
+   "source": "FGS Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "FGS Global",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "1650f497c716",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Berater / Associate (m/w/d) Strategy & Reputation Communication",
+   "url": "https://fgsglobal.com/join-us/opportunities/berater-associate-mwd-strategy-reputation-communication-5285610007",
+   "apply_url": "https://fgsglobal.com/join-us/opportunities/berater-associate-mwd-strategy-reputation-communication-5285610007",
+   "org": "FGS Global",
+   "location": "",
+   "source": "FGS Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "FGS Global",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "1100e808f6c5",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Billing Associate",
+   "url": "https://fgsglobal.com/join-us/opportunities/billing-associate-4855016007",
+   "apply_url": "https://fgsglobal.com/join-us/opportunities/billing-associate-4855016007",
+   "org": "FGS Global",
+   "location": "",
+   "source": "FGS Global (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "FGS Global",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "9630cb339c63",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Consultancy: Governance and Distributed Network Advisory Services (For Companies)",
+   "url": "https://reliefweb.int/job/4243381/consultancy-governance-and-distributed-network-advisory-services-companies",
+   "apply_url": "https://reliefweb.int/job/4243381/consultancy-governance-and-distributed-network-advisory-services-companies",
+   "org": "Heifer International Closing date: 1 Feb 2027 Request for Proposals: Governance and Distributed Network Advisory…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 9,
+   "tags": [
+    "governance"
+   ],
+   "id": "dfc668eabf4b",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Organization: Heifer International Closing date: 1 Feb 2027 Request for Proposals: Governance and Distributed Network Advisory Services - For individual consultants Please submit your proposals directly to RFP@HEIFER.ORG by February 3rd, 2027 4:00 P.M. Central time following submission requirements listed below. Use…"
+  },
+  {
+   "title": "Data, Monitoring and Reporting Intern",
+   "url": "https://www.impactpool.org/jobs/1254506",
+   "apply_url": "https://www.impactpool.org/jobs/1254506",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "monitoring"
+   ],
+   "id": "125b4e3043ae",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Development Associate",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4658460/HUDSON-INSTITUTE-INC/Development-Associate",
+   "apply_url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4658460/HUDSON-INSTITUTE-INC/Development-Associate",
+   "org": "Hudson Institute",
+   "location": "",
+   "source": "Hudson Institute (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Hudson Institute",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "7aff98f71dc5",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economic and Policy Intern",
+   "url": "https://www.impactpool.org/jobs/1255206",
+   "apply_url": "https://www.impactpool.org/jobs/1255206",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "policy"
+   ],
+   "id": "fec85ccb7d85",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economist (m/w/d) – Economic Consulting",
+   "url": "https://careers.oxfordeconomics.com/en/postings/b7a18b03-dcc9-44c2-817d-16566be02cd0",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/b7a18b03-dcc9-44c2-817d-16566be02cd0",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 9,
+   "tags": [
+    "economist"
+   ],
+   "id": "958bf867f059",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economist - Asia Consulting, Singapore",
+   "url": "https://careers.oxfordeconomics.com/en/postings/1cc149a3-2f21-483c-817d-8cf7d6009d26",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/1cc149a3-2f21-483c-817d-8cf7d6009d26",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 9,
+   "tags": [
+    "economist"
+   ],
+   "id": "303c74a35080",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Economist - Macro Forecasting",
+   "url": "https://careers.oxfordeconomics.com/en/postings/bf47f51f-3024-48ae-88f3-9c8d5cd9fe22",
+   "apply_url": "https://careers.oxfordeconomics.com/en/postings/bf47f51f-3024-48ae-88f3-9c8d5cd9fe22",
+   "org": "Oxford Economics",
+   "location": "",
+   "source": "Oxford Economics (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Oxford Economics",
+   "score": 9,
+   "tags": [
+    "economist"
+   ],
+   "id": "6c24289662c9",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Embedded Global Intelligence and Threat Monitoring Analyst",
    "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
    "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000160899883",
@@ -2316,6 +5882,66 @@
    ],
    "id": "257684aafa24",
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Executive and Admin Support Associate (Sao Paulo)",
+   "url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/68e38024-56ae-4f9f-91cc-eb08a0f089da",
+   "apply_url": "https://ats.rippling.com/en-GB/eurasia-group/jobs/68e38024-56ae-4f9f-91cc-eb08a0f089da",
+   "org": "Eurasia Group",
+   "location": "",
+   "source": "Eurasia Group (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Eurasia Group",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "323b24ba6354",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Policy Intern",
+   "url": "https://www.impactpool.org/jobs/1249181",
+   "apply_url": "https://www.impactpool.org/jobs/1249181",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "policy"
+   ],
+   "id": "ede02de388ce",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "International Trade and Productive Development Policy Analysis Intern",
+   "url": "https://www.impactpool.org/jobs/1253480",
+   "apply_url": "https://www.impactpool.org/jobs/1253480",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "policy"
+   ],
+   "id": "d1178fe2dcf0",
+   "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "snippet": ""
   },
@@ -2340,6 +5966,26 @@
    "snippet": ""
   },
   {
+   "title": "Policy Assistant - Civil Military Relations Assistant",
+   "url": "https://www.impactpool.org/jobs/1254712",
+   "apply_url": "https://www.impactpool.org/jobs/1254712",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "policy"
+   ],
+   "id": "dc3f897a93a1",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Political Analyst",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=101028",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=101028",
@@ -2357,7 +6003,168 @@
    "id": "a359759325e3",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
-   "snippet": "Navigate Politics provides political monitoring services to some of the biggest companies in the UK who trust us to deliver high quality briefings, at times to suit them, through our advanced, human-led service. We are currently recruiting f..."
+   "snippet": "Navigate Politics provides political monitoring services to some of the biggest companies in the UK who trust us to deliver high quality briefings, at times to suit them, through our advanced, human-led service. We are currently recruiting f...",
+   "stale": true
+  },
+  {
+   "title": "Program Coordinator, Market Shaping Accelerator – DC",
+   "url": "https://centerforglobaldevelopment.applytojob.com/apply/ts7OyomLnK/Program-Coordinator-MSA",
+   "apply_url": "https://centerforglobaldevelopment.applytojob.com/apply/ts7OyomLnK/Program-Coordinator-MSA",
+   "org": "Center for Global Development",
+   "location": "",
+   "source": "Center for Global Development (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Center for Global Development",
+   "score": 9,
+   "tags": [
+    "program coordinator"
+   ],
+   "id": "9c359a59bd39",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Programme Assistant",
+   "url": "https://onthinktanks.org/job/programme-assistant-2/",
+   "apply_url": "https://onthinktanks.org/job/programme-assistant-2/",
+   "org": "",
+   "location": "",
+   "source": "On Think Tanks jobs",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "On Think Tanks jobs",
+   "score": 9,
+   "tags": [
+    "programme assistant"
+   ],
+   "id": "000d7208bafa",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "RESEARCH DEPARTMENT ASSISTANT",
+   "url": "https://www.impactpool.org/jobs/1254888",
+   "apply_url": "https://www.impactpool.org/jobs/1254888",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 9,
+   "tags": [
+    "research"
+   ],
+   "id": "b6ee6c09dede",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Fellowships video",
+   "url": "https://www.wilsoncenter.org/video/research-fellowships-wilson-center",
+   "apply_url": "https://www.wilsoncenter.org/video/research-fellowships-wilson-center",
+   "org": "Wilson Center",
+   "location": "",
+   "source": "Wilson Center (careers page)",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Wilson Center",
+   "score": 9,
+   "tags": [
+    "research"
+   ],
+   "id": "8ea8306d9d94",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "THE UNIVERSITY OF HONG KONG: Lecturer in the Centre for Civil Society and Governance",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418429/lecturer-in-the-centre-for-civil-society-and-governance-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418429/lecturer-in-the-centre-for-civil-society-and-governance-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 9,
+   "tags": [
+    "governance"
+   ],
+   "id": "a27352a3b328",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Competitive salary: THE UNIVERSITY OF HONG KONG: The appointee will contribute to the overall teaching and action research effectiveness in a wide spectrum of sustainability-related activities ... Pok Fu Lam, Hong Kong"
+  },
+  {
+   "title": "UNIVERSITY OF VIENNA: Tenure track professorship in History of Democracy and Human Rights since the 18th Century",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/417885/tenure-track-professorship-in-history-of-democracy-and-human-rights-since-the-18th-century/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417885/tenure-track-professorship-in-history-of-democracy-and-human-rights-since-the-18th-century/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-11-20",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 9,
+   "tags": [
+    "human rights"
+   ],
+   "id": "eabf5f1082bc",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "UNIVERSITY OF VIENNA: The University of Vienna invites applications from outstanding scholars who will pursue major, field-shaping research into ... Vienna (Landbezirke) (AT)"
+  },
+  {
+   "title": "WENZHOU - KEAN UNIVERSITY: 2027 Special Education Assistant/Associate Professors of Applied Behavior Analysis (M.A.)",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/417077/2027-special-education-assistant-associate-professors-of-applied-behavior-analysis-m-a-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417077/2027-special-education-assistant-associate-professors-of-applied-behavior-analysis-m-a-/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-10-29",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 9,
+   "tags": [
+    "associate"
+   ],
+   "id": "004b073a6d80",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "$68,000 - $80,000 : WENZHOU - KEAN UNIVERSITY: The Department of Special Education at Wenzhou-Kean University (WKU) is seeking a highly qualified and experienced faculty member ... Wenzhou, China"
+  },
+  {
+   "title": "2026 Research Analyst",
+   "url": "https://www.impactpool.org/jobs/1199669",
+   "apply_url": "https://www.impactpool.org/jobs/1199669",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "f7f39761600d",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Consultant/Senior Consultant",
@@ -2398,6 +6205,26 @@
    "snippet": "The Quincy Institute seeks a detail-oriented Development Intern to support the operations, data integrity, and research functions of a growing fundraising program. This role is central to maintaining accurate donor records, supporting donor stewardship and acknowledgments, and strengthening prospect research as QI…"
   },
   {
+   "title": "IT Security Officer",
+   "url": "https://www.jobs.ac.uk/job/DUA858/it-security-officer",
+   "apply_url": "https://www.jobs.ac.uk/job/DUA858/it-security-officer",
+   "org": "University of Galway",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "security"
+   ],
+   "id": "8f3beb2e7d67",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
    "title": "Interim Scottish Public Affairs Officer – 3-6 month contract",
    "url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=101041",
    "apply_url": "http://www.w4mpjobs.org/JobDetails.aspx?jobid=101041",
@@ -2416,7 +6243,329 @@
    "id": "c811f623c4ff",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "snippet": "The organisation: Disability charity The role: To prepare the campaign for Local Authority elections To attend and represent the upcoming Scottish party conferences To suppo..."
+   "snippet": "The organisation: Disability charity The role: To prepare the campaign for Local Authority elections To attend and represent the upcoming Scottish party conferences To suppo...",
+   "stale": true
+  },
+  {
+   "title": "MACQUARIE UNIVERSITY - SYDNEY AUSTRALIA: Research Fellow in Multi-Spectral Space Domain Awareness",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418657/research-fellow-in-multi-spectral-space-domain-awareness/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418657/research-fellow-in-multi-spectral-space-domain-awareness/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "org": "Times Higher Education Jobs",
+   "location": "",
+   "source": "Times Higher Education Jobs",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Times Higher Education Jobs",
+   "score": 8,
+   "tags": [
+    "research fellow"
+   ],
+   "id": "9f912cc1aa91",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "$127,138 – $150,425 plus 17% superannuation: MACQUARIE UNIVERSITY - SYDNEY AUSTRALIA: Turn precision optical measurement on the objects moving through Earth orbit and lead the team that does it. North Ryde, Australia"
+  },
+  {
+   "title": "Market Research Analyst (Insights Coordinator)",
+   "url": "https://www.charityjob.co.uk/jobs/university-of-exeter-students-guild/market-research-analyst-insights-coordinator-/1093348",
+   "apply_url": "https://www.charityjob.co.uk/jobs/university-of-exeter-students-guild/market-research-analyst-insights-coordinator-/1093348",
+   "org": "University of Exeter Students' Guild, Exeter, Devon (Hybrid)",
+   "location": "",
+   "source": "CharityJob",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "CharityJob",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "96dd4b91e894",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "POLITICAL AFFAIRS OFFICER",
+   "url": "https://www.impactpool.org/jobs/1255204",
+   "apply_url": "https://www.impactpool.org/jobs/1255204",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "political affairs"
+   ],
+   "id": "700e40e86237",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "PhD Studentship: CENTA 2027-B28 AI-Enhanced Global Hydrological Modelling for Assessing UK Water Security Threats",
+   "url": "https://www.jobs.ac.uk/job/DTQ938/phd-studentship-centa-2027-b28-ai-enhanced-global-hydrological-modelling-for-assessing-uk-water-security-threats",
+   "apply_url": "https://www.jobs.ac.uk/job/DTQ938/phd-studentship-centa-2027-b28-ai-enhanced-global-hydrological-modelling-for-assessing-uk-water-security-threats",
+   "org": "University of Birmingham",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "security"
+   ],
+   "id": "7d2cf0fbe683",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Policy Analyst (Monetary Policy)",
+   "url": "https://www.jobs.ac.uk/job/DUB672/policy-analyst-monetary-policy",
+   "apply_url": "https://www.jobs.ac.uk/job/DUB672/policy-analyst-monetary-policy",
+   "org": "London School of Economics and Political Science",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "policy analyst"
+   ],
+   "id": "de26cfff6c54",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Policy Analyst (Nature, Economic and Fiscal)",
+   "url": "https://www.jobs.ac.uk/job/DTY981/policy-analyst-nature-economic-and-fiscal",
+   "apply_url": "https://www.jobs.ac.uk/job/DTY981/policy-analyst-nature-economic-and-fiscal",
+   "org": "London School of Economics and Political Science",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "policy analyst"
+   ],
+   "id": "484eb5d4e664",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Political Affairs Officer (Temporary Job Opening)",
+   "url": "https://www.impactpool.org/jobs/1255048",
+   "apply_url": "https://www.impactpool.org/jobs/1255048",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "political affairs"
+   ],
+   "id": "0a743c52e0ea",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Regional Medical Consultant ( CST III )",
+   "url": "https://reliefweb.int/job/4244093/regional-medical-consultant-cst-iii",
+   "apply_url": "https://reliefweb.int/job/4244093/regional-medical-consultant-cst-iii",
+   "org": "World Food Programme Closing date: 5 Jan 2027 DEADLINE FOR APPLICATIONS 5 January 2027-23:59-GMT-05:00 Eastern Standard…",
+   "location": "",
+   "source": "ReliefWeb",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "category": "intl",
+   "source_name": "ReliefWeb",
+   "score": 8,
+   "tags": [
+    "consultant",
+    "conflict"
+   ],
+   "id": "f3335b815162",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Panama Organization: World Food Programme Closing date: 5 Jan 2027 DEADLINE FOR APPLICATIONS 5 January 2027-23:59-GMT-05:00 Eastern Standard Time (Panama) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified…"
+  },
+  {
+   "title": "Research Analyst",
+   "url": "https://www.impactpool.org/jobs/1254330",
+   "apply_url": "https://www.impactpool.org/jobs/1254330",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "733a752f37b8",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Analyst",
+   "url": "https://www.charityjob.co.uk/jobs/harris-federation/research-analyst/1093998",
+   "apply_url": "https://www.charityjob.co.uk/jobs/harris-federation/research-analyst/1093998",
+   "org": "Harris Federation, London (Hybrid)",
+   "location": "",
+   "source": "CharityJob",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "CharityJob",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "81afc837d9f0",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Analyst I/II",
+   "url": "https://www.impactpool.org/jobs/1255320",
+   "apply_url": "https://www.impactpool.org/jobs/1255320",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "3c9d2426e36e",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Analyst under the Research Analyst Program (RAP)",
+   "url": "https://www.impactpool.org/jobs/1199668",
+   "apply_url": "https://www.impactpool.org/jobs/1199668",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "research analyst"
+   ],
+   "id": "523cf746e0e7",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Fellow - Fixed term contract until October 2029",
+   "url": "https://www.jobs.ac.uk/job/DTZ099/research-fellow-fixed-term-contract-until-october-2029",
+   "apply_url": "https://www.jobs.ac.uk/job/DTZ099/research-fellow-fixed-term-contract-until-october-2029",
+   "org": "Birmingham City University",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "research fellow"
+   ],
+   "id": "5eb3399a1567",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Fellow I/II",
+   "url": "https://www.impactpool.org/jobs/1243469",
+   "apply_url": "https://www.impactpool.org/jobs/1243469",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "research fellow"
+   ],
+   "id": "8d334621d436",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Fellow in Financial Secrecy, Real Estate and Investment Funds",
+   "url": "https://www.jobs.ac.uk/job/DTZ081/research-fellow-in-financial-secrecy-real-estate-and-investment-funds",
+   "apply_url": "https://www.jobs.ac.uk/job/DTZ081/research-fellow-in-financial-secrecy-real-estate-and-investment-funds",
+   "org": "University of Portsmouth",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "research fellow"
+   ],
+   "id": "8e38a86c2fd4",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Research Fellow in Ophthalmic Epidemiology",
+   "url": "https://www.jobs.ac.uk/job/DTW718/research-fellow-in-ophthalmic-epidemiology",
+   "apply_url": "https://www.jobs.ac.uk/job/DTW718/research-fellow-in-ophthalmic-epidemiology",
+   "org": "Queen's University Belfast",
+   "location": "",
+   "source": "jobs.ac.uk",
+   "posted": null,
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "jobs.ac.uk",
+   "score": 8,
+   "tags": [
+    "research fellow"
+   ],
+   "id": "6c025d8d4bfb",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
   },
   {
    "title": "Researcher",
@@ -2436,7 +6585,90 @@
    "id": "3eca431a08f8",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "snippet": "Reports to : Head of Advocacy Job purpose Lead on research work, translating evidence generated through casework into statistical analysis and clear narratives that set out how detention policies affect detained people <br ..."
+   "snippet": "Reports to : Head of Advocacy Job purpose Lead on research work, translating evidence generated through casework into statistical analysis and clear narratives that set out how detention policies affect detained people <br ...",
+   "stale": true
+  },
+  {
+   "title": "Roster - Senior CIRT Governance and Policy Consultant",
+   "url": "https://www.impactpool.org/jobs/1247590",
+   "apply_url": "https://www.impactpool.org/jobs/1247590",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "policy",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "governance",
+    "policy",
+    "consultant"
+   ],
+   "id": "ddf3d513f269",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Security Analyst [Open to internal and external applicants]",
+   "url": "https://www.impactpool.org/jobs/716711",
+   "apply_url": "https://www.impactpool.org/jobs/716711",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "risk",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "security analyst"
+   ],
+   "id": "1bf957e24c0a",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Security Officer",
+   "url": "https://www.impactpool.org/jobs/1252675",
+   "apply_url": "https://www.impactpool.org/jobs/1252675",
+   "org": "",
+   "location": "",
+   "source": "Impactpool",
+   "posted": null,
+   "deadline": null,
+   "category": "intl",
+   "source_name": "Impactpool",
+   "score": 8,
+   "tags": [
+    "security"
+   ],
+   "id": "6c6a4b6f3bb6",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Conservation Research Assistant (Madagascar)",
+   "url": "https://reliefweb.int/job/4239587/senior-conservation-research-assistant-madagascar",
+   "apply_url": "https://reliefweb.int/job/4239587/senior-conservation-research-assistant-madagascar",
+   "org": "SEED Madagascar Closing date: 8 Jan 2027 Position Overview: This is a rare opportunity to live and work in Madagascar,…",
+   "location": "Fort Dauphin, Madagascar Timeframe : 24 months with potential to extend; Terms and conditions: Local salary to support…",
+   "source": "ReliefWeb",
+   "posted": "2026-11-23",
+   "deadline": null,
+   "category": "thinktank",
+   "source_name": "ReliefWeb",
+   "score": 8,
+   "tags": [
+    "research assistant"
+   ],
+   "id": "c68d5bc02170",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "Country: Madagascar Organization: SEED Madagascar Closing date: 8 Jan 2027 Position Overview: This is a rare opportunity to live and work in Madagascar, one of the world’s most biodiverse and conservation-critical regions, leading long-term, field-based research in a remote setting. We are seeking a highly motivated…"
   },
   {
    "title": "Senior Consultant, Privacy and Cybersecurity",
@@ -2457,6 +6689,27 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "snippet": "We seek an experienced privacy professional to join our Digital Risks practice as a Senior Consultant. The successful candidate will drive privacy program engagements for multinational clients, from assessment and design through implementation. The role will also extend into the wider Digital Risks practice, including…"
+  },
+  {
+   "title": "Senior Researcher, Kenya",
+   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8994115002",
+   "apply_url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8994115002",
+   "org": "Human Rights Watch",
+   "location": "Nairobi, Nairobi, Kenya",
+   "source": "Human Rights Watch (Greenhouse)",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "conflict",
+   "source_name": "Human Rights Watch",
+   "score": 8,
+   "tags": [
+    "researcher",
+    "security"
+   ],
+   "id": "2b4dfc4b2aed",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "snippet": "JOB VACANCY Senior Researcher, Kenya Africa Division Nairobi, Kenya Application Deadline: 10 January 2027 The Africa Division of Human Rights Watch (HRW) is seeking a Senior Africa Researcher covering Kenya. The Africa Division is part of the Program Department, which consists of 14 regional and thematic divisions.…"
   }
  ]
 }
