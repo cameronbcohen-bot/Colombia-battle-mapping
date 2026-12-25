@@ -10,7 +10,8 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://airwars.org/"
+   "https://airwars.org/",
+   "https://airwars.org/about/work-with-us"
   ]
  },
  "Americas Society / Council of the Americas": {
@@ -136,9 +137,7 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.cgdev.org/",
-   "https://www.cgdev.org/careers",
-   "https://www.cgdev.org/topics/jobs-firms-and-growth"
+   "https://www.cgdev.org/"
   ]
  },
  "Centre for European Reform": {
@@ -431,7 +430,8 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://igarape.org.br/"
+   "https://igarape.org.br/",
+   "https://igarape.org.br/en/opportunities/"
   ]
  },
  "InSight Crime": {
@@ -612,11 +612,13 @@
   ]
  },
  "Prescient": {
-  "ats": [],
-  "checked": "2026-12-25",
-  "pages": [
-   "https://prescient.com/"
-  ]
+  "ats": [
+   [
+    "bamboohr",
+    "prescient"
+   ]
+  ],
+  "checked": "2026-12-25"
  },
  "Quincy Institute": {
   "ats": [
@@ -730,7 +732,7 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.thesoufancenter.org/"
+   "https://thesoufancenter.org/"
   ]
  },
  "Stimson Center": {
@@ -779,7 +781,7 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.transparency.org/"
+   "https://www.transparency.org/en/"
   ]
  },
  "USIP": {

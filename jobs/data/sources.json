@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:59+00:00",
+ "updated": "2026-12-25T18:05+00:00",
  "sources": [
   {
    "status": "error",
@@ -31,13 +31,6 @@
   },
   {
    "status": "error",
-   "note": "RSS: HTTP 200 text/html from https://www.theguardian.com/help/insideguardian/2026/sep/02/an-update-on-guardia: 'An update on Guardian Jobs | | The Guardian <meta' | listing page had no links matching ",
-   "name": "Guardian Jobs",
-   "kind": "feed",
-   "kept": 0
-  },
-  {
-   "status": "error",
    "note": "home page unreachable: HTTP 403 text/html from https://www.iiss.org/: 'Attention Required! | Cloudflare <meta name=\"viewport\" conten'; browser got HTTP 403",
    "name": "IISS",
    "kind": "employer",
@@ -45,7 +38,7 @@
   },
   {
    "status": "error",
-   "note": "listing page had no links matching idealist\\.org/en/(?:nonprofit-)?job/: https://www.idealist.org/en/jobs?q=political+risk ' Best Jobs Near You, Remote Jobs, Nonprofit Jobs - Idealist <link rel=\"modul",
+   "note": "listing page (http, 127518 chars, 48 links) had none matching idealist\\.org/en/(?:nonprofit-)?job/; sample: https://www.idealist.org/en/days/get-involved ; https://www.idealist.org/en/jobs ; https://w",
    "name": "Idealist",
    "kind": "feed",
    "kept": 0
@@ -66,22 +59,15 @@
   },
   {
    "status": "error",
-   "note": "listing page had no links matching unjobs\\.org/vacancies/\\d+: https://unjobs.org/themes/peace-and-security ' Peace and Security | UNjobs jQuery(document).ready(function() { $(\"time.timeago\").timeago()",
+   "note": "listing page (http, 21227 chars, 7 links) had none matching unjobs\\.org/vacancies/\\d+; sample: https://unjobs.org/news/peace-and-security ; https://unjobs.org/themes/peace-and-security/0",
    "name": "UNjobs (peace & security)",
    "kind": "feed",
    "kept": 0
   },
   {
    "status": "error",
-   "note": "listing page had no links matching unjobs\\.org/vacancies/\\d+: https://unjobs.org/themes/political-affairs ' Political Affairs | UNjobs jQuery(document).ready(function() { $(\"time.timeago\").timeago(); ",
+   "note": "listing page (http, 21215 chars, 7 links) had none matching unjobs\\.org/vacancies/\\d+; sample: https://unjobs.org/news/political-affairs ; https://unjobs.org/themes/political-affairs/0",
    "name": "UNjobs (political affairs)",
-   "kind": "feed",
-   "kept": 0
-  },
-  {
-   "status": "error",
-   "note": "RSS: HTTP 200 text/xml from https://www.w4mpjobs.org/rss.aspx: 'ï»¿ W4MPJobs - Current Jobs RSS Feed http://www.w4mpjobs.org Work for MP Job Adverts Copyr'",
-   "name": "W4MP Jobs",
    "kind": "feed",
    "kept": 0
   },
@@ -89,7 +75,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.acleddata.com/",
    "found": 0,
-   "secs": 0.5,
+   "secs": 4.1,
    "name": "ACLED",
    "kind": "employer",
    "kept": 0
@@ -103,9 +89,9 @@
   },
   {
    "status": "ok",
-   "note": "careers page links; nothing job-like on 1 page(s): https://airwars.org/",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://airwars.org/, https://airwars.org/about/work-with-us",
    "found": 0,
-   "secs": 0.3,
+   "secs": 26.4,
    "name": "Airwars",
    "kind": "employer",
    "kept": 0
@@ -114,7 +100,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.as-coa.org/",
    "found": 0,
-   "secs": 61.4,
+   "secs": 44.7,
    "name": "Americas Society / Council of the Americas",
    "kind": "employer",
    "kept": 0
@@ -123,34 +109,34 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 14,
-   "secs": 35.5,
+   "secs": 28.6,
    "name": "Atlantic Council",
    "kind": "employer",
    "kept": 4
   },
   {
    "status": "ok",
-   "note": "greenhouse:babelstreet (detected)",
+   "note": "greenhouse:babelstreet",
    "found": 9,
-   "secs": 14.7,
+   "secs": 0.3,
    "name": "Babel Street",
    "kind": "employer",
    "kept": 1
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://bgsdc.com/, https://bgsdc.com/careers/",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://bgsdc.com/, https://bgsdc.com/careers/ | sample links: View Open Jobs on LinkedIn -> https://www.linkedin.com/company/beacon-global-strategies-llc/jobs/",
    "found": 0,
-   "secs": 9.4,
+   "secs": 10.5,
    "name": "Beacon Global Strategies",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 4 page(s): https://www.bc-community.org/, https://www.bc-community.org/projects-opportunities, https://www.bellingcat.com/, https://www.bellingcat.com/about/careers",
+   "note": "careers page links (browser); nothing job-like on 4 page(s): https://www.bc-community.org/, https://www.bc-community.org/projects-opportunities, https://www.bellingcat.com/, https://www.bellingcat.com/about/careers | sample links: Projects & Opportunities -> https://www.bc-community.org/projects-opportunities ; Bellingcat’s Online Open Source Investig -> https://www.bc-community.org/projects-opportunities/bellingcats-online-open-source-investi ; Bellingcat’s Online Open Source Investig -> https://www.bc-community.org/projects-opportunities/bellingcats-online-open-source-investi ; here -> https://www.bc-community.org/projects-opportunities/bellingcats-online-open-source-investi",
    "found": 0,
-   "secs": 61.9,
+   "secs": 67.6,
    "name": "Bellingcat",
    "kind": "employer",
    "kept": 0
@@ -159,7 +145,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://bfpg.co.uk/, https://bfpg.co.uk/careers",
    "found": 0,
-   "secs": 20.5,
+   "secs": 12.5,
    "name": "British Foreign Policy Group",
    "kind": "employer",
    "kept": 0
@@ -177,7 +163,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.bruegel.org/",
    "found": 0,
-   "secs": 50.6,
+   "secs": 45.1,
    "name": "Bruegel",
    "kind": "employer",
    "kept": 0
@@ -186,7 +172,7 @@
    "status": "ok",
    "note": "greenhouse:brunswickgroup",
    "found": 36,
-   "secs": 0.1,
+   "secs": 0.2,
    "name": "Brunswick Group",
    "kind": "employer",
    "kept": 10
@@ -195,7 +181,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.cidob.org/",
    "found": 0,
-   "secs": 1.0,
+   "secs": 6.1,
    "name": "CIDOB",
    "kind": "employer",
    "kept": 0
@@ -204,7 +190,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 3,
-   "secs": 22.9,
+   "secs": 20.1,
    "name": "CNA",
    "kind": "employer",
    "kept": 0
@@ -213,7 +199,7 @@
    "status": "ok",
    "note": "bamboohr:cnas",
    "found": 9,
-   "secs": 0.2,
+   "secs": 0.5,
    "name": "CNAS",
    "kind": "employer",
    "kept": 2
@@ -222,7 +208,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 1,
-   "secs": 0.6,
+   "secs": 0.3,
    "name": "CSIS",
    "kind": "employer",
    "kept": 0
@@ -238,18 +224,18 @@
   },
   {
    "status": "ok",
-   "note": "careers page links (browser)",
-   "found": 9,
-   "secs": 98.3,
+   "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.cgdev.org/",
+   "found": 0,
+   "secs": 42.5,
    "name": "Center for Global Development",
    "kind": "employer",
-   "kept": 2
+   "kept": 0
   },
   {
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.cer.eu/",
    "found": 0,
-   "secs": 0.9,
+   "secs": 5.5,
    "name": "Centre for European Reform",
    "kind": "employer",
    "kept": 0
@@ -258,16 +244,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.hdcentre.org/?ki-cf-botcl=1",
    "found": 0,
-   "secs": 58.9,
+   "secs": 56.6,
    "name": "Centre for Humanitarian Dialogue",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.info-res.org/, https://www.info-res.org/afghan-witness/reports/?category_tag=unemployment",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.info-res.org/, https://www.info-res.org/afghan-witness/reports/?category_tag=unemployment | sample links: Careers -> https://www.info-res.org/careers/",
    "found": 0,
-   "secs": 29.6,
+   "secs": 25.2,
    "name": "Centre for Information Resilience",
    "kind": "employer",
    "kept": 0
@@ -276,7 +262,7 @@
    "status": "ok",
    "note": "listing page",
    "found": 18,
-   "secs": 0.8,
+   "secs": 1.4,
    "name": "CharityJob",
    "kind": "feed",
    "kept": 4
@@ -284,8 +270,8 @@
   {
    "status": "ok",
    "note": "careers page links (browser)",
-   "found": 7,
-   "secs": 116.8,
+   "found": 8,
+   "secs": 87.8,
    "name": "Chatham House",
    "kind": "employer",
    "kept": 5
@@ -294,16 +280,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.clingendael.org/",
    "found": 0,
-   "secs": 55.3,
+   "secs": 57.5,
    "name": "Clingendael",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.c-r.org/, https://www.c-r.org/jobs",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.c-r.org/, https://www.c-r.org/jobs | sample links: CharityJob -> http://www.charityjob.co.uk ; Ethical Jobs. -> https://www.ethicaljobs.com.au/",
    "found": 0,
-   "secs": 20.8,
+   "secs": 20.2,
    "name": "Conciliation Resources",
    "kind": "employer",
    "kept": 0
@@ -312,7 +298,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.conflictarm.com/, https://www.conflictarm.com/vacancies/",
    "found": 0,
-   "secs": 21.8,
+   "secs": 18.1,
    "name": "Conflict Armament Research",
    "kind": "employer",
    "kept": 0
@@ -321,7 +307,7 @@
    "status": "ok",
    "note": "workable:control-risks-6",
    "found": 145,
-   "secs": 0.4,
+   "secs": 0.6,
    "name": "Control Risks",
    "kind": "employer",
    "kept": 69
@@ -330,7 +316,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 15,
-   "secs": 1.0,
+   "secs": 1.2,
    "name": "Council on Foreign Relations",
    "kind": "employer",
    "kept": 13
@@ -339,25 +325,25 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 8,
-   "secs": 30.7,
+   "secs": 28.4,
    "name": "Crisis24",
    "kind": "employer",
    "kept": 1
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 3 page(s): https://dgagroup.com/, https://dgagroup.com/careers/, https://dgahr.rec.pro.ukg.net/DEN1502DGBV/JobBoard/35d54f2b-b9c1-442f-9403-035c369c012b/?q=&o=postedDateDesc",
+   "note": "careers page links (browser); nothing job-like on 3 page(s): https://dgagroup.com/, https://dgagroup.com/careers/, https://dgahr.rec.pro.ukg.net/DEN1502DGBV/JobBoard/35d54f2b-b9c1-442f-9403-035c369c012b/?q=&o=postedDateDesc | sample links: Corporate Positioning & Campaigns -> https://dgagroup.com/service/corporate-positioning-campaigns/ ; Click here to return to the DGA Careers  -> https://dgagroup.com/careers/",
    "found": 0,
-   "secs": 29.6,
+   "secs": 29.5,
    "name": "DGA Group",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.dowjones.com/business-intelligence/risk/products/dragonfly/, https://www.dowjones.com/company/careers/, https://www.dowjones.com/equal-opportunity/",
+   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.dowjones.com/business-intelligence/risk/products/dragonfly/, https://www.dowjones.com/company/careers/, https://www.dowjones.com/equal-opportunity/ | sample links: Search jobs -> https://dowjones.jobs/ ; Equal Opportunity -> https://www.dowjones.com/equal-opportunity/ ; Careers -> https://www.dowjones.com/company/careers/",
    "found": 0,
-   "secs": 29.4,
+   "secs": 31.0,
    "name": "Dragonfly",
    "kind": "employer",
    "kept": 0
@@ -366,7 +352,7 @@
    "status": "ok",
    "note": "personio:ecfr",
    "found": 2,
-   "secs": 0.8,
+   "secs": 0.1,
    "name": "ECFR",
    "kind": "employer",
    "kept": 1
@@ -375,7 +361,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.eiu.com/n/, https://www.eiu.com/n/who-we-help/corporates/",
    "found": 0,
-   "secs": 20.0,
+   "secs": 16.8,
    "name": "Economist Intelligence (EIU)",
    "kind": "employer",
    "kept": 0
@@ -384,7 +370,7 @@
    "status": "ok",
    "note": "listing page (browser) + rss",
    "found": 15,
-   "secs": 42.6,
+   "secs": 42.3,
    "name": "Economist Jobs",
    "kind": "feed",
    "kept": 0
@@ -393,7 +379,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 11,
-   "secs": 34.5,
+   "secs": 25.2,
    "name": "Eurasia Group",
    "kind": "employer",
    "kept": 3
@@ -402,7 +388,7 @@
    "status": "ok",
    "note": "listing page",
    "found": 144,
-   "secs": 5.6,
+   "secs": 6.2,
    "name": "EuroBrussels",
    "kind": "feed",
    "kept": 18
@@ -411,7 +397,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 1,
-   "secs": 18.6,
+   "secs": 16.9,
    "name": "European Policy Centre",
    "kind": "employer",
    "kept": 1
@@ -420,7 +406,7 @@
    "status": "ok",
    "note": "greenhouse:exiger",
    "found": 51,
-   "secs": 0.5,
+   "secs": 1.0,
    "name": "Exiger",
    "kind": "employer",
    "kept": 6
@@ -429,7 +415,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 17,
-   "secs": 28.3,
+   "secs": 25.4,
    "name": "FGS Global",
    "kind": "employer",
    "kept": 5
@@ -438,7 +424,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 16,
-   "secs": 2.0,
+   "secs": 2.7,
    "name": "Fitch Solutions (BMI)",
    "kind": "employer",
    "kept": 2
@@ -447,7 +433,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://fiscalnote.com/join-us, https://frontierview.com/",
    "found": 0,
-   "secs": 19.7,
+   "secs": 17.9,
    "name": "FrontierView",
    "kind": "employer",
    "kept": 0
@@ -456,7 +442,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 14,
-   "secs": 0.5,
+   "secs": 0.8,
    "name": "Fundación Ideas para la Paz",
    "kind": "employer",
    "kept": 0
@@ -465,16 +451,16 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.pares.com.co/",
    "found": 0,
-   "secs": 2.0,
+   "secs": 10.0,
    "name": "Fundación Paz y Reconciliación (Pares)",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.genevacall.org/, https://www.genevacall.org/careers/, https://www.genevacall.org/work-with-us/",
+   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.genevacall.org/, https://www.genevacall.org/careers/, https://www.genevacall.org/work-with-us/ | sample links: Careers -> https://www.genevacall.org/careers/",
    "found": 0,
-   "secs": 43.3,
+   "secs": 40.6,
    "name": "Geneva Call",
    "kind": "employer",
    "kept": 0
@@ -483,7 +469,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 4,
-   "secs": 0.3,
+   "secs": 1.6,
    "name": "German Marshall Fund",
    "kind": "employer",
    "kept": 3
@@ -492,7 +478,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.global-counsel.com/",
    "found": 0,
-   "secs": 0.9,
+   "secs": 3.9,
    "name": "Global Counsel",
    "kind": "employer",
    "kept": 0
@@ -501,16 +487,16 @@
    "status": "ok",
    "note": "careers page links",
    "found": 7,
-   "secs": 1.5,
+   "secs": 1.4,
    "name": "Global Guardian",
    "kind": "employer",
    "kept": 2
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://globalinitiative.net/, https://globalinitiative.net/about-us/careers/",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://globalinitiative.net/, https://globalinitiative.net/about-us/careers/ | sample links: Chamada para candidaturas: Subsídios com -> https://globalinitiative.net/wp-content/uploads/2026/03/10.03.26-Call-for-apps-Mozambique- ; Call for applications: Mekong career acc -> https://globalinitiative.net/wp-content/uploads/2026/05/Call-for-Applications_Career-Accel",
    "found": 0,
-   "secs": 19.2,
+   "secs": 19.1,
    "name": "Global Initiative Against Transnational Organized Crime",
    "kind": "employer",
    "kept": 0
@@ -519,7 +505,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://gnet-research.org/",
    "found": 0,
-   "secs": 1.4,
+   "secs": 13.6,
    "name": "Global Network on Extremism and Technology",
    "kind": "employer",
    "kept": 0
@@ -528,7 +514,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 1,
-   "secs": 34.2,
+   "secs": 30.0,
    "name": "Global Witness",
    "kind": "employer",
    "kept": 0
@@ -537,7 +523,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.hakluyt.com/",
    "found": 0,
-   "secs": 1.0,
+   "secs": 21.5,
    "name": "Hakluyt",
    "kind": "employer",
    "kept": 0
@@ -546,16 +532,16 @@
    "status": "ok",
    "note": "careers page links",
    "found": 4,
-   "secs": 0.7,
+   "secs": 0.5,
    "name": "Hudson Institute",
    "kind": "employer",
    "kept": 1
   },
   {
    "status": "ok",
-   "note": "greenhouse:humanrightswatch (detected)",
+   "note": "greenhouse:humanrightswatch",
    "found": 19,
-   "secs": 47.0,
+   "secs": 0.1,
    "name": "Human Rights Watch",
    "kind": "employer",
    "kept": 9
@@ -564,7 +550,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.icrc.org/en",
    "found": 0,
-   "secs": 0.2,
+   "secs": 7.2,
    "name": "ICRC",
    "kind": "employer",
    "kept": 0
@@ -573,16 +559,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.ifri.org/",
    "found": 0,
-   "secs": 65.5,
+   "secs": 60.9,
    "name": "IFRI",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links; nothing job-like on 1 page(s): https://igarape.org.br/",
+   "note": "careers page links; nothing job-like on 2 page(s): https://igarape.org.br/, https://igarape.org.br/en/opportunities/",
    "found": 0,
-   "secs": 2.2,
+   "secs": 67.2,
    "name": "Igarapé Institute",
    "kind": "employer",
    "kept": 0
@@ -591,7 +577,7 @@
    "status": "ok",
    "note": "listing page",
    "found": 240,
-   "secs": 3.3,
+   "secs": 4.0,
    "name": "Impactpool",
    "kind": "feed",
    "kept": 66
@@ -600,7 +586,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 4,
-   "secs": 0.5,
+   "secs": 0.6,
    "name": "InSight Crime",
    "kind": "employer",
    "kept": 2
@@ -609,7 +595,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://indepaz.org.co/",
    "found": 0,
-   "secs": 3.7,
+   "secs": 33.9,
    "name": "Indepaz",
    "kind": "employer",
    "kept": 0
@@ -618,7 +604,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.economicsandpeace.org/, https://www.economicsandpeace.org/about/jobs-and-internships/",
    "found": 0,
-   "secs": 20.5,
+   "secs": 19.1,
    "name": "Institute for Economics and Peace",
    "kind": "employer",
    "kept": 0
@@ -627,7 +613,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 2,
-   "secs": 1.6,
+   "secs": 0.8,
    "name": "Institute for Government",
    "kind": "employer",
    "kept": 0
@@ -636,7 +622,7 @@
    "status": "ok",
    "note": "recruitee:isdglobal",
    "found": 5,
-   "secs": 0.3,
+   "secs": 0.6,
    "name": "Institute for Strategic Dialogue",
    "kind": "employer",
    "kept": 3
@@ -645,16 +631,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://understandingwar.org/",
    "found": 0,
-   "secs": 62.4,
+   "secs": 46.2,
    "name": "Institute for the Study of War",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.iadb.org/en, https://www.iadb.org/en/how-we-can-work-together/work-us/shape-impactful-career-us",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.iadb.org/en, https://www.iadb.org/en/how-we-can-work-together/work-us/shape-impactful-career-us | sample links: Español -> https://www.iadb.org/es/como-trabajar-juntos/oportunidades-de-empleo/desarrolla-una-carrer ; Français -> https://www.iadb.org/fr/comment-pouvons-nous-travailler-ensemble/opportunites-demploi/fait",
    "found": 0,
-   "secs": 19.8,
+   "secs": 13.5,
    "name": "Inter-American Development Bank",
    "kind": "employer",
    "kept": 0
@@ -663,7 +649,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 3 page(s): https://thedialogue.org/, https://thedialogue.org/careers, https://thedialogue.org/careers/",
    "found": 0,
-   "secs": 55.7,
+   "secs": 41.9,
    "name": "Inter-American Dialogue",
    "kind": "employer",
    "kept": 0
@@ -672,7 +658,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.international-alert.org/, https://www.international-alert.org/about/jobs/",
    "found": 0,
-   "secs": 18.6,
+   "secs": 14.7,
    "name": "International Alert",
    "kind": "employer",
    "kept": 0
@@ -681,7 +667,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.crisisgroup.org/",
    "found": 0,
-   "secs": 62.7,
+   "secs": 50.9,
    "name": "International Crisis Group",
    "kind": "employer",
    "kept": 0
@@ -690,7 +676,7 @@
    "status": "ok",
    "note": "smartrecruiters:Iqarus",
    "found": 26,
-   "secs": 0.5,
+   "secs": 0.7,
    "name": "International SOS",
    "kind": "employer",
    "kept": 0
@@ -699,7 +685,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 1,
-   "secs": 0.5,
+   "secs": 0.9,
    "name": "Interpeace",
    "kind": "employer",
    "kept": 1
@@ -708,25 +694,25 @@
    "status": "ok",
    "note": "greenhouse:janes",
    "found": 8,
-   "secs": 0.4,
+   "secs": 0.1,
    "name": "Janes",
    "kind": "employer",
    "kept": 2
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://careers.kroll.com/en, https://www.kroll.com/en",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://careers.kroll.com/en, https://www.kroll.com/en | sample links: Find jobs -> https://careers.kroll.com/listing-page?keyword=&location= ; Explore More -> https://careers.kroll.com/en/listing-page?keyword=&location=&experiencelevel=Experienced ; Explore More -> https://careers.kroll.com/en/listing-page?keyword=&location=&experiencelevel=EarlyCareers",
    "found": 0,
-   "secs": 17.1,
+   "secs": 14.5,
    "name": "Kroll",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 1 page(s): https://jobs.lse.ac.uk/",
+   "note": "careers page links (browser); nothing job-like on 1 page(s): https://jobs.lse.ac.uk/ | sample links: here -> https://info.lse.ac.uk/lse-jobs ; How to Apply -> https://info.lse.ac.uk/staff/divisions/Human-Resources/Assets/Documents/Anonymised-Applica ; terms and conditions -> https://jobs.lse.ac.uk/V2/UserControls/TermsAndConditions ; data protection statement -> https://jobs.lse.ac.uk/V2/UserControls/DataProtection ; Contact Us - Application Query -> https://jobs.lse.ac.uk/V2/UserControls/ContactUs ; Terms and Conditions -> https://jobs.lse.ac.uk/V2/UserControls/TermsAndConditions",
    "found": 0,
-   "secs": 21.6,
+   "secs": 19.1,
    "name": "LSE IDEAS & LSE research centres",
    "kind": "employer",
    "kept": 0
@@ -735,7 +721,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 6,
-   "secs": 10.0,
+   "secs": 11.8,
    "name": "New America",
    "kind": "employer",
    "kept": 5
@@ -744,7 +730,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 12,
-   "secs": 2.5,
+   "secs": 3.6,
    "name": "ODI Global",
    "kind": "employer",
    "kept": 12
@@ -753,16 +739,16 @@
    "status": "ok",
    "note": "listing page",
    "found": 15,
-   "secs": 6.6,
+   "secs": 7.1,
    "name": "On Think Tanks jobs",
    "kind": "feed",
    "kept": 3
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.dowjones.com/business-intelligence/risk/products/oxford-analytica-daily-brief/, https://www.dowjones.com/company/careers/, https://www.dowjones.com/equal-opportunity/",
+   "note": "careers page links (browser); nothing job-like on 3 page(s): https://www.dowjones.com/business-intelligence/risk/products/oxford-analytica-daily-brief/, https://www.dowjones.com/company/careers/, https://www.dowjones.com/equal-opportunity/ | sample links: Search jobs -> https://dowjones.jobs/ ; Equal Opportunity -> https://www.dowjones.com/equal-opportunity/ ; Careers -> https://www.dowjones.com/company/careers/",
    "found": 0,
-   "secs": 25.5,
+   "secs": 19.5,
    "name": "Oxford Analytica",
    "kind": "employer",
    "kept": 0
@@ -771,16 +757,16 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 24,
-   "secs": 31.6,
+   "secs": 26.3,
    "name": "Oxford Economics",
    "kind": "employer",
    "kept": 9
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.prio.org/, https://www.prio.org/about/careers",
+   "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.prio.org/, https://www.prio.org/about/careers | sample links: which you can read about here -> https://www.prio.org/about/careers/principles ; Read more about PRIO’s -> https://www.prio.org/about/careers/charterandcode ; commitment to implementing the Charter a -> https://www.prio.org/about/careers/charterandcode ; Read the -> https://www.prio.org/about/careers/actionplan ; Action Plan -> https://www.prio.org/about/careers/actionplan ; for implementing the Charter and Code -> https://www.prio.org/about/careers/actionplan",
    "found": 0,
-   "secs": 27.5,
+   "secs": 20.8,
    "name": "PRIO (Peace Research Institute Oslo)",
    "kind": "employer",
    "kept": 0
@@ -789,25 +775,25 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.pangea-risk.com/",
    "found": 0,
-   "secs": 1.9,
+   "secs": 12.4,
    "name": "Pangea-Risk",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links; nothing job-like on 1 page(s): https://prescient.com/",
-   "found": 0,
-   "secs": 3.0,
+   "note": "bamboohr:prescient (detected)",
+   "found": 5,
+   "secs": 29.7,
    "name": "Prescient",
    "kind": "employer",
-   "kept": 0
+   "kept": 2
   },
   {
    "status": "ok",
    "note": "lever:quincyinst",
    "found": 1,
-   "secs": 2.4,
+   "secs": 5.0,
    "name": "Quincy Institute",
    "kind": "employer",
    "kept": 1
@@ -816,7 +802,7 @@
    "status": "ok",
    "note": "careers page links (browser); workday:rand.wd5/External_Career_Site failed (429 Client Error: Too Many Requests for url: https://rand.wd5.myworkdayjobs.com/)",
    "found": 1,
-   "secs": 53.5,
+   "secs": 47.7,
    "name": "RAND",
    "kind": "employer",
    "kept": 1
@@ -825,7 +811,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.ranenetwork.com/, https://www.ranenetwork.com/about/career-page",
    "found": 0,
-   "secs": 10.1,
+   "secs": 12.9,
    "name": "RANE",
    "kind": "employer",
    "kept": 0
@@ -834,7 +820,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://app.heyplumm.com/rusi/careers/uk, https://www.rusi.org/",
    "found": 0,
-   "secs": 16.7,
+   "secs": 14.9,
    "name": "RUSI",
    "kind": "employer",
    "kept": 0
@@ -843,16 +829,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://rasmussenglobal.com/, https://rasmussenglobal.com/careers/",
    "found": 0,
-   "secs": 10.7,
+   "secs": 13.3,
    "name": "Rasmussen Global",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "greenhouse:recordedfuture (detected)",
+   "note": "greenhouse:recordedfuture",
    "found": 70,
-   "secs": 23.4,
+   "secs": 1.0,
    "name": "Recorded Future",
    "kind": "employer",
    "kept": 14
@@ -868,7 +854,7 @@
    "status": "ok",
    "note": "rss",
    "found": 208,
-   "secs": 7.9,
+   "secs": 8.0,
    "name": "ReliefWeb",
    "kind": "feed",
    "kept": 47
@@ -884,7 +870,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 2,
-   "secs": 23.4,
+   "secs": 22.9,
    "name": "S-RM",
    "kind": "employer",
    "kept": 1
@@ -893,7 +879,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.sipri.org/, https://www.sipri.org/about/vacancies",
    "found": 0,
-   "secs": 21.9,
+   "secs": 20.1,
    "name": "SIPRI",
    "kind": "employer",
    "kept": 0
@@ -902,7 +888,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.saferworld-global.org/",
    "found": 0,
-   "secs": 47.6,
+   "secs": 45.9,
    "name": "Saferworld",
    "kind": "employer",
    "kept": 0
@@ -911,7 +897,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 5,
-   "secs": 0.3,
+   "secs": 0.9,
    "name": "Seerist",
    "kind": "employer",
    "kept": 0
@@ -920,7 +906,7 @@
    "status": "ok",
    "note": "smartrecruiters:SibyllineLtd",
    "found": 21,
-   "secs": 0.2,
+   "secs": 1.9,
    "name": "Sibylline",
    "kind": "employer",
    "kept": 1
@@ -929,7 +915,7 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://signumglobal.com/",
    "found": 0,
-   "secs": 0.5,
+   "secs": 6.7,
    "name": "Signum Global Advisors",
    "kind": "employer",
    "kept": 0
@@ -938,16 +924,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://www.smallarmssurvey.org/, https://www.smallarmssurvey.org/who_we_are/vacancies",
    "found": 0,
-   "secs": 26.5,
+   "secs": 19.8,
    "name": "Small Arms Survey",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.thesoufancenter.org/",
+   "note": "careers page links (browser); nothing job-like on 1 page(s): https://thesoufancenter.org/",
    "found": 0,
-   "secs": 61.5,
+   "secs": 40.3,
    "name": "Soufan Center",
    "kind": "employer",
    "kept": 0
@@ -956,7 +942,7 @@
    "status": "ok",
    "note": "careers page links (browser)",
    "found": 3,
-   "secs": 55.1,
+   "secs": 45.3,
    "name": "Stimson Center",
    "kind": "employer",
    "kept": 2
@@ -965,7 +951,7 @@
    "status": "ok",
    "note": "ashby:strider-technologies",
    "found": 6,
-   "secs": 0.1,
+   "secs": 0.2,
    "name": "Strider",
    "kind": "employer",
    "kept": 1
@@ -974,7 +960,7 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 2 page(s): https://techagainstterrorism.org/careers, https://techagainstterrorism.org/home",
    "found": 0,
-   "secs": 19.5,
+   "secs": 8.2,
    "name": "Tech Against Terrorism",
    "kind": "employer",
    "kept": 0
@@ -983,7 +969,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 8,
-   "secs": 2.3,
+   "secs": 2.0,
    "name": "Teneo",
    "kind": "employer",
    "kept": 0
@@ -992,7 +978,7 @@
    "status": "ok",
    "note": "rss",
    "found": 127,
-   "secs": 4.0,
+   "secs": 4.8,
    "name": "Times Higher Education Jobs",
    "kind": "feed",
    "kept": 23
@@ -1001,16 +987,16 @@
    "status": "ok",
    "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.institute.global/",
    "found": 0,
-   "secs": 36.7,
+   "secs": 86.2,
    "name": "Tony Blair Institute",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.transparency.org/",
+   "note": "careers page links (browser); nothing job-like on 1 page(s): https://www.transparency.org/en/",
    "found": 0,
-   "secs": 45.1,
+   "secs": 41.1,
    "name": "Transparency International",
    "kind": "employer",
    "kept": 0
@@ -1019,25 +1005,34 @@
    "status": "ok",
    "note": "careers page links; nothing job-like on 1 page(s): https://www.usip.org/",
    "found": 0,
-   "secs": 0.3,
+   "secs": 4.1,
    "name": "USIP",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
-   "note": "careers page links (browser); nothing job-like on 4 page(s): https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=AttributeChar12&selectedFlexFieldsFacets=%22AttributeChar12%7CVerisk+Maplecrof",
+   "note": "careers page links (browser); nothing job-like on 4 page(s): https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=AttributeChar12&selectedFlexFieldsFacets=%22AttributeChar12%7CVerisk+Maplecrof | sample links: Jobs 1 -> https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1 ; - -> https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1 ; Current Employee -> https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com:443/fscmUI/faces/deeplink?objType=IRC_R",
    "found": 0,
-   "secs": 40.8,
+   "secs": 42.0,
    "name": "Verisk Maplecroft",
    "kind": "employer",
    "kept": 0
   },
   {
    "status": "ok",
+   "note": "rss",
+   "found": 146,
+   "secs": 0.7,
+   "name": "W4MP Jobs",
+   "kind": "feed",
+   "kept": 15
+  },
+  {
+   "status": "ok",
    "note": "careers page links",
    "found": 3,
-   "secs": 0.3,
+   "secs": 0.4,
    "name": "WOLA",
    "kind": "employer",
    "kept": 0
@@ -1046,7 +1041,7 @@
    "status": "ok",
    "note": "careers page links",
    "found": 9,
-   "secs": 0.6,
+   "secs": 0.5,
    "name": "Wilson Center",
    "kind": "employer",
    "kept": 7
@@ -1055,7 +1050,7 @@
    "status": "ok",
    "note": "listing page",
    "found": 85,
-   "secs": 9.9,
+   "secs": 13.7,
    "name": "jobs.ac.uk",
    "kind": "feed",
    "kept": 21
