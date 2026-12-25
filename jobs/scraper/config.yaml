@@ -62,7 +62,9 @@ profile:
                   cleaner, security guard, close protection, legal counsel, solicitor, paralegal, actuary,
                   underwriter, data engineer, machine learning, product manager, product owner, designer,
                   front end, backend, full stack, sysadmin, revit, architect, infrastructure, fp&a, finance business partner,
-                  workplace services, bid writer, bid manager, investor relations, parish clerk, professor]
+                  workplace services, bid writer, bid manager, investor relations, parish clerk, professor,
+                  service desk, it service, procurement, medical, nutrition, high value fundraising, finance and operations,
+                  illustration, graphic design, conservation]
   # bonus by location (substring match on the job's location)
   location:
     4: [london, bogot, colombia, latin america, mexico city, lima, quito, santiago, buenos aires, são paulo, sao paulo]
