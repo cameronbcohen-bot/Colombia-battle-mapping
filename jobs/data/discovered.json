@@ -14,11 +14,19 @@
    "https://airwars.org/about/work-with-us"
   ]
  },
+ "Americas Market Intelligence": {
+  "ats": [],
+  "checked": "2026-12-25",
+  "pages": [
+   "https://www.americasmi.com/"
+  ]
+ },
  "Americas Society / Council of the Americas": {
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.as-coa.org/"
+   "https://www.as-coa.org/",
+   "https://www.as-coa.org/about/careers"
   ]
  },
  "Atlantic Council": {
@@ -137,7 +145,9 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.cgdev.org/"
+   "https://www.cgdev.org/",
+   "https://www.cgdev.org/careers",
+   "https://www.cgdev.org/topics/jobs-firms-and-growth"
   ]
  },
  "Centre for European Reform": {
@@ -305,6 +315,13 @@
    "https://careers.fitch.group/go/Fitch-Solutions/8973301/",
    "https://careers.fitch.group/go/Fitch-Solutions/8973301/?_gl=1*1vtomkb*_ga*Nzg0MjEwMzQ4LjE3NDM3Njg4OTg.*_ga_E58YZGKRFB*MTc0NjE4ODE0Mi43MS4xLjE3NDYxODg1MTguNjAuMC4w*_gcl_au*MTE5NjIzMzgxLjE3NDQ2MzMzMjY.",
    "https://www.fitchsolutions.com/"
+  ]
+ },
+ "Flint Global": {
+  "ats": [],
+  "checked": "2026-12-25",
+  "pages": [
+   "https://www.flint-global.com/"
   ]
  },
  "FrontierView": {
@@ -611,6 +628,13 @@
    "https://www.pangea-risk.com/"
   ]
  },
+ "Policy Exchange": {
+  "ats": [],
+  "checked": "2026-12-25",
+  "pages": [
+   "https://www.policyexchange.org.uk/"
+  ]
+ },
  "Prescient": {
   "ats": [
    [
@@ -732,7 +756,7 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://thesoufancenter.org/"
+   "https://www.thesoufancenter.org/"
   ]
  },
  "Stimson Center": {
@@ -781,7 +805,8 @@
   "ats": [],
   "checked": "2026-12-25",
   "pages": [
-   "https://www.transparency.org/en/"
+   "https://www.transparency.org/en/",
+   "https://www.transparency.org/en/career-tender-opportunities"
   ]
  },
  "USIP": {

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T18:05+00:00",
+ "updated": "2026-12-25T18:10+00:00",
  "timezone": "Europe/London",
- "count": 313,
- "new_today": 204,
+ "count": 308,
+ "new_today": 199,
  "categories": {
   "risk": "Political risk & intelligence",
   "thinktank": "Think tanks & research",
@@ -3146,46 +3146,6 @@
    "snippet": ""
   },
   {
-   "title": "Mo Ibrahim Foundation Academy Fellowship",
-   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/mo-ibrahim-foundation-academy-fellowship",
-   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/mo-ibrahim-foundation-academy-fellowship",
-   "org": "Chatham House",
-   "location": "",
-   "source": "Chatham House (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "Chatham House",
-   "score": 13,
-   "tags": [
-    "fellowship"
-   ],
-   "id": "26525d602db8",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "snippet": ""
-  },
-  {
-   "title": "New Generation Europe Foundation Academy Fellowship",
-   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/new-generation-europe-foundation-academy-fellowship",
-   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/new-generation-europe-foundation-academy-fellowship",
-   "org": "Chatham House",
-   "location": "",
-   "source": "Chatham House (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "Chatham House",
-   "score": 13,
-   "tags": [
-    "fellowship"
-   ],
-   "id": "f90016359274",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "snippet": ""
-  },
-  {
    "title": "ODI FELLOWSHIP EMPLOYERS updated 16 03 1.pdf",
    "url": "https://odi.org/documents/9994/ODI_FELLOWSHIP_EMPLOYERS_2026-updated-16-03_1.pdf",
    "apply_url": "https://odi.org/documents/9994/ODI_FELLOWSHIP_EMPLOYERS_2026-updated-16-03_1.pdf",
@@ -3488,46 +3448,6 @@
    "snippet": ""
   },
   {
-   "title": "Richard and Susan Hayden Academy Fellowship",
-   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/richard-and-susan-hayden-academy-fellowship",
-   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/richard-and-susan-hayden-academy-fellowship",
-   "org": "Chatham House",
-   "location": "",
-   "source": "Chatham House (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "Chatham House",
-   "score": 13,
-   "tags": [
-    "fellowship"
-   ],
-   "id": "53e017ea4668",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "snippet": ""
-  },
-  {
-   "title": "Schwarzman Academy Fellowship",
-   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/schwarzman-academy-fellowship",
-   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/schwarzman-academy-fellowship",
-   "org": "Chatham House",
-   "location": "",
-   "source": "Chatham House (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "Chatham House",
-   "score": 13,
-   "tags": [
-    "fellowship"
-   ],
-   "id": "aca6e8ee0fea",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "snippet": ""
-  },
-  {
    "title": "Security and Political Adviser - Dnipro - 865613",
    "url": "https://www.impactpool.org/jobs/1254909",
    "apply_url": "https://www.impactpool.org/jobs/1254909",
@@ -3564,26 +3484,6 @@
     "fellowship"
    ],
    "id": "9c335032d6d1",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "snippet": ""
-  },
-  {
-   "title": "Stavros Niarchos Foundation Academy Fellowship",
-   "url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/stavros-niarchos-foundation-academy-fellowship",
-   "apply_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/stavros-niarchos-foundation-academy-fellowship",
-   "org": "Chatham House",
-   "location": "",
-   "source": "Chatham House (careers page)",
-   "posted": null,
-   "deadline": null,
-   "category": "thinktank",
-   "source_name": "Chatham House",
-   "score": 13,
-   "tags": [
-    "fellowship"
-   ],
-   "id": "2cb684f88783",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "snippet": ""
