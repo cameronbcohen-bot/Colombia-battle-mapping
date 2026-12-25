@@ -177,6 +177,13 @@ class ScanTest(unittest.TestCase):
         self.assertEqual(jobs[0]["title"], "Research Assistant")
         self.assertEqual(how, "listing page")
 
+    def test_feed_with_byte_order_mark(self):
+        rss = "\ufeff<?xml version='1.0'?><rss><channel><item><title>Policy Analyst</title>" \
+              "<link>https://www.w4mpjobs.org/JobDetails.aspx?jobid=1</link></item></channel></rss>"
+        with mock.patch.object(scan, "fetch", lambda url, method="GET", **kw: Resp(rss)):
+            jobs, how = scan.scan_feed({"name": "W4MP Jobs", "url": "https://www.w4mpjobs.org/rss.aspx", "once": True}, ["x"])
+        self.assertEqual((jobs[0]["title"], how), ("Policy Analyst", "rss"))
+
     def test_detect_ats(self):
         found = scan.detect_ats('x https://kroll.wd1.myworkdayjobs.com/en-US/External/job/1 '
                                 'https://jobs.lever.co/acme/123 https://apply.workable.com/sibylline/')

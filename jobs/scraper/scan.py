@@ -459,8 +459,39 @@ def find_careers_pages(emp):
         if (u.startswith("http") and CAREER_LINK.search(u + " " + clean(text)) and u not in cands
                 and not re.search(r"/(news|blog|publications?|articles?|events?|commentary|analysis)/", u)):
             cands.append(u)
+    if not cands:  # no careers link on the home page: try the usual addresses
+        root = f"{urlparse(home.url).scheme}://{urlparse(home.url).netloc}"
+        for path in COMMON_CAREER_PATHS:
+            try:
+                r = fetch(root + path)
+            except requests.RequestException:
+                continue
+            if r.status_code < 400 and r.url.rstrip("/") != home.url.rstrip("/") and len(r.text) > 2000:
+                cands.append(r.url)
+                if len(cands) >= 2:
+                    break
     # the home page itself sometimes embeds the jobs board
     return [home.url] + cands[:6]
+
+
+COMMON_CAREER_PATHS = ["/careers", "/jobs", "/vacancies", "/about/careers", "/about-us/careers", "/work-with-us",
+                       "/about/jobs", "/about/vacancies", "/join-us", "/en/careers", "/en/jobs", "/opportunities",
+                       "/about-us/work-with-us", "/about/work-with-us", "/get-involved/jobs", "/careers-at"]
+
+
+def link_samples(page_url, text, n=6):
+    """A few links from a page, for diagnosing why nothing matched."""
+    out = []
+    for href, inner in HREF.findall(text):
+        u = urljoin(page_url, html.unescape(href.strip()))
+        t = clean(inner)[:40]
+        if u.startswith("http") and JOBPATH.search(u) and u.rstrip("/") != page_url.rstrip("/"):
+            item = f"{t or '-'} -> {u[:90]}"
+            if item not in out:
+                out.append(item)
+        if len(out) >= n:
+            break
+    return out
 
 
 def slug_title(url):
@@ -552,6 +583,8 @@ def scan_employer(emp, cat, cache, queries):
     pages = find_careers_pages(emp)
     fallback, detected, visited, hubs, via = [], [], set(), [], set()
 
+    samples = []
+
     def visit(p, is_home=False):
         if p in visited or len(visited) >= 10:
             return
@@ -577,6 +610,8 @@ def scan_employer(emp, cat, cache, queries):
                     hubs.extend(h for h in hub_links(final, text) if h not in hubs)
                 except Exception:  # noqa: BLE001
                     pass
+            if not found and len(samples) < 6:
+                samples.extend(link_samples(r.url, r.text, 6 - len(samples)))
             fallback.extend(found)
             hubs.extend(h for h in hub_links(r.url, r.text) if h not in hubs)
 
@@ -596,6 +631,8 @@ def scan_employer(emp, cat, cache, queries):
     note = "careers page links" + (" (browser)" if "browser" in via else "") + (f"; {'; '.join(tried)}" if tried else "")
     if not uniq:
         note += f"; nothing job-like on {len(visited)} page(s): " + ", ".join(sorted(visited))[:200]
+        if samples:
+            note += " | sample links: " + " ; ".join(samples)[:500]
     return uniq, note, {"ats": [], "checked": today_iso(), "pages": sorted(visited)[:6]}
 
 
@@ -661,9 +698,10 @@ def scan_feed(feed, queries):
             u = feed["url"].replace("{q}", quote_plus(q or ""))
             try:
                 r = fetch(u, headers={"Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
-                if r.status_code >= 400 or not r.text.lstrip().startswith(("<?xml", "<rss", "<feed")):
+                body = r.content.lstrip(b"\xef\xbb\xbf").lstrip()  # some feeds start with a byte-order mark
+                if r.status_code >= 400 or not body.startswith((b"<?xml", b"<rss", b"<feed")):
                     raise RuntimeError("RSS: " + diag(r))
-                sub = parse_feed(r.content, feed["name"], feed.get("category"))
+                sub = parse_feed(body, feed["name"], feed.get("category"))
                 how.add("rss")
             except Exception as e:  # noqa: BLE001
                 errors.append(str(e)[:220])
@@ -676,8 +714,12 @@ def scan_feed(feed, queries):
                 sub = listing_links(p.url, p.text, feed["link"], feed["name"], feed.get("category"))
                 how.add("listing page" + (" (browser)" if p.via == "browser" else ""))
                 if not sub:
-                    errors.append(f"listing page had no links matching {feed['link']}: {p.url[:80]} "
-                                  f"{WS_RE.sub(' ', TAG_RE.sub(' ', p.text[:3000]))[:120]!r}")
+                    host = urlparse(p.url).netloc
+                    hrefs = list(dict.fromkeys(urljoin(p.url, h) for h, _ in HREF.findall(p.text)
+                                               if host in urljoin(p.url, h)))
+                    deep = [h for h in hrefs if urlparse(h).path.count("/") >= 2][:8]
+                    errors.append(f"listing page ({p.via}, {len(p.text)} chars, {len(hrefs)} links) had none matching "
+                                  f"{feed['link']}; sample: {' ; '.join(x[:90] for x in deep)}")
             except Exception as e:  # noqa: BLE001
                 errors.append("listing: " + str(e)[:220])
         out += sub

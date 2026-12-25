@@ -18,7 +18,7 @@ each with a direct **Apply** link.
 | Kind | What is scanned |
 |---|---|
 | Employer careers pages | ~85 political risk firms, think tanks and NGOs (Control Risks, Eurasia Group, S-RM, Chatham House, IISS, RUSI, Crisis Group, Inter-American Dialogue, InSight Crime, CSIS, Brookings, LSE's own vacancies, …). The scanner detects the jobs system each one uses (Greenhouse, Lever, Workable, Ashby, SmartRecruiters, Pinpoint, Recruitee, BambooHR, Personio, Workday) and reads it directly. Otherwise it reads job-like links on the careers page, using a headless browser (Chromium) for pages that block plain requests or build their job lists with JavaScript. What it found is cached in `data/discovered.json`. |
-| Job boards | Guardian Jobs, Economist Jobs, Times Higher Education, jobs.ac.uk, ReliefWeb, UNjobs, Impactpool, EuroBrussels, Idealist, CharityJob, On Think Tanks, W4MP. RSS is used where it works; otherwise the board's search-results page is read. |
+| Job boards | Economist Jobs, Times Higher Education, jobs.ac.uk, ReliefWeb, UNjobs, Impactpool, EuroBrussels, Idealist, CharityJob, On Think Tanks, W4MP. RSS is used where it works; otherwise the board's search-results page is read. |
 | Job APIs | Optional: Adzuna and Reed (add free API keys as repository secrets `ADZUNA_APP_ID`, `ADZUNA_APP_KEY`, `REED_API_KEY`). |
 | One-click searches | LSE CareerHub (needs your LSE login), LinkedIn, Indeed, Glassdoor, Civil Service Jobs, EPSO, UN Careers, Impactpool, Devex and more. These can't be scanned automatically. |
 

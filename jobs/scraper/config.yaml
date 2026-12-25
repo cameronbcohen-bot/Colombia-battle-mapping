@@ -104,11 +104,6 @@ feeds:
   # is read and links whose address matches "link" are taken as job postings.
   # {q} is replaced by each query; "once: true" boards are read a single time;
   # html_queries limits how many queries are sent to a results page (default 8).
-  - name: Guardian Jobs
-    url: https://jobs.theguardian.com/jobsrss/?keywords={q}
-    html: https://jobs.theguardian.com/jobs/?keywords={q}
-    link: 'jobs\.theguardian\.com/job/\d+'
-    category: policy
   - name: Economist Jobs
     url: https://jobs.economist.com/jobsrss/?keywords={q}
     html: https://jobs.economist.com/jobs/?keywords={q}
