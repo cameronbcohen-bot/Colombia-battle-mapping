@@ -1,7 +1,7 @@
 {
  "ACLED": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.acleddata.com/",
    "https://www.acleddata.com/careers",
@@ -10,7 +10,7 @@
  },
  "Airwars": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://airwars.org/",
    "https://airwars.org/about/work-with-us"
@@ -18,21 +18,21 @@
  },
  "Americas Market Intelligence": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.americasmi.com/"
   ]
  },
  "Americas Society / Council of the Americas": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.as-coa.org/"
   ]
  },
  "Atlantic Council": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.atlanticcouncil.org/",
    "https://www.atlanticcouncil.org/careers/",
@@ -46,11 +46,11 @@
     "babelstreet"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Beacon Global Strategies": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://bgsdc.com/",
    "https://bgsdc.com/careers/"
@@ -58,7 +58,7 @@
  },
  "Bellingcat": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.bc-community.org/",
    "https://www.bc-community.org/projects-opportunities",
@@ -68,7 +68,7 @@
  },
  "British Foreign Policy Group": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://bfpg.co.uk/",
    "https://bfpg.co.uk/careers"
@@ -76,7 +76,7 @@
  },
  "Brookings": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.brookings.edu/",
    "https://www.brookings.edu/careers/"
@@ -84,9 +84,11 @@
  },
  "Bruegel": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
-   "https://www.bruegel.org/"
+   "https://www.bruegel.org/",
+   "https://www.bruegel.org/careers",
+   "https://www.bruegel.org/jobs"
   ]
  },
  "Brunswick Group": {
@@ -96,18 +98,18 @@
     "brunswickgroup"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "CIDOB": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.cidob.org/"
   ]
  },
  "CNA": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.cna.org/",
    "https://www.cna.org/careers/benefits",
@@ -124,11 +126,11 @@
     "cnas"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "CSIS": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.csis.org/",
    "https://www.csis.org/about/careers-culture"
@@ -136,7 +138,7 @@
  },
  "Carnegie Endowment": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://carnegieendowment.org",
    "https://carnegieendowment.org/employment-opportunities-at-the-carnegie-endowment-for-international-peace"
@@ -144,28 +146,28 @@
  },
  "Center for Global Development": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.cgdev.org/"
   ]
  },
  "Centre for European Reform": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.cer.eu/"
   ]
  },
  "Centre for Humanitarian Dialogue": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.hdcentre.org/?ki-cf-botcl=1"
   ]
  },
  "Centre for Information Resilience": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.info-res.org/",
    "https://www.info-res.org/afghan-witness/reports/?category_tag=unemployment"
@@ -173,7 +175,7 @@
  },
  "Chatham House": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.chathamhouse.org/",
    "https://www.chathamhouse.org/2026/12/uk-eu-reset-can-secure-easy-win-digital-finance",
@@ -185,14 +187,14 @@
  },
  "Clingendael": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.clingendael.org/"
   ]
  },
  "Conciliation Resources": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.c-r.org/",
    "https://www.c-r.org/jobs"
@@ -200,7 +202,7 @@
  },
  "Conflict Armament Research": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.conflictarm.com/",
    "https://www.conflictarm.com/vacancies/"
@@ -213,11 +215,11 @@
     "control-risks-6"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Council on Foreign Relations": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.cfr.org/",
    "https://www.cfr.org/career-opportunities",
@@ -226,7 +228,7 @@
  },
  "Crisis24": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://usr54.dayforcehcm.com/CandidatePortal/en-US/CRISIS24",
    "https://www.crisis24.com/",
@@ -235,7 +237,7 @@
  },
  "DGA Group": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://dgagroup.com/",
    "https://dgagroup.com/careers/",
@@ -244,7 +246,7 @@
  },
  "Dragonfly": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.dowjones.com/business-intelligence/risk/products/dragonfly/",
    "https://www.dowjones.com/company/careers/",
@@ -258,19 +260,27 @@
     "ecfr"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Economist Intelligence (EIU)": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.eiu.com/n/",
    "https://www.eiu.com/n/who-we-help/corporates/"
   ]
  },
+ "Elcano Royal Institute": {
+  "ats": [],
+  "checked": "2026-12-26",
+  "pages": [
+   "https://www.realinstitutoelcano.org/",
+   "https://www.realinstitutoelcano.org/ofertas-de-trabajo/"
+  ]
+ },
  "Eurasia Group": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://ats.rippling.com/eurasia-group",
    "https://ats.rippling.com/eurasia-group/jobs",
@@ -280,11 +290,12 @@
  },
  "European Policy Centre": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.epc.eu/",
    "https://www.epc.eu/projects/Youth-Employment-Task-Force-10d498/",
    "https://www.epc.eu/search/?search_topics=324",
+   "https://www.epc.eu/search/?search_topics=328",
    "https://www.epc.eu/vacancies/",
    "https://www.epc.eu/vacancies/policy-analyst-on-energy-security-and-the-clean-energy-transition/"
   ]
@@ -296,11 +307,11 @@
     "exiger"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "FGS Global": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://fgsglobal.com/",
    "https://fgsglobal.com/join-us",
@@ -309,7 +320,7 @@
  },
  "Fitch Solutions (BMI)": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://careers.fitch.group/go/Fitch-Solutions/8973301/",
    "https://careers.fitch.group/go/Fitch-Solutions/8973301/?_gl=1*1vtomkb*_ga*Nzg0MjEwMzQ4LjE3NDM3Njg4OTg.*_ga_E58YZGKRFB*MTc0NjE4ODE0Mi43MS4xLjE3NDYxODg1MTguNjAuMC4w*_gcl_au*MTE5NjIzMzgxLjE3NDQ2MzMzMjY.",
@@ -318,14 +329,14 @@
  },
  "Flint Global": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.flint-global.com/"
   ]
  },
  "FrontierView": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://fiscalnote.com/join-us",
    "https://frontierview.com/"
@@ -333,7 +344,7 @@
  },
  "Fundación Ideas para la Paz": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://ideaspaz.org/",
    "https://ideaspaz.org/convocatorias"
@@ -341,14 +352,14 @@
  },
  "Fundación Paz y Reconciliación (Pares)": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.pares.com.co/"
   ]
  },
  "Geneva Call": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.genevacall.org/",
    "https://www.genevacall.org/careers/",
@@ -357,7 +368,7 @@
  },
  "German Marshall Fund": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.gmfus.org/",
    "https://www.gmfus.org/about/careers",
@@ -366,14 +377,14 @@
  },
  "Global Counsel": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.global-counsel.com/"
   ]
  },
  "Global Guardian": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.globalguardian.com/",
    "https://www.globalguardian.com/careers",
@@ -382,7 +393,7 @@
  },
  "Global Initiative Against Transnational Organized Crime": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://globalinitiative.net/",
    "https://globalinitiative.net/about-us/careers/"
@@ -390,14 +401,14 @@
  },
  "Global Network on Extremism and Technology": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://gnet-research.org/"
   ]
  },
  "Global Witness": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://globalwitness.org/en/",
    "https://globalwitness.org/en/careers/",
@@ -406,14 +417,14 @@
  },
  "Hakluyt": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.hakluyt.com/"
   ]
  },
  "Hudson Institute": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.hudson.org/",
    "https://www.hudson.org/about/careers-internships"
@@ -426,25 +437,25 @@
     "humanrightswatch"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "ICRC": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
-   "https://www.icrc.org/"
+   "https://www.icrc.org/en"
   ]
  },
  "IFRI": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.ifri.org/"
   ]
  },
  "Igarapé Institute": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://igarape.org.br/",
    "https://igarape.org.br/en/opportunities/"
@@ -452,7 +463,7 @@
  },
  "InSight Crime": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://insightcrime.org/",
    "https://insightcrime.org/work-with-us/"
@@ -460,7 +471,7 @@
  },
  "Indepaz": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.indepaz.org.co/",
    "https://www.indepaz.org.co/careers",
@@ -469,7 +480,7 @@
  },
  "Institute for Economics and Peace": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.economicsandpeace.org/",
    "https://www.economicsandpeace.org/about/jobs-and-internships/"
@@ -477,7 +488,7 @@
  },
  "Institute for Government": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.instituteforgovernment.org.uk/",
    "https://www.instituteforgovernment.org.uk/about-us/careers",
@@ -493,18 +504,18 @@
     "isdglobal"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Institute for the Study of War": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://understandingwar.org/"
   ]
  },
  "Inter-American Development Bank": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.iadb.org/en",
    "https://www.iadb.org/en/how-we-can-work-together/work-us/shape-impactful-career-us"
@@ -512,7 +523,7 @@
  },
  "Inter-American Dialogue": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.thedialogue.org/",
    "https://www.thedialogue.org/careers",
@@ -521,7 +532,7 @@
  },
  "International Alert": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.international-alert.org/",
    "https://www.international-alert.org/about/jobs/"
@@ -529,7 +540,7 @@
  },
  "International Crisis Group": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.crisisgroup.org/"
   ]
@@ -541,11 +552,11 @@
     "Iqarus"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Interpeace": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.interpeace.org/",
    "https://www.interpeace.org/work-with-us/"
@@ -558,11 +569,11 @@
     "janes"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Kroll": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://careers.kroll.com/en",
    "https://www.kroll.com/en"
@@ -570,14 +581,14 @@
  },
  "LSE IDEAS & LSE research centres": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://jobs.lse.ac.uk/"
   ]
  },
  "New America": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.newamerica.org/",
    "https://www.newamerica.org/fellows/",
@@ -589,7 +600,7 @@
  },
  "ODI Global": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://odi.org/en/",
    "https://odi.org/en/careers/",
@@ -598,7 +609,7 @@
  },
  "Oxford Analytica": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.dowjones.com/business-intelligence/risk/products/oxford-analytica-daily-brief/",
    "https://www.dowjones.com/company/careers/",
@@ -607,7 +618,7 @@
  },
  "Oxford Economics": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://careers.oxfordeconomics.com/",
    "https://www.oxfordeconomics.com/",
@@ -616,7 +627,7 @@
  },
  "PRIO (Peace Research Institute Oslo)": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.prio.org/",
    "https://www.prio.org/about/careers"
@@ -624,14 +635,14 @@
  },
  "Pangea-Risk": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.pangea-risk.com/"
   ]
  },
  "Policy Exchange": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.policyexchange.org.uk/"
   ]
@@ -643,7 +654,7 @@
     "prescient"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Quincy Institute": {
   "ats": [
@@ -652,11 +663,11 @@
     "quincyinst"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "RAND": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.rand.org/",
    "https://www.rand.org/education-employment-infrastructure.html",
@@ -666,7 +677,7 @@
  },
  "RANE": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.ranenetwork.com/",
    "https://www.ranenetwork.com/about/career-page"
@@ -674,7 +685,7 @@
  },
  "RUSI": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://app.heyplumm.com/rusi/careers/uk",
    "https://www.rusi.org/"
@@ -682,7 +693,7 @@
  },
  "Rasmussen Global": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://rasmussenglobal.com/",
    "https://rasmussenglobal.com/careers/"
@@ -695,11 +706,11 @@
     "recordedfuture"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "S-RM": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.s-rminform.com/",
    "https://www.s-rminform.com/careers/open-positions",
@@ -708,7 +719,7 @@
  },
  "SIPRI": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.sipri.org/",
    "https://www.sipri.org/about/vacancies"
@@ -716,14 +727,14 @@
  },
  "Saferworld": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.saferworld-global.org/"
   ]
  },
  "Seerist": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.seerist.com/",
    "https://www.seerist.com/careers"
@@ -736,18 +747,18 @@
     "SibyllineLtd"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Signum Global Advisors": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://signumglobal.com/"
   ]
  },
  "Small Arms Survey": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.smallarmssurvey.org/",
    "https://www.smallarmssurvey.org/who_we_are/vacancies"
@@ -755,14 +766,14 @@
  },
  "Soufan Center": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.thesoufancenter.org/"
   ]
  },
  "Stimson Center": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://stimson.applicantpro.com/jobs/",
    "https://www.stimson.org/",
@@ -776,11 +787,11 @@
     "strider-technologies"
    ]
   ],
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  "Tech Against Terrorism": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://techagainstterrorism.org/careers",
    "https://techagainstterrorism.org/home"
@@ -788,7 +799,7 @@
  },
  "Teneo": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.teneo.com/",
    "https://www.teneo.com/careers/",
@@ -797,28 +808,28 @@
  },
  "Tony Blair Institute": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.institute.global/"
   ]
  },
  "Transparency International": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
-   "https://www.transparency.org/en/"
+   "https://www.transparency.org/"
   ]
  },
  "USIP": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.usip.org/"
   ]
  },
  "Verisk Maplecroft": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=AttributeChar12&selectedFlexFieldsFacets=%22AttributeChar12%7CVerisk+Maplecroft%22",
    "https://www.maplecroft.com/",
@@ -828,7 +839,7 @@
  },
  "WOLA": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.wola.org/",
    "https://www.wola.org/get-involved/internships/",
@@ -837,7 +848,7 @@
  },
  "Wilson Center": {
   "ats": [],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "pages": [
    "https://www.wilsoncenter.org/",
    "https://www.wilsoncenter.org/careers-internships",
